@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T12:05:37Z",
+  "checked_at": "2026-12-28T12:12:18Z",
   "selection": "explicit IDs",
   "results": [
     {
@@ -658,7 +658,7 @@
       "adapter": "listing",
       "register_state": "discovery_required",
       "enabled": false,
-      "checked_at": "2026-12-28T12:05:37Z",
+      "checked_at": "2026-12-28T12:12:18Z",
       "permitted_sections": [
         "culture"
       ],
@@ -670,21 +670,98 @@
           "error": null,
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
-          "parse": "valid response but no eligible items",
-          "items": 0,
+          "followups": [
+            {
+              "url": "https://bombmagazine.org/articles/2026/12/15/an-oral-history-excerpt-with-candida-alvarez-by-kellie-jones/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://bombmagazine.org/articles/2026/12/15/katherine-bradford-by-rosemary-mahoney/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://bombmagazine.org/articles/2026/12/14/max-ruf-by-carrie-rudd/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://bombmagazine.org/articles/2026/12/07/ouattara-watts-by-matt-moment/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://bombmagazine.org/articles/2026/12/02/iris-yirei-hu-by-chava-maeve-krivchenia/",
+              "result": "ok",
+              "detail": "article metadata"
+            }
+          ],
+          "parse": "ok",
+          "items": 12,
           "latest_date": "undated",
           "metadata": {
-            "titles": 0,
+            "titles": 12,
             "authors": 0,
             "dated": 0,
-            "classified": 0,
+            "classified": 12,
             "with_publisher_categories": 0,
             "publisher_category_counts": {},
-            "section_counts": {},
+            "section_counts": {
+              "culture": 12
+            },
             "kind_counts": {},
-            "access_counts": {}
+            "access_counts": {
+              "unknown": 12
+            }
           },
-          "sample_items": []
+          "sample_items": [
+            {
+              "title": "An Oral History Excerpt with Candida Alvarez by Kellie Jones",
+              "url": "https://bombmagazine.org/articles/2026/12/15/an-oral-history-excerpt-with-candida-alvarez-by-kellie-jones/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Katherine Bradford by Rosemary Mahoney",
+              "url": "https://bombmagazine.org/articles/2026/12/15/katherine-bradford-by-rosemary-mahoney/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Max Ruf by Carrie Rudd",
+              "url": "https://bombmagazine.org/articles/2026/12/14/max-ruf-by-carrie-rudd/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Ouattara Watts by Matt Moment",
+              "url": "https://bombmagazine.org/articles/2026/12/07/ouattara-watts-by-matt-moment/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "iris yirei hu by Chava Maeve Krivchenia",
+              "url": "https://bombmagazine.org/articles/2026/12/02/iris-yirei-hu-by-chava-maeve-krivchenia/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            }
+          ]
         }
       ]
     },
@@ -694,7 +771,11 @@
       "adapter": "listing",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T12:12:18Z",
+      "permitted_sections": [
+        "culture",
+        "literature"
+      ],
       "checks": [
         {
           "url": "https://brooklynrail.org/",
@@ -703,60 +784,110 @@
           "error": null,
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
+          "followups": [
+            {
+              "url": "https://brooklynrail.org/2026/12/criticspage/on-signatures/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://brooklynrail.org/2026/12/art-technology/artport-a-history-of-internet-art/",
+              "result": "error",
+              "detail": "HTTP 403"
+            },
+            {
+              "url": "https://brooklynrail.org/2026/12/art_books/the-best-art-books-of-2026/",
+              "result": "error",
+              "detail": "HTTP 403"
+            },
+            {
+              "url": "https://brooklynrail.org/2026/12/artseen/bacon-de-kooning/",
+              "result": "error",
+              "detail": "HTTP 403"
+            },
+            {
+              "url": "https://brooklynrail.org/2026/11/artseen/thomas-nozkowski-the-mysterious-beauty-of-everything/",
+              "result": "error",
+              "detail": "HTTP 403"
+            },
+            {
+              "url": "https://brooklynrail.org/2026/12/in-conversation/ragnar-kjartansson-with-douglas-dreishpoon/",
+              "result": "error",
+              "detail": "HTTP 403"
+            },
+            {
+              "url": "https://brooklynrail.org/2026/12/in-conversation/in-conversation-ibrahim-mahama-with-zoe-whitley/",
+              "result": "error",
+              "detail": "HTTP 403"
+            },
+            {
+              "url": "https://brooklynrail.org/2026/12/in-conversation/lonnie-holley-with-marcus-civin/",
+              "result": "error",
+              "detail": "HTTP 403"
+            }
+          ],
           "parse": "ok",
-          "items": 206,
-          "latest_date": "undated",
+          "items": 40,
+          "latest_date": "2026-12-07T22:30:12Z",
           "metadata": {
-            "titles": 206,
+            "titles": 40,
             "authors": 0,
-            "dated": 0,
-            "classified": 0,
-            "with_publisher_categories": 0
+            "dated": 1,
+            "classified": 40,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {
+              "culture": 40
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 40
+            }
           },
           "sample_items": [
             {
-              "title": "December/January 2026–27",
-              "url": "https://brooklynrail.org/issues/2026-12/",
-              "published_at": null,
+              "title": "Signatures",
+              "url": "https://brooklynrail.org/2026/12/criticspage/on-signatures/",
+              "published_at": "2026-12-07T22:30:12Z",
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "Find a free copy of the Rail",
-              "url": "https://brooklynrail.org/about/where-to-find-us/",
+              "title": "artport: A History of Internet Art",
+              "url": "https://brooklynrail.org/2026/12/art-technology/artport-a-history-of-internet-art/",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "Explore",
-              "url": "https://brooklynrail.org/explore/",
+              "title": "The Best Art Books of 2026",
+              "url": "https://brooklynrail.org/2026/12/art_books/the-best-art-books-of-2026/",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "Donate (opens in new tab)",
-              "url": "https://brooklynrail.org/donate/",
+              "title": "Bacon / de Kooning",
+              "url": "https://brooklynrail.org/2026/12/artseen/bacon-de-kooning/",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "Art",
-              "url": "https://brooklynrail.org/journal/art/",
+              "title": "Thomas Nozkowski: The Mysterious Beauty of Everything",
+              "url": "https://brooklynrail.org/2026/11/artseen/thomas-nozkowski-the-mysterious-beauty-of-everything/",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             }
           ]
@@ -769,7 +900,7 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T12:05:37Z",
+      "checked_at": "2026-12-28T12:12:18Z",
       "permitted_sections": [
         "culture"
       ],
@@ -1532,44 +1663,138 @@
     {
       "id": "democracy-now",
       "name": "Democracy Now!",
-      "adapter": "rss",
+      "adapter": "listing",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T11:56:30Z",
+      "checked_at": "2026-12-28T12:12:18Z",
       "permitted_sections": [
         "politics"
       ],
       "checks": [
         {
-          "url": "https://www.democracynow.org/feeds/headlines.rss",
-          "final_url": "https://www.democracynow.org/feeds/headlines.rss",
-          "result": "error",
-          "error": "HTTP 404",
-          "robots": "not confirmed; see error",
-          "access": "unknown"
-        },
-        {
-          "url": "https://www.democracynow.org/democracynow.rss",
-          "final_url": "https://www.democracynow.org/democracynow.rss",
+          "url": "https://www.democracynow.org/headlines",
+          "final_url": "https://www.democracynow.org/headlines",
           "result": "ok",
           "error": null,
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
-          "parse": "valid response but no eligible items",
-          "items": 0,
-          "latest_date": "undated",
+          "followups": [
+            {
+              "url": "https://www.democracynow.org/2026/12/23/headlines/nyt_us_military_preparing_for_possible_strikes_on_cuba",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.democracynow.org/2026/12/23/headlines/trump_confirms_his_administration_reached_an_agreement_to_sell_red_cross_headquarters_to_his_library_foundation",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.democracynow.org/2026/12/23/headlines/israeli_prime_minister_eisenkot_meets_with_trump_at_mar_a_lago",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.democracynow.org/2026/12/23/headlines/12_day_old_boy_dies_of_hypothermia_in_gaza",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.democracynow.org/2026/12/23/headlines/ansar_allah_claims_saudi_strike_on_camp_killed_19_people",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.democracynow.org/2026/12/23/headlines/propublica_trump_and_his_sons_used_world_liberty_financial_to_move_366_million",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.democracynow.org/2026/12/23/headlines/dhs_fires_agent_who_fatally_shot_colombian_immigrant_in_maine",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.democracynow.org/2026/12/23/headlines/activists_demand_closure_of_immigrant_detention_camp_in_buffalo_new_york",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.democracynow.org/2026/12/23/headlines/new_complaint_from_immigrants_rights_groups_calls_for_probe_into_krome_ice_jail_and_baker_correctional_institution",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.democracynow.org/2026/12/23/headlines/mexican_immigrant_arrested_with_her_father_in_viral_video_released_from_custody",
+              "result": "ok",
+              "detail": "article metadata"
+            }
+          ],
+          "parse": "ok",
+          "items": 10,
+          "latest_date": "2026-12-23T00:00:00Z",
           "metadata": {
-            "titles": 0,
-            "authors": 0,
-            "dated": 0,
-            "classified": 0,
+            "titles": 10,
+            "authors": 10,
+            "dated": 10,
+            "classified": 10,
             "with_publisher_categories": 0,
             "publisher_category_counts": {},
-            "section_counts": {},
+            "section_counts": {
+              "politics": 10
+            },
             "kind_counts": {},
-            "access_counts": {}
+            "access_counts": {
+              "unknown": 10
+            }
           },
-          "sample_items": []
+          "sample_items": [
+            {
+              "title": "NYT : U.S. Military Preparing for Possible Strikes on Cuba",
+              "url": "https://www.democracynow.org/2026/12/23/headlines/nyt_us_military_preparing_for_possible_strikes_on_cuba",
+              "published_at": "2026-12-23T00:00:00Z",
+              "author": "Democracy Now!",
+              "publisher_categories": [],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "Trump Confirms His Administration Reached an Agreement to Sell Red Cross Headquarters to His Library Foundation",
+              "url": "https://www.democracynow.org/2026/12/23/headlines/trump_confirms_his_administration_reached_an_agreement_to_sell_red_cross_headquarters_to_his_library_foundation",
+              "published_at": "2026-12-23T00:00:00Z",
+              "author": "Democracy Now!",
+              "publisher_categories": [],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "Israeli Prime Minister Eisenkot Meets with Trump at Mar-a-Lago",
+              "url": "https://www.democracynow.org/2026/12/23/headlines/israeli_prime_minister_eisenkot_meets_with_trump_at_mar_a_lago",
+              "published_at": "2026-12-23T00:00:00Z",
+              "author": "Democracy Now!",
+              "publisher_categories": [],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "12-Day-Old Boy Dies of Hypothermia in Gaza",
+              "url": "https://www.democracynow.org/2026/12/23/headlines/12_day_old_boy_dies_of_hypothermia_in_gaza",
+              "published_at": "2026-12-23T00:00:00Z",
+              "author": "Democracy Now!",
+              "publisher_categories": [],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "Ansar Allah Claims Saudi Strike on Camp Killed 19 People in Yemen",
+              "url": "https://www.democracynow.org/2026/12/23/headlines/ansar_allah_claims_saudi_strike_on_camp_killed_19_people",
+              "published_at": "2026-12-23T00:00:00Z",
+              "author": "Democracy Now!",
+              "publisher_categories": [],
+              "section": "politics",
+              "kind": null
+            }
+          ]
         }
       ]
     },
@@ -1609,6 +1834,42 @@
               "kind": "issue"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "dirt-children",
+      "name": "Dirt Children",
+      "adapter": "listing",
+      "register_state": "discovery_required",
+      "enabled": false,
+      "checked_at": "2026-12-28T12:12:18Z",
+      "permitted_sections": [
+        "literature"
+      ],
+      "checks": [
+        {
+          "url": "https://dirtchildren.com/journal/",
+          "final_url": "https://dirtchildren.com/journal/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "valid response but no eligible items",
+          "items": 0,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 0,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {},
+            "kind_counts": {},
+            "access_counts": {}
+          },
+          "sample_items": []
         }
       ]
     },
@@ -2434,6 +2695,27 @@
               "kind": "essay"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "erotoplasty",
+      "name": "Erotoplasty",
+      "adapter": "rss",
+      "register_state": "discovery_required",
+      "enabled": false,
+      "checked_at": "2026-12-28T12:12:18Z",
+      "permitted_sections": [
+        "literature"
+      ],
+      "checks": [
+        {
+          "url": "https://erotoplasty.tumblr.com/rss",
+          "final_url": "https://erotoplasty.tumblr.com/rss",
+          "result": "error",
+          "error": "robots.txt denies access (HTTP 403)",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
         }
       ]
     },
@@ -3833,7 +4115,7 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T11:56:30Z",
+      "checked_at": "2026-12-28T12:12:18Z",
       "permitted_sections": [
         "politics"
       ],
@@ -3991,15 +4273,139 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T12:12:18Z",
+      "permitted_sections": [
+        "culture",
+        "literature"
+      ],
       "checks": [
         {
-          "url": "https://nplusonemag.com/feed/",
-          "final_url": "https://nplusonemag.com/feed/",
-          "result": "error",
-          "error": "robots.txt redirected outside publisher host",
-          "robots": "not confirmed; see error",
-          "access": "unknown"
+          "url": "https://www.nplusonemag.com/feed/",
+          "final_url": "https://www.nplusonemag.com/feed/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 49,
+          "latest_date": "2026-12-16T15:23:19Z",
+          "metadata": {
+            "titles": 49,
+            "authors": 49,
+            "dated": 49,
+            "classified": 49,
+            "with_publisher_categories": 49,
+            "publisher_category_counts": {
+              "Essays": 11,
+              "Art and Architecture": 5,
+              "Fashion": 1,
+              "Reviews": 13,
+              "Jews and Jewishness": 3,
+              "Reading, Writing, and Publishing": 7,
+              "Fiction and Drama": 19,
+              "The Intellectual Situation": 6,
+              "American Politics": 8,
+              "Science and Technology": 4,
+              "Race and Racism": 3,
+              "Colonialism": 2,
+              "My Life and Times": 6,
+              "The Law": 2,
+              "Music": 2,
+              "Coronavirus": 1,
+              "Ecology": 3,
+              "Religion": 1,
+              "Translation": 4,
+              "Money and Power": 3,
+              "Love and Sex": 3,
+              "The Academy": 2,
+              "Theory and Philosophy": 2,
+              "Politics": 5,
+              "Film": 3,
+              "New York": 1,
+              "War": 1,
+              "Culs de Sac": 1,
+              "Feminism": 2,
+              "Foreign Affairs": 2,
+              "Poetry": 1,
+              "The Internet": 1
+            },
+            "section_counts": {
+              "culture": 30,
+              "literature": 19
+            },
+            "kind_counts": {
+              "essay": 11,
+              "criticism": 13,
+              "fiction / drama": 19
+            },
+            "access_counts": {
+              "unknown": 49
+            }
+          },
+          "sample_items": [
+            {
+              "title": "The Smell of Fear",
+              "url": "https://www.nplusonemag.com/issue-55/essays/the-smell-of-fear/",
+              "published_at": "2026-12-16T15:23:19Z",
+              "author": "Stephen Squibb",
+              "publisher_categories": [
+                "Essays",
+                "Art and Architecture",
+                "Fashion"
+              ],
+              "section": "culture",
+              "kind": "essay"
+            },
+            {
+              "title": "On the Jewish Question in the 21st Century",
+              "url": "https://www.nplusonemag.com/issue-55/reviews/on-the-jewish-question-in-the-21st-century/",
+              "published_at": "2026-12-16T15:23:16Z",
+              "author": "Alec Israeli",
+              "publisher_categories": [
+                "Reviews",
+                "Jews and Jewishness",
+                "Reading, Writing, and Publishing"
+              ],
+              "section": "culture",
+              "kind": "criticism"
+            },
+            {
+              "title": "Prester James",
+              "url": "https://www.nplusonemag.com/issue-55/fiction-drama/prester-james/",
+              "published_at": "2026-12-16T15:23:14Z",
+              "author": "Sam Lipsyte",
+              "publisher_categories": [
+                "Fiction and Drama"
+              ],
+              "section": "literature",
+              "kind": "fiction / drama"
+            },
+            {
+              "title": "Hanukkah Spectacular",
+              "url": "https://www.nplusonemag.com/issue-55/fiction-drama/hanukkah-spectacular/",
+              "published_at": "2026-12-16T15:22:53Z",
+              "author": "Max Posner",
+              "publisher_categories": [
+                "Fiction and Drama",
+                "Jews and Jewishness"
+              ],
+              "section": "literature",
+              "kind": "fiction / drama"
+            },
+            {
+              "title": "Protein Nation",
+              "url": "https://www.nplusonemag.com/issue-55/the-intellectual-situation/protein-nation/",
+              "published_at": "2026-12-16T15:22:50Z",
+              "author": "The Editors",
+              "publisher_categories": [
+                "The Intellectual Situation",
+                "American Politics",
+                "Science and Technology"
+              ],
+              "section": "culture",
+              "kind": null
+            }
+          ]
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T12:08:14Z",
+  "generated_at": "2026-12-28T12:13:51Z",
   "items": [
     {
       "id": "897bc92fdcd07e77f3c5",
@@ -726,6 +726,146 @@
       "kind": null,
       "publisher_categories": [],
       "access": "unknown"
+    },
+    {
+      "id": "c50cbb12528286727109",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Activists Demand Closure of Immigrant Detention Camp in Buffalo, New York",
+      "url": "https://www.democracynow.org/2026/12/23/headlines/activists_demand_closure_of_immigrant_detention_camp_in_buffalo_new_york",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-23T00:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
+    },
+    {
+      "id": "af27d31afe6945f49389",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Trump Confirms His Administration Reached an Agreement to Sell Red Cross Headquarters to His Library Foundation",
+      "url": "https://www.democracynow.org/2026/12/23/headlines/trump_confirms_his_administration_reached_an_agreement_to_sell_red_cross_headquarters_to_his_library_foundation",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-23T00:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
+    },
+    {
+      "id": "adf1ba010b4b95b9ef58",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "New Complaint from Immigrant Rights Groups Calls for Probe into Krome ICE Jail and Baker Correctional Institution",
+      "url": "https://www.democracynow.org/2026/12/23/headlines/new_complaint_from_immigrants_rights_groups_calls_for_probe_into_krome_ice_jail_and_baker_correctional_institution",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-23T00:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
+    },
+    {
+      "id": "a7605eed670bfdfd8785",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "DHS Fires Agent Who Fatally Shot Colombian Immigrant in Maine",
+      "url": "https://www.democracynow.org/2026/12/23/headlines/dhs_fires_agent_who_fatally_shot_colombian_immigrant_in_maine",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-23T00:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
+    },
+    {
+      "id": "a01e659f600181fe1d6d",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "ProPublica: Trump and His Sons Used World Liberty Financial to Move $366 Million",
+      "url": "https://www.democracynow.org/2026/12/23/headlines/propublica_trump_and_his_sons_used_world_liberty_financial_to_move_366_million",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-23T00:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
+    },
+    {
+      "id": "52520a730765d8558306",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Israeli Prime Minister Eisenkot Meets with Trump at Mar-a-Lago",
+      "url": "https://www.democracynow.org/2026/12/23/headlines/israeli_prime_minister_eisenkot_meets_with_trump_at_mar_a_lago",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-23T00:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
+    },
+    {
+      "id": "5144f64ae3cf74968e5b",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "12-Day-Old Boy Dies of Hypothermia in Gaza",
+      "url": "https://www.democracynow.org/2026/12/23/headlines/12_day_old_boy_dies_of_hypothermia_in_gaza",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-23T00:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
+    },
+    {
+      "id": "461b0616e1d91d0a0d41",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Ansar Allah Claims Saudi Strike on Camp Killed 19 People in Yemen",
+      "url": "https://www.democracynow.org/2026/12/23/headlines/ansar_allah_claims_saudi_strike_on_camp_killed_19_people",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-23T00:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
+    },
+    {
+      "id": "45e0623486be80092906",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Mexican Immigrant Arrested with Her Father in Viral Video Released from Custody",
+      "url": "https://www.democracynow.org/2026/12/23/headlines/mexican_immigrant_arrested_with_her_father_in_viral_video_released_from_custody",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-23T00:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
+    },
+    {
+      "id": "13dec963de0762a1854b",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "NYT : U.S. Military Preparing for Possible Strikes on Cuba",
+      "url": "https://www.democracynow.org/2026/12/23/headlines/nyt_us_military_preparing_for_possible_strikes_on_cuba",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-23T00:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
     },
     {
       "kind": null,
@@ -2530,6 +2670,182 @@
         "reportage",
         "Silicon Valley",
         "technology"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "2ec149279ce2e44fd22d",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "The Smell of Fear",
+      "url": "https://www.nplusonemag.com/issue-55/essays/the-smell-of-fear/",
+      "author": "Stephen Squibb",
+      "published_at": "2026-12-16T15:23:19Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "Essays",
+        "Art and Architecture",
+        "Fashion"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "de972f2732a22790b8dd",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "On the Jewish Question in the 21st Century",
+      "url": "https://www.nplusonemag.com/issue-55/reviews/on-the-jewish-question-in-the-21st-century/",
+      "author": "Alec Israeli",
+      "published_at": "2026-12-16T15:23:16Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "criticism",
+      "publisher_categories": [
+        "Reviews",
+        "Jews and Jewishness",
+        "Reading, Writing, and Publishing"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "d02a037f38ad5ccf93a7",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Prester James",
+      "url": "https://www.nplusonemag.com/issue-55/fiction-drama/prester-james/",
+      "author": "Sam Lipsyte",
+      "published_at": "2026-12-16T15:23:14Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "76b585376bae9f756cba",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Hanukkah Spectacular",
+      "url": "https://www.nplusonemag.com/issue-55/fiction-drama/hanukkah-spectacular/",
+      "author": "Max Posner",
+      "published_at": "2026-12-16T15:22:53Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama",
+        "Jews and Jewishness"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "f4d772ae9fad40ad7499",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Protein Nation",
+      "url": "https://www.nplusonemag.com/issue-55/the-intellectual-situation/protein-nation/",
+      "author": "The Editors",
+      "published_at": "2026-12-16T15:22:50Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "The Intellectual Situation",
+        "American Politics",
+        "Science and Technology"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "e664579c965a717f1cef",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Tiepolo at the Pool",
+      "url": "https://www.nplusonemag.com/issue-55/fiction-drama/tiepolo-at-the-pool/",
+      "author": "Isabella Trimboli",
+      "published_at": "2026-12-16T15:21:54Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "e26e2833a0058a5299c7",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Word-Work",
+      "url": "https://www.nplusonemag.com/issue-55/reviews/word-work/",
+      "author": "Tiana Reid",
+      "published_at": "2026-12-16T15:21:10Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "criticism",
+      "publisher_categories": [
+        "Reviews",
+        "Race and Racism",
+        "Reading, Writing, and Publishing"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "9e5dfe6b2a2ae8386f34",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "True Singapore Ghost Stories",
+      "url": "https://www.nplusonemag.com/issue-55/essays/true-singapore-ghost-stories/",
+      "author": "Sandi Tan",
+      "published_at": "2026-12-16T15:21:07Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "Essays",
+        "Art and Architecture",
+        "Colonialism",
+        "My Life and Times"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "a7940dc4061f5acfd7da",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "The Wave and the Wall",
+      "url": "https://www.nplusonemag.com/issue-55/the-intellectual-situation/the-wave-and-the-wall/",
+      "author": "The Editors",
+      "published_at": "2026-12-16T15:20:58Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "The Intellectual Situation",
+        "American Politics",
+        "Race and Racism",
+        "The Law"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "226455b9432c3a3e9c81",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Children of a Lesser God",
+      "url": "https://www.nplusonemag.com/issue-55/reviews/children-of-a-lesser-god/",
+      "author": "Jahnavi Mehta",
+      "published_at": "2026-12-16T15:19:27Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "criticism",
+      "publisher_categories": [
+        "Reviews",
+        "Reading, Writing, and Publishing"
       ],
       "access": "unknown"
     },
@@ -6644,6 +6960,182 @@
       "access": "unknown"
     },
     {
+      "id": "18767489497e5a4c4308",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Attention",
+      "url": "https://www.nplusonemag.com/issue-54/fiction-drama/attention/",
+      "author": "Walker Caplan",
+      "published_at": "2026-09-01T14:26:32Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "7dd0c7837b2ce1ea9df7",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "The Parties",
+      "url": "https://www.nplusonemag.com/issue-54/fiction-drama/the-parties/",
+      "author": "Chad Harbach",
+      "published_at": "2026-09-01T14:26:26Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "f4bd4ba6aa6c43482fcd",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Heaven’s Melodic Strains",
+      "url": "https://www.nplusonemag.com/issue-54/essays/heavens-melodic-strains/",
+      "author": "Colin Vanderburg",
+      "published_at": "2026-09-01T14:26:24Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "Essays",
+        "Music",
+        "My Life and Times"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "cf1c75d4292b86a21236",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Orange Era",
+      "url": "https://www.nplusonemag.com/issue-54/reviews/orange-era/",
+      "author": "Dushko Petrovich Córdova",
+      "published_at": "2026-09-01T14:26:21Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "criticism",
+      "publisher_categories": [
+        "Reviews",
+        "American Politics",
+        "Art and Architecture",
+        "Coronavirus",
+        "Ecology"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "c7146eb72e0a44908bea",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "The Right Reform Rabbi",
+      "url": "https://www.nplusonemag.com/issue-54/reviews/the-right-reform-rabbi/",
+      "author": "Aaron Jakes",
+      "published_at": "2026-09-01T14:26:19Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "criticism",
+      "publisher_categories": [
+        "Reviews",
+        "American Politics",
+        "Jews and Jewishness",
+        "Religion"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "8fb7c159462b68e71620",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Old Directions",
+      "url": "https://www.nplusonemag.com/issue-54/the-intellectual-situation/old-directions/",
+      "author": "The Editors",
+      "published_at": "2026-09-01T14:25:47Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "The Intellectual Situation",
+        "Reading, Writing, and Publishing"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "17a302936cbb162ce3bf",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Anything You Want",
+      "url": "https://www.nplusonemag.com/issue-54/fiction-drama/anything-you-want/",
+      "author": "Maria Marchinkoski",
+      "published_at": "2026-09-01T14:25:43Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "b611554f1a7fb58a9ff3",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Two Stories",
+      "url": "https://www.nplusonemag.com/issue-54/fiction-drama/two-stories-5/",
+      "author": "Mohamed Kheir",
+      "published_at": "2026-09-01T14:25:40Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama",
+        "Translation"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "cccd9b9e244b93cee7c9",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Adventures in Capitalism",
+      "url": "https://www.nplusonemag.com/issue-54/fiction-drama/adventures-in-capitalism/",
+      "author": "Martin Riker",
+      "published_at": "2026-09-01T14:25:38Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama",
+        "Money and Power"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "36383c958d2c2d7ccbf5",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Michel and Mom",
+      "url": "https://www.nplusonemag.com/issue-54/essays/michel-and-mom/",
+      "author": "Leigh Claire La Berge",
+      "published_at": "2026-09-01T14:25:36Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "Essays",
+        "Love and Sex",
+        "My Life and Times",
+        "The Academy",
+        "Theory and Philosophy"
+      ],
+      "access": "unknown"
+    },
+    {
       "section": null,
       "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
@@ -6810,6 +7302,22 @@
       "access": "unknown"
     },
     {
+      "id": "c27120c65426556cf3e5",
+      "source_id": "new-socialist",
+      "source": "New Socialist",
+      "title": "Missing the Wood for the Palms",
+      "url": "https://newsocialist.org.uk/missing-the-wood-for-the-palms/",
+      "author": "Justin Davis",
+      "published_at": "2026-05-27T23:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Books"
+      ],
+      "access": "unknown"
+    },
+    {
       "id": "f4dc8e68536bd7c669ee",
       "source_id": "wire",
       "source": "The Wire",
@@ -6824,6 +7332,203 @@
       "access": "unknown"
     },
     {
+      "id": "72e25ae49f4c6ba1bcd1",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Joint Enterprise",
+      "url": "https://www.nplusonemag.com/issue-53/fiction-drama/joint-enterprise/",
+      "author": "David Wingrave",
+      "published_at": "2026-05-05T13:22:11Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "81c6842c0e3097a56b25",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Unmasking Historical Legacies",
+      "url": "https://www.nplusonemag.com/issue-53/fiction-drama/unmasking-historical-legacies/",
+      "author": "Angelo Hernandez Sias",
+      "published_at": "2026-05-05T13:22:07Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama",
+        "Love and Sex"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "8554694f54d6c034a4f1",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Empires Without Borders",
+      "url": "https://www.nplusonemag.com/issue-53/reviews/empires-without-borders/",
+      "author": "Dennis M. Hogan",
+      "published_at": "2026-05-05T13:21:59Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "criticism",
+      "publisher_categories": [
+        "Reviews",
+        "American Politics",
+        "Colonialism",
+        "Politics"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "752fab1e23f835eabec5",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Looking Like a State",
+      "url": "https://www.nplusonemag.com/issue-53/reviews/looking-like-a-state/",
+      "author": "Mariana Mogilevich",
+      "published_at": "2026-05-05T13:21:56Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "criticism",
+      "publisher_categories": [
+        "Reviews",
+        "Film",
+        "Money and Power",
+        "New York"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "5b69aed1a96533f677e0",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Mohammed Shatta",
+      "url": "https://www.nplusonemag.com/issue-53/fiction-drama/mohammed-shatta/",
+      "author": "Yasser Abdellatif",
+      "published_at": "2026-05-05T13:21:50Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama",
+        "Love and Sex",
+        "Translation"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "efebc774555ad29a3ef2",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Beckley Furnace Road",
+      "url": "https://www.nplusonemag.com/issue-53/fiction-drama/beckley-furnace-road/",
+      "author": "Gillian Linden",
+      "published_at": "2026-05-05T13:21:48Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "88b527def667d44d1d14",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Go Fish",
+      "url": "https://www.nplusonemag.com/issue-53/essays/go-fish/",
+      "author": "Grace Glass",
+      "published_at": "2026-05-05T13:21:43Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "Essays",
+        "Ecology",
+        "My Life and Times",
+        "Science and Technology"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "1d7346e29f3fb501303f",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Resort to Boulder",
+      "url": "https://www.nplusonemag.com/issue-53/essays/resort-to-boulder/",
+      "author": "Will Tavlin",
+      "published_at": "2026-05-05T13:21:33Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "Essays",
+        "Film",
+        "Money and Power"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "4f505b69dcab4b20dede",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Crazy Bastards",
+      "url": "https://www.nplusonemag.com/issue-53/the-intellectual-situation/crazy-bastards/",
+      "author": "The Editors",
+      "published_at": "2026-05-05T13:21:11Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "The Intellectual Situation",
+        "American Politics",
+        "War"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "87ef3025a13f06c48803",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Wish You Were Her",
+      "url": "https://www.nplusonemag.com/issue-53/essays/wish-you-were-her/",
+      "author": "Mina Tavakoli",
+      "published_at": "2026-05-05T13:19:07Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "Essays",
+        "Culs de Sac",
+        "Music",
+        "My Life and Times"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "81b6e1b686975c494870",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "The High Style of the Hater",
+      "url": "https://www.nplusonemag.com/issue-53/reviews/the-high-style-of-the-hater/",
+      "author": "Nicholas Dames",
+      "published_at": "2026-05-04T18:21:23Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "criticism",
+      "publisher_categories": [
+        "Reviews",
+        "Reading, Writing, and Publishing",
+        "The Academy"
+      ],
+      "access": "unknown"
+    },
+    {
       "section": null,
       "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
@@ -6834,6 +7539,320 @@
       "url": "https://tolkajournal.org/read-online/declan-toohey-the-housesit/",
       "author": "Liam Harrison",
       "published_at": "2026-04-22T08:00:00Z",
+      "access": "unknown"
+    },
+    {
+      "id": "61a6b8b515b56c3fc54d",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "The Finishing Touch",
+      "url": "https://www.nplusonemag.com/issue-52/fiction-drama/the-finishing-touch/",
+      "author": "Walter Siti",
+      "published_at": "2026-01-14T15:29:38Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama",
+        "Translation"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "7ff74766e1fab10ff518",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Simpelveld",
+      "url": "https://www.nplusonemag.com/issue-52/fiction-drama/simpelveld/",
+      "author": "Nicholas Hamburger",
+      "published_at": "2026-01-14T15:29:34Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "6497761074375f5f22c1",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Reunion",
+      "url": "https://www.nplusonemag.com/issue-52/fiction-drama/reunion/",
+      "author": "Andrea More",
+      "published_at": "2026-01-14T15:29:31Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "18b4cfeb5d09bad7986f",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "In the Wages for Housework Archives",
+      "url": "https://www.nplusonemag.com/issue-52/essays/in-the-wages-for-housework-archives/",
+      "author": "Emily Callaci",
+      "published_at": "2026-01-14T15:29:26Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "Essays",
+        "Feminism",
+        "Reading, Writing, and Publishing"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "5bdcc1537ae675d1a6be",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Sinophobic Sinophilia",
+      "url": "https://www.nplusonemag.com/issue-52/the-intellectual-situation/sinophobic-sinophilia/",
+      "author": "The Editors",
+      "published_at": "2026-01-14T15:29:24Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "The Intellectual Situation",
+        "Foreign Affairs",
+        "Politics"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "0c498d2ddb05f5427e54",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "The Martian Ideology",
+      "url": "https://www.nplusonemag.com/issue-52/reviews/the-martian-ideology/",
+      "author": "Matthew Porges",
+      "published_at": "2026-01-14T15:28:28Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "criticism",
+      "publisher_categories": [
+        "Reviews",
+        "Science and Technology"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "77a8f16501f35adff229",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Not All Women",
+      "url": "https://www.nplusonemag.com/issue-52/reviews/not-all-women/",
+      "author": "Dayna Tortorici",
+      "published_at": "2026-01-14T15:28:16Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "criticism",
+      "publisher_categories": [
+        "Reviews",
+        "Feminism",
+        "Politics"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "85bff8d03b4299f6f54e",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Before the Flood",
+      "url": "https://www.nplusonemag.com/issue-52/reviews/before-the-flood/",
+      "author": "Han Zhang",
+      "published_at": "2026-01-14T15:28:11Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "criticism",
+      "publisher_categories": [
+        "Reviews",
+        "Film",
+        "Foreign Affairs"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "c3dea3a3261ecccb79ab",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Tsutomu: Code Name Storm",
+      "url": "https://www.nplusonemag.com/issue-52/fiction-drama/tsutomu-code-name-storm/",
+      "author": "Karen Tei Yamashita",
+      "published_at": "2026-01-14T15:27:51Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "8e2d1e5b642ab9157772",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "The Second-Term Aesthetic",
+      "url": "https://www.nplusonemag.com/issue-52/essays/the-second-term-aesthetic/",
+      "author": "Dushko Petrovich Córdova",
+      "published_at": "2026-01-14T15:27:21Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "Essays",
+        "American Politics",
+        "Art and Architecture"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "49defd08b49872646392",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Construction",
+      "url": "https://www.nplusonemag.com/issue-51/fiction-drama/construction/",
+      "author": "Elizabeth Schambelan",
+      "published_at": "2025-09-10T14:57:26Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "1bee20060c761143018d",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "The Mermaids Singing",
+      "url": "https://www.nplusonemag.com/issue-51/fiction-drama/the-mermaids-singing/",
+      "author": "Maria Marchinkoski",
+      "published_at": "2025-09-10T14:57:20Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "590a5de6774fc0591a53",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Experiences in Groups",
+      "url": "https://www.nplusonemag.com/issue-51/essays/experiences-in-groups/",
+      "author": "Lily Scherlis",
+      "published_at": "2025-09-10T14:57:16Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "Essays",
+        "My Life and Times",
+        "Politics",
+        "Theory and Philosophy"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "b22d83859f41f9f4b64c",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "The Deepest State",
+      "url": "https://www.nplusonemag.com/issue-51/reviews/the-deepest-state/",
+      "author": "Will Noah",
+      "published_at": "2025-09-10T14:57:13Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "criticism",
+      "publisher_categories": [
+        "Reviews",
+        "Politics",
+        "The Law"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "78f492e6eb62e5f308d1",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Lifetime Achievement",
+      "url": "https://www.nplusonemag.com/issue-51/essays/lifetime-achievement/",
+      "author": "Elias Rodriques",
+      "published_at": "2025-09-10T14:56:39Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "Essays",
+        "American Politics",
+        "Art and Architecture",
+        "Race and Racism"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "62a2e73b8463c9981a6c",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Unfit",
+      "url": "https://www.nplusonemag.com/issue-51/fiction-drama/unfit/",
+      "author": "Ariana Harwicz",
+      "published_at": "2025-09-10T14:56:36Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "literature",
+      "kind": "fiction / drama",
+      "publisher_categories": [
+        "Fiction and Drama",
+        "Translation"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "bb25e570843c3434e0ad",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Evasive Species",
+      "url": "https://www.nplusonemag.com/issue-51/reviews/evasive-species/",
+      "author": "Ben Philipps",
+      "published_at": "2025-09-10T14:56:33Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": "criticism",
+      "publisher_categories": [
+        "Reviews",
+        "Ecology",
+        "Poetry"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "8fd1b2e28a871963cac5",
+      "source_id": "nplusone",
+      "source": "n+1",
+      "title": "Large Language Muddle",
+      "url": "https://www.nplusonemag.com/issue-51/the-intellectual-situation/large-language-muddle/",
+      "author": "The Editors",
+      "published_at": "2025-09-10T14:56:17Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "The Intellectual Situation",
+        "Reading, Writing, and Publishing",
+        "Science and Technology",
+        "The Internet"
+      ],
       "access": "unknown"
     },
     {
@@ -6977,6 +7996,22 @@
       "access": "unknown"
     },
     {
+      "id": "cd612f767f1180316a3a",
+      "source_id": "new-socialist",
+      "source": "New Socialist",
+      "title": "The Last Social Democrat",
+      "url": "https://newsocialist.org.uk/the-last-social-democrat/",
+      "author": "Tom Blackburn",
+      "published_at": "2025-03-14T00:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Books"
+      ],
+      "access": "unknown"
+    },
+    {
       "id": "c551b30d0818eb653daf",
       "source_id": "datableed",
       "source": "Datableed",
@@ -7005,6 +8040,54 @@
       "access": "unknown"
     },
     {
+      "id": "ede5cec5507ff011fe0d",
+      "source_id": "new-socialist",
+      "source": "New Socialist",
+      "title": "Is the Working Class Back?",
+      "url": "https://newsocialist.org.uk/is-the-working-class-back/",
+      "author": "Dan Evans",
+      "published_at": "2024-11-20T00:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Essays"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "8c127c4092ea5b59bcfe",
+      "source_id": "new-socialist",
+      "source": "New Socialist",
+      "title": "“The lifesource of the ‘Israeli’ war machine”",
+      "url": "https://newsocialist.org.uk/interview-with-energy-embargo-for-palestine/",
+      "author": "Energy Embargo for Palestine",
+      "published_at": "2024-11-09T00:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "From the River to the Sea"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "13e647806c4c819cfdc0",
+      "source_id": "new-socialist",
+      "source": "New Socialist",
+      "title": "The Production of Death",
+      "url": "https://newsocialist.org.uk/the-production-of-death/",
+      "author": "josie sparrow",
+      "published_at": "2024-11-08T00:00:00Z",
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "From the River to the Sea"
+      ],
+      "access": "unknown"
+    },
+    {
       "id": "feb4e92454852da01492",
       "source_id": "poetry-foundation",
       "source": "Poetry Foundation / Poetry magazine",
@@ -7019,6 +8102,19 @@
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
     },
     {
+      "id": "fe8713f32e4624a300af",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Beatriz Zamora: The Lost Works",
+      "url": "https://brooklynrail.org/2026/12/artseen/beatriz-zamora-the-lost-works/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "fdfc9059ab1a07f6e508",
       "source_id": "texte-zur-kunst",
       "source": "Texte zur Kunst",
@@ -7031,6 +8127,19 @@
       "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-28T12:08:14Z"
+    },
+    {
+      "id": "fd1c8454f7707ce0bae6",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Bogdan Perzyński: Crazy Shit. Everything is Cool.",
+      "url": "https://brooklynrail.org/2026/12/artseen/bogdan-perzynski-crazy-shit-everything-is-cool/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
     },
     {
       "id": "fc7cc4f58b0c6b4034d0",
@@ -7058,6 +8167,20 @@
       "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-28T12:08:14Z"
+    },
+    {
+      "id": "fa8f9ffcf6d4d2d74100",
+      "source_id": "bomb",
+      "source": "BOMB (painting)",
+      "title": "Max Ruf by Carrie Rudd",
+      "url": "https://bombmagazine.org/articles/2026/12/14/max-ruf-by-carrie-rudd/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
     },
     {
       "id": "f962c0f02ac73af1e238",
@@ -7115,6 +8238,19 @@
       "metadata_checked": "2026-12-28T12:08:14Z"
     },
     {
+      "id": "f084ea84b0c498ce02b9",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "The Lost World: The Art of Minnie Evans",
+      "url": "https://brooklynrail.org/2026/12/artseen/the-lost-world-the-art-of-minnie-evans/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "ec28478bcd433c6a8b50",
       "source_id": "tank",
       "source": "Tank",
@@ -7123,6 +8259,19 @@
       "author": null,
       "published_at": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "eb1d5956864ea6bf5807",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Gavin Kenyon: Terpsichore",
+      "url": "https://brooklynrail.org/2026/12/artseen/gavin-kenyon-terpsichore/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
       "section": "culture",
       "kind": null,
       "access": "unknown"
@@ -7169,6 +8318,19 @@
       "access": "unknown"
     },
     {
+      "id": "e9004edbbb7c055af800",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Chakaia Booker: Unpacked",
+      "url": "https://brooklynrail.org/2026/12/artseen/chakaia-booker-unpacked/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "e78f44c61c870b413dbc",
       "source_id": "tank",
       "source": "Tank",
@@ -7177,6 +8339,58 @@
       "author": null,
       "published_at": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "e531ed0627bbe44670ac",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Nancy Rexroth: Secrets of My Power",
+      "url": "https://brooklynrail.org/2026/12/artseen/nancy-rexroth-secrets-of-my-power/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "e4716e943db7c091d938",
+      "source_id": "bomb",
+      "source": "BOMB (painting)",
+      "title": "Louis Eisner by Addis Goldman",
+      "url": "https://bombmagazine.org/articles/2026/11/02/louis-eisner-by-addis-goldman/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "e2bda0002c4863ac8f1a",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Rebecca Morris: #35",
+      "url": "https://brooklynrail.org/2026/12/artseen/rebecca-morris-35/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "e1f63e6ba0af651526d7",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Cameron Patricia Downey: get you a straw",
+      "url": "https://brooklynrail.org/2026/12/artseen/cameron-patricia-downey-get-you-a-straw/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
       "section": "culture",
       "kind": null,
       "access": "unknown"
@@ -7222,6 +8436,19 @@
       "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-28T12:08:14Z"
+    },
+    {
+      "id": "d95df57aa3899dcf8502",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Bacon / de Kooning",
+      "url": "https://brooklynrail.org/2026/12/artseen/bacon-de-kooning/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
     },
     {
       "id": "d83c6fa4ee5e952a242c",
@@ -7348,6 +8575,19 @@
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
     },
     {
+      "id": "cc32c75c0feb3da388a1",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Lorna Simpson: Previous & Ongoing",
+      "url": "https://brooklynrail.org/2026/12/artseen/lorna-simpson-previous-and-ongoing/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "ca8dab7627659cba339d",
       "source_id": "larb",
       "source": "Los Angeles Review of Books",
@@ -7373,6 +8613,20 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+    },
+    {
+      "id": "c84ca6b11a77a28120d4",
+      "source_id": "bomb",
+      "source": "BOMB (painting)",
+      "title": "Ouattara Watts by Matt Moment",
+      "url": "https://bombmagazine.org/articles/2026/12/07/ouattara-watts-by-matt-moment/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
     },
     {
       "id": "c765525dd1d87eaa38d2",
@@ -7401,6 +8655,46 @@
       "access": "unknown"
     },
     {
+      "id": "c4d3d80a23fd5d1b3f6d",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "LONNIE HOLLEY with Marcus Civin",
+      "url": "https://brooklynrail.org/2026/12/in-conversation/lonnie-holley-with-marcus-civin/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "c4521570a1c5e7394592",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Tobias Pils: Vincent van Gogh",
+      "url": "https://brooklynrail.org/2026/12/artseen/tobias-pils-vincent-van-gogh/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "c158eb3e7c8bcaab30f1",
+      "source_id": "bomb",
+      "source": "BOMB (painting)",
+      "title": "iris yirei hu by Chava Maeve Krivchenia",
+      "url": "https://bombmagazine.org/articles/2026/12/02/iris-yirei-hu-by-chava-maeve-krivchenia/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
+    },
+    {
       "id": "bf722ac7380d819a5958",
       "source_id": "larb",
       "source": "Los Angeles Review of Books",
@@ -7409,6 +8703,19 @@
       "author": null,
       "published_at": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "be2ad9b2b11cd7fc6957",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "artport: A History of Internet Art",
+      "url": "https://brooklynrail.org/2026/12/art-technology/artport-a-history-of-internet-art/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
       "section": "culture",
       "kind": null,
       "access": "unknown"
@@ -7425,6 +8732,20 @@
       "section": "culture",
       "kind": null,
       "access": "unknown"
+    },
+    {
+      "id": "bc5b595c07738ee722fa",
+      "source_id": "bomb",
+      "source": "BOMB (painting)",
+      "title": "Katherine Bradford by Rosemary Mahoney",
+      "url": "https://bombmagazine.org/articles/2026/12/15/katherine-bradford-by-rosemary-mahoney/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
     },
     {
       "id": "b93ec05699cc9e22b78c",
@@ -7480,6 +8801,19 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+    },
+    {
+      "id": "b4a11a7fd697c79d4fb0",
+      "source_id": "bomb",
+      "source": "BOMB (painting)",
+      "title": "Michael Assiff by Marcus Civin",
+      "url": "https://bombmagazine.org/articles/2026/10/14/michael-assiff-by-marcus-civin/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
     },
     {
       "id": "b47c6124c5eaa91a448c",
@@ -7561,6 +8895,19 @@
       "access": "unknown"
     },
     {
+      "id": "a96dfa8d6382decbf07c",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Noguchi to Asawa: Designing Postwar America",
+      "url": "https://brooklynrail.org/2026/12/artseen/noguchi-to-asawa-designing-postwar-america/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "a471b6330db3e2a82ef8",
       "source_id": "triple-ampersand",
       "source": "&&&",
@@ -7628,6 +8975,19 @@
       "access": "unknown"
     },
     {
+      "id": "9fb2d785e627321d589f",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Michael Armitage: The Promise of Change",
+      "url": "https://brooklynrail.org/2026/12/artseen/michael-armitage-the-promise-of-change/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "9f6c23d19cd6d970128d",
       "source_id": "larb",
       "source": "Los Angeles Review of Books",
@@ -7636,6 +8996,32 @@
       "author": null,
       "published_at": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "9edcc0cc9da8baeade7c",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "RAGNAR KJARTANSSON with Douglas Dreishpoon",
+      "url": "https://brooklynrail.org/2026/12/in-conversation/ragnar-kjartansson-with-douglas-dreishpoon/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "9cabb7236b1343c15c63",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Max Ruf: Racing Thoughts, Radio, a Room",
+      "url": "https://brooklynrail.org/2026/12/artseen/max-ruf-racing-thoughts-radio-a-room/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
       "section": "culture",
       "kind": null,
       "access": "unknown"
@@ -7722,6 +9108,19 @@
       "issue_url": "https://greyroom.org/issues/105/"
     },
     {
+      "id": "8d1bfb7756d7a076cf12",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Ten Kings of Hell: The Afterlife in Medieval Korea",
+      "url": "https://brooklynrail.org/2026/12/artseen/ten-kings-of-hell-the-afterlife-in-medieval-korea/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "884aec9e527ba8289fab",
       "source_id": "tank",
       "source": "Tank",
@@ -7769,6 +9168,19 @@
       "author": null,
       "published_at": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "8206cda229c38f885391",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Thomas Nozkowski: The Mysterious Beauty of Everything",
+      "url": "https://brooklynrail.org/2026/11/artseen/thomas-nozkowski-the-mysterious-beauty-of-everything/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
       "section": "culture",
       "kind": null,
       "access": "unknown"
@@ -7897,6 +9309,19 @@
       "issue_url": "https://greyroom.org/issues/105/"
     },
     {
+      "id": "75a1d2a69baa45331eac",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Doug Aitken: HOWL",
+      "url": "https://brooklynrail.org/2026/12/artseen/doug-aitken-howl/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "751c62e6d7e1827685ae",
       "source_id": "larb",
       "source": "Los Angeles Review of Books",
@@ -7951,6 +9376,19 @@
       "access": "unknown"
     },
     {
+      "id": "6b04503eed4de8277977",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Arturo Kameya: Clavo torcido no teme martillo / A bent nail fears no hammer",
+      "url": "https://brooklynrail.org/2026/12/artseen/arturo-kameya-clavo-torcido-no-teme-martillo-a-bent-nail-fears-no-hammer/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "6a344477204590e4cbbd",
       "source_id": "tank",
       "source": "Tank",
@@ -7959,6 +9397,19 @@
       "author": null,
       "published_at": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "697a8dd968741081af9e",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Henry Curchod: LOTTO",
+      "url": "https://brooklynrail.org/2026/12/artseen/henry-curchod-lotto/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
       "section": "culture",
       "kind": null,
       "access": "unknown"
@@ -7976,6 +9427,32 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+    },
+    {
+      "id": "689efb7feade82c31fed",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "The Best Art Books of 2026",
+      "url": "https://brooklynrail.org/2026/12/art_books/the-best-art-books-of-2026/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "66ce184b31eaf164e13f",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Heidi Lau: Ouroboros",
+      "url": "https://brooklynrail.org/2026/12/artseen/heidi-lau-ouroboros/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
     },
     {
       "id": "624e91981020251479bd",
@@ -7999,6 +9476,45 @@
       "author": null,
       "published_at": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "61a5a0fa7dc9ee07998b",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Loren Munk: Time & Place",
+      "url": "https://brooklynrail.org/2026/12/artseen/loren-munk-time-and-place/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "609172cb7c4a70f9f93c",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Ibrahim Said: Shaping Time",
+      "url": "https://brooklynrail.org/2026/12/artseen/ibrahim-said-shaping-time/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "5f4941791e008c701b40",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Signatures",
+      "url": "https://brooklynrail.org/2026/12/criticspage/on-signatures/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
       "section": "culture",
       "kind": null,
       "access": "unknown"
@@ -8044,6 +9560,19 @@
       "access": "unknown"
     },
     {
+      "id": "543e5aa1fb555e729056",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Thornton Dial and Sanford Kogan: Becoming",
+      "url": "https://brooklynrail.org/2026/12/artseen/thornton-dial-and-sanford-kogan-becoming/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "51bb6116a17a0a517691",
       "source_id": "poetry-foundation",
       "source": "Poetry Foundation / Poetry magazine",
@@ -8084,6 +9613,19 @@
       "access": "unknown"
     },
     {
+      "id": "4fe37d3ae06d590f7519",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "SARAH LUCAS & CERITH WYN EVANS with Amanda Gluibizzi",
+      "url": "https://brooklynrail.org/2026/12/in-conversation/sarah-lucas-and-cerith-wyn-evans-with-amanda-gluibizzi/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "4fc59ee81c007f528512",
       "source_id": "tank",
       "source": "Tank",
@@ -8092,6 +9634,32 @@
       "author": null,
       "published_at": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "4f91d113293b9953274b",
+      "source_id": "bomb",
+      "source": "BOMB (painting)",
+      "title": "Oscar yi Hou by Hanna Dobroszycki",
+      "url": "https://bombmagazine.org/articles/2026/09/28/oscar-yi-hou-by-hanna-dobroszycki/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "4df57990c8537167b7c0",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Erik Lindman: Perceval",
+      "url": "https://brooklynrail.org/2026/12/artseen/erik-lindman-perceval/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
       "section": "culture",
       "kind": null,
       "access": "unknown"
@@ -8125,6 +9693,19 @@
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
       "metadata_checked": "2026-12-28T12:08:14Z"
+    },
+    {
+      "id": "4571c308715c708b2302",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Picasso-Bacon: What It Feels Like to Be Human",
+      "url": "https://brooklynrail.org/2026/12/artseen/picasso-bacon-what-it-feels-like-to-be-human/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
     },
     {
       "id": "42949f164fc49a2dc861",
@@ -8168,6 +9749,19 @@
       "access": "unknown"
     },
     {
+      "id": "407df1b6ff53cc1231cf",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Tom Thayer: A Biography of the Sun",
+      "url": "https://brooklynrail.org/2026/12/artseen/tom-thayer-a-biography-of-the-sun/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "3f7ad0230dc7ddb92f48",
       "source_id": "poetry-foundation",
       "source": "Poetry Foundation / Poetry magazine",
@@ -8180,6 +9774,45 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+    },
+    {
+      "id": "3d2a19e02af2a7b1cb1c",
+      "source_id": "bomb",
+      "source": "BOMB (painting)",
+      "title": "Lubaina Himid by Ksenia M. Soboleva",
+      "url": "https://bombmagazine.org/articles/2026/11/04/lubaina-himid-by-ksenia-m-soboleva/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "3cd2ffbb3f7c257a8f63",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "IBRAHIM MAHAMA with Zoé Whitley",
+      "url": "https://brooklynrail.org/2026/12/in-conversation/in-conversation-ibrahim-mahama-with-zoe-whitley/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "3b1df6e35ddd0df67f7e",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Victoire Bourgois: Bathing by moonlight",
+      "url": "https://brooklynrail.org/2026/12/artseen/victoire-bourgois-bathing-by-moonlight/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
     },
     {
       "id": "39937a30c267067b4585",
@@ -8230,6 +9863,19 @@
       "author": null,
       "published_at": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "33ef57856d0137ec4226",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "The Aldrich Decennial: I am what is around me",
+      "url": "https://brooklynrail.org/2026/12/artseen/the-aldrich-decennial-i-am-what-is-around-me/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
       "section": "culture",
       "kind": null,
       "access": "unknown"
@@ -8344,6 +9990,19 @@
       "issue_url": "https://greyroom.org/issues/105/"
     },
     {
+      "id": "261c62a3e2ba5e5105a4",
+      "source_id": "bomb",
+      "source": "BOMB (painting)",
+      "title": "Firelei Báez by Ekow Eshun",
+      "url": "https://bombmagazine.org/articles/2026/09/15/firelei-baez-by-ekow-eshun/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "24ce941b5d1c8b9b9212",
       "source_id": "tank",
       "source": "Tank",
@@ -8352,6 +10011,19 @@
       "author": null,
       "published_at": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
+      "id": "24a512feac1e37d54b21",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Joanne Robertson: Evening was blue",
+      "url": "https://brooklynrail.org/2026/12/artseen/joanne-robertson-evening-was-blue/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
       "section": "culture",
       "kind": null,
       "access": "unknown"
@@ -8371,6 +10043,19 @@
       "issue_url": "https://greyroom.org/issues/105/"
     },
     {
+      "id": "242a0ffb6a22345b85c3",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Xylor Jane: Paintings for People",
+      "url": "https://brooklynrail.org/2026/12/artseen/xylor-jane-paintings-for-people/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "2231aaec669fc345b8c5",
       "source_id": "poetry-foundation",
       "source": "Poetry Foundation / Poetry magazine",
@@ -8383,6 +10068,19 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+    },
+    {
+      "id": "1ee9629a24294dc163e5",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "A sustained becoming: Studio Museum Artists in Residence 2026",
+      "url": "https://brooklynrail.org/2026/12/artseen/a-sustained-becoming-studio-museum-artists-in-residence-2026/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
     },
     {
       "author": null,
@@ -8477,6 +10175,19 @@
       "access": "unknown"
     },
     {
+      "id": "187116b207b66f6abd9d",
+      "source_id": "bomb",
+      "source": "BOMB (painting)",
+      "title": "Danielle Mckinney by Salomé Gómez-Upegui",
+      "url": "https://bombmagazine.org/articles/2026/08/26/danielle-mckinney-by-salomé-gómez-upegui/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "17a0e9a42a5310f7ba6d",
       "source_id": "poetry-foundation",
       "source": "Poetry Foundation / Poetry magazine",
@@ -8518,6 +10229,19 @@
       "access": "unknown"
     },
     {
+      "id": "119c53ad252b8e487ff9",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Eric Fischl: In Pursuit of Pleasure",
+      "url": "https://brooklynrail.org/2026/12/artseen/eric-fischl-in-pursuit-of-pleasure/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "1142c0d4169206fbbfba",
       "source_id": "tank",
       "source": "Tank",
@@ -8542,6 +10266,20 @@
       "section": "culture",
       "kind": null,
       "access": "unknown"
+    },
+    {
+      "id": "0d96b4c7fee045620c96",
+      "source_id": "bomb",
+      "source": "BOMB (painting)",
+      "title": "An Oral History Excerpt with Candida Alvarez by Kellie Jones",
+      "url": "https://bombmagazine.org/articles/2026/12/15/an-oral-history-excerpt-with-candida-alvarez-by-kellie-jones/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-28T12:13:51Z"
     },
     {
       "id": "0d27915739f578ca21e5",
@@ -8596,6 +10334,19 @@
       "access": "unknown"
     },
     {
+      "id": "0a1465bf5cc2522bbb2b",
+      "source_id": "brooklyn-rail",
+      "source": "The Brooklyn Rail",
+      "title": "Of Other Worlds",
+      "url": "https://brooklynrail.org/2026/12/artseen/of-other-worlds/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
+    },
+    {
       "id": "08054c5d8455221ba055",
       "source_id": "poetry-foundation",
       "source": "Poetry Foundation / Poetry magazine",
@@ -8638,6 +10389,19 @@
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
       "metadata_checked": "2026-12-28T12:08:14Z"
+    },
+    {
+      "id": "03992c4d70b0e44ab312",
+      "source_id": "bomb",
+      "source": "BOMB (painting)",
+      "title": "Deborah Buck by Annabel Keenan",
+      "url": "https://bombmagazine.org/articles/2026/11/30/deborah-buck-by-annabel-keenan/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-28T12:13:51Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown"
     },
     {
       "id": "027dde30f60943c1d6ed",

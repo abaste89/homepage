@@ -285,9 +285,9 @@
       ],
       "listing_url": "https://newsocialist.org.uk/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-feed-and-robots-verified",
       "notes": "",
       "permitted_sections": [
         "politics"
@@ -608,16 +608,19 @@
       "homepage": "https://www.democracynow.org/",
       "default_section": "politics",
       "default_kind": null,
-      "adapter": "rss",
+      "adapter": "listing",
       "feed_urls": [
         "https://www.democracynow.org/feeds/headlines.rss",
         "https://www.democracynow.org/democracynow.rss"
       ],
-      "listing_url": "https://www.democracynow.org/",
-      "listing": {},
-      "enabled": false,
+      "listing_url": "https://www.democracynow.org/headlines",
+      "listing": {
+        "include_regex": "^/\\d{4}/\\d{1,2}/\\d{1,2}/headlines/[^/ ]+ ",
+        "max_items": 18
+      },
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-listing-and-robots-verified",
       "notes": "Text daily headlines and features only; no duplicate podcast feed.",
       "permitted_sections": [
         "politics"
@@ -626,7 +629,10 @@
         "original_homepage_id": null,
         "politics_register": true
       },
-      "entry_url_include": "^/\\d{4}/\\d{1,2}/\\d{1,2}/headlines/[^/]+"
+      "entry_url_include": "^/\\d{4}/\\d{1,2}/\\d{1,2}/headlines/[^/]+",
+      "article_metadata": {
+        "max_new_items": 10
+      }
     },
     {
       "id": "e-flux",
@@ -736,15 +742,31 @@
       "id": "brooklyn-rail",
       "name": "The Brooklyn Rail",
       "homepage": "https://brooklynrail.org/",
-      "default_section": null,
+      "default_section": "culture",
       "default_kind": null,
       "adapter": "listing",
       "feed_urls": [],
       "listing_url": "https://brooklynrail.org/",
-      "listing": {},
-      "enabled": false,
+      "listing": {
+        "include_regex": "^/\\d{4}/\\d{2}/(?:art|art_books|art-technology|artseen|artonic|architecture|books|criticspage|dance|in-conversation|film|music|theater|poetry|fiction)/[^/ ]+/? ",
+        "exclude_regex": " Read more ",
+        "max_items": 40,
+        "path_rules": [
+          {
+            "pattern": "/poetry/",
+            "section": "literature",
+            "kind": "poetry"
+          },
+          {
+            "pattern": "/fiction/",
+            "section": "literature",
+            "kind": "fiction"
+          }
+        ]
+      },
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-listing-and-robots-verified",
       "notes": "Current issue pointer and table of contents; individual works classified by the publication's section.",
       "permitted_sections": [
         "culture",
@@ -753,6 +775,9 @@
       "provenance": {
         "original_homepage_id": "brooklyn-rail",
         "politics_register": false
+      },
+      "article_metadata": {
+        "max_new_items": 8
       }
     },
     {
@@ -816,12 +841,12 @@
       "listing_url": "https://bombmagazine.org/discipline/painting/",
       "listing": {
         "include_regex": "^/articles/\\d{4}/\\d{2}/\\d{2}/[^/ ]+/? ",
-        "scope_selector": "main",
+        "scope_selector": ".articleTitle",
         "max_items": 20
       },
-      "enabled": false,
+      "enabled": true,
       "register_state": "discovery_required",
-      "verification": "unverified",
+      "verification": "live-listing-and-robots-verified",
       "notes": "Painting only initially. Research environment could not access listing; check robots/permissions, do not bypass.",
       "permitted_sections": [
         "culture"
@@ -994,7 +1019,12 @@
       "notes": "Separate original fiction, poetry and creative nonfiction from reviews, interviews and essays. Mix of free and subscriber content.",
       "section_rules": {
         "fiction": "literature",
-        "poetry": "literature"
+        "poetry": "literature",
+        "creative nonfiction": "literature",
+        "memoir": "literature",
+        "hybrid": "literature",
+        "essay": "culture",
+        "essays": "culture"
       },
       "permitted_sections": [
         "culture",
@@ -1006,7 +1036,12 @@
       },
       "kind_rules": {
         "poetry": "poetry",
-        "fiction": "fiction"
+        "fiction": "fiction",
+        "creative nonfiction": "creative nonfiction",
+        "memoir": "memoir",
+        "hybrid": "hybrid",
+        "essay": "essay",
+        "essays": "essay"
       },
       "title_rules": [
         {
@@ -1024,13 +1059,13 @@
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
-        "https://nplusonemag.com/feed/"
+        "https://www.nplusonemag.com/feed/"
       ],
       "listing_url": "https://nplusonemag.com/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-feed-and-robots-verified",
       "notes": "Separate original creative work from criticism/essays; don't duplicate entries.",
       "permitted_sections": [
         "culture",
@@ -1039,6 +1074,21 @@
       "provenance": {
         "original_homepage_id": "nplusone",
         "politics_register": false
+      },
+      "allowed_hosts": [
+        "https://www.nplusonemag.com/"
+      ],
+      "entry_url_include": "^/issue-\\d+/(?:fiction-drama|essays|reviews|the-intellectual-situation)/",
+      "section_rules": {
+        "fiction and drama": "literature",
+        "essays": "culture",
+        "reviews": "culture",
+        "the intellectual situation": "culture"
+      },
+      "kind_rules": {
+        "fiction and drama": "fiction / drama",
+        "essays": "essay",
+        "reviews": "criticism"
       }
     },
     {

@@ -33,6 +33,13 @@
 - 534 records, 234 Politics / 221 Culture / 54 Literature / 25 unclassified; 33 contributing publications (34 enabled adapters including DIAGRAM's noncontributing pointer). Edition 4 / 4 / 2. `python -m unittest discover -s aggregator -v` passed 22 tests including selector, metadata and TOC fixtures. `python -m aggregator.audit` generates the full source-by-source inventory from verified data; mergers and non-provenance sources are outside the active denominator.
 - Next: targeted third batch for n+1 (the original link, verified www alias), the Rail's conventional section paths, Democracy Now!'s written headlines, BOMB's actual Painting grid, and remaining reliable issue data. Then production preparation and final browser/preview checks. No remote changes.
 
+## Phase 3 · focused third coverage batch and literary review
+
+- Added five verified sources with the same adapters: BOMB Painting (grid-scoped, 12), The Brooklyn Rail (permitted homepage sections, 40), Democracy Now! (written headlines, 10), n+1 (49 confirmed issue entries: 30 Culture, 19 Literature), and New Socialist (5, an irregular, slower monitored archive). The Rail's blocked issue endpoint is not used. n+1's explicit issue categories separate fiction/drama from essays/criticism; the publication has no Politics permission. Erotoplasty is robots-blocked and Dirt Children yielded no item links; neither was enabled.
+- 650 records: 249 Politics, 303 Culture, 73 Literature, 25 unclassified. **38/60 eligible registered publications contribute**; 39 operational adapters including DIAGRAM's noncontributing issue pointer. The weekly edition now has Politics 4, Culture 4, Literature 3 (Granta, The Baffler, n+1). The gain came from actual classified issue material with publisher dates, not a broader or fabricated date window. Poetry magazine's undated poems remain in the full feed only.
+- No change to the 28-day threshold is needed to reach the requested 3–5 range in this snapshot. For sparse future weeks, a possible explicit option is at most one previously unfeatured work per publisher from its latest verified issue, with a separate displayed issue label and a clear age cap (e.g. one quarter for quarterly journals). A coarse issue period must never become an invented timestamp; such entries would be clearly an issue fallback, not a recent story. This option is not enabled.
+- `aggregator/SOURCE-AUDIT.md` captures remaining work by publisher, usable metadata and specific obstacles. Next: staged updates, Paris week boundary and publication-rotation checks, inactive schedule draft, final design regression and handover.
+
 ## Historical phase 2 record
 
 ## Baseline and branch

@@ -759,6 +759,204 @@
           "detail": "article metadata"
         }
       ]
+    },
+    "new-socialist": {
+      "cache": {
+        "https://newsocialist.org.uk/rss/": {
+          "etag": null,
+          "last_modified": "Wed, 27 May 2026 23:00:00 GMT",
+          "checked_at": "2026-12-28T12:13:51Z",
+          "final_url": "https://newsocialist.org.uk/rss/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T12:13:51Z",
+      "error": null,
+      "items": 5,
+      "verified_url": "https://newsocialist.org.uk/rss/",
+      "followups": []
+    },
+    "democracy-now": {
+      "cache": {
+        "https://www.democracynow.org/headlines": {
+          "etag": "W/\"e021c9c9d055a8df0cc508502eb4fe88\"",
+          "last_modified": null,
+          "checked_at": "2026-12-28T12:13:51Z",
+          "final_url": "https://www.democracynow.org/headlines"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T12:13:51Z",
+      "error": null,
+      "items": 10,
+      "verified_url": "https://www.democracynow.org/headlines",
+      "followups": [
+        {
+          "url": "https://www.democracynow.org/2026/12/23/headlines/nyt_us_military_preparing_for_possible_strikes_on_cuba",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.democracynow.org/2026/12/23/headlines/trump_confirms_his_administration_reached_an_agreement_to_sell_red_cross_headquarters_to_his_library_foundation",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.democracynow.org/2026/12/23/headlines/israeli_prime_minister_eisenkot_meets_with_trump_at_mar_a_lago",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.democracynow.org/2026/12/23/headlines/12_day_old_boy_dies_of_hypothermia_in_gaza",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.democracynow.org/2026/12/23/headlines/ansar_allah_claims_saudi_strike_on_camp_killed_19_people",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.democracynow.org/2026/12/23/headlines/propublica_trump_and_his_sons_used_world_liberty_financial_to_move_366_million",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.democracynow.org/2026/12/23/headlines/dhs_fires_agent_who_fatally_shot_colombian_immigrant_in_maine",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.democracynow.org/2026/12/23/headlines/activists_demand_closure_of_immigrant_detention_camp_in_buffalo_new_york",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.democracynow.org/2026/12/23/headlines/new_complaint_from_immigrants_rights_groups_calls_for_probe_into_krome_ice_jail_and_baker_correctional_institution",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.democracynow.org/2026/12/23/headlines/mexican_immigrant_arrested_with_her_father_in_viral_video_released_from_custody",
+          "result": "ok",
+          "detail": "article metadata"
+        }
+      ]
+    },
+    "brooklyn-rail": {
+      "cache": {
+        "https://brooklynrail.org/": {
+          "etag": null,
+          "last_modified": null,
+          "checked_at": "2026-12-28T12:13:51Z",
+          "final_url": "https://brooklynrail.org/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T12:13:51Z",
+      "error": null,
+      "items": 40,
+      "verified_url": "https://brooklynrail.org/",
+      "followups": [
+        {
+          "url": "https://brooklynrail.org/2026/12/criticspage/on-signatures/",
+          "result": "error",
+          "detail": "HTTP 403"
+        },
+        {
+          "url": "https://brooklynrail.org/2026/12/art-technology/artport-a-history-of-internet-art/",
+          "result": "error",
+          "detail": "HTTP 403"
+        },
+        {
+          "url": "https://brooklynrail.org/2026/12/art_books/the-best-art-books-of-2026/",
+          "result": "error",
+          "detail": "HTTP 403"
+        },
+        {
+          "url": "https://brooklynrail.org/2026/12/artseen/bacon-de-kooning/",
+          "result": "error",
+          "detail": "HTTP 403"
+        },
+        {
+          "url": "https://brooklynrail.org/2026/11/artseen/thomas-nozkowski-the-mysterious-beauty-of-everything/",
+          "result": "error",
+          "detail": "HTTP 403"
+        },
+        {
+          "url": "https://brooklynrail.org/2026/12/in-conversation/ragnar-kjartansson-with-douglas-dreishpoon/",
+          "result": "error",
+          "detail": "HTTP 403"
+        },
+        {
+          "url": "https://brooklynrail.org/2026/12/in-conversation/in-conversation-ibrahim-mahama-with-zoe-whitley/",
+          "result": "error",
+          "detail": "HTTP 403"
+        },
+        {
+          "url": "https://brooklynrail.org/2026/12/in-conversation/lonnie-holley-with-marcus-civin/",
+          "result": "error",
+          "detail": "HTTP 403"
+        }
+      ]
+    },
+    "bomb": {
+      "cache": {
+        "https://bombmagazine.org/discipline/painting/": {
+          "etag": null,
+          "last_modified": "Tue, 15 Dec 2026 23:01:25 GMT",
+          "checked_at": "2026-12-28T12:13:51Z",
+          "final_url": "https://bombmagazine.org/discipline/painting/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T12:13:51Z",
+      "error": null,
+      "items": 12,
+      "verified_url": "https://bombmagazine.org/discipline/painting/",
+      "followups": [
+        {
+          "url": "https://bombmagazine.org/articles/2026/12/15/an-oral-history-excerpt-with-candida-alvarez-by-kellie-jones/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://bombmagazine.org/articles/2026/12/15/katherine-bradford-by-rosemary-mahoney/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://bombmagazine.org/articles/2026/12/14/max-ruf-by-carrie-rudd/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://bombmagazine.org/articles/2026/12/07/ouattara-watts-by-matt-moment/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://bombmagazine.org/articles/2026/12/02/iris-yirei-hu-by-chava-maeve-krivchenia/",
+          "result": "ok",
+          "detail": "article metadata"
+        }
+      ]
+    },
+    "nplusone": {
+      "cache": {
+        "https://www.nplusonemag.com/feed/": {
+          "etag": "\"8f4884ddb225a80b88458765640724f8\"",
+          "last_modified": "Thu, 17 Dec 2026 04:52:10 GMT",
+          "checked_at": "2026-12-28T12:13:51Z",
+          "final_url": "https://www.nplusonemag.com/feed/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T12:13:51Z",
+      "error": null,
+      "items": 49,
+      "verified_url": "https://www.nplusonemag.com/feed/",
+      "followups": []
     }
   }
 }
