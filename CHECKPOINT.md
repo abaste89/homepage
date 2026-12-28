@@ -3,12 +3,12 @@
 ## Baseline and branch
 - Starting commit: `4b12a413c7743e3241d5223f2b192182fa4c75eb` (`origin/main`, 2026-02-04 tree snapshot).
 - Development branch: `feature/publication-aggregator`.
-- Current checkpoint commit: pending tested ingestion milestone commit.
+- Current checkpoint commit: ingestion milestone `c3a4456`; UI integration checkpoint pending.
 - Working repository: `C:\Users\Epitech\Documents\Coding\homepage-live` (authoritative Git clone).
 - The separate `C:\Users\Epitech\Documents\Coding\homepage` directory is an older, non-Git archive and is not being modified.
 
 ## Current stage
-Stage A ingestion foundation and initial data complete; Stage B static reading UI implemented, awaiting final UI/regression review.
+Stage A ingestion foundation and initial data complete; Stage B static reading UI integrated and syntax/data-contract checked. No browser-level interaction test has been performed.
 
 ## Completed
 - Read the user-provided handoff and source register; preserved their conservative metadata-only and publication-safety requirements.
@@ -17,7 +17,7 @@ Stage A ingestion foundation and initial data complete; Stage B static reading U
 - Live-verified five enabled prototype feeds/indexes. On the latest evidence pass: Novara 10 items (latest `2026-12-27T08:30:27Z`), NLR Sidecar 30 (`2026-12-24T11:01:16Z`), The Quietus 32 (`2026-12-23T09:03:06Z`), Tolka 10 (`2026-12-18T13:15:57Z`), and DIAGRAM 1 latest issue pointer (undated). Metadata counts and sample titles are in `aggregator/evidence.json`.
 - Live-checked Interlude Docs archive index separately: 177 stable undated documents. Kept it disabled because the index does not reliably distinguish eligible written work from primarily visual/time-based work. Fixture tests cover index stability and duplicate “Read More” links.
 - Added deterministic weekly edition generation. A local initial run produced 83 metadata records from the five enabled sources and the Monday `2026-12-28` edition. Selected current items are two politics entries and one culture entry; no eligible literature metadata was evidenced yet. Unknown access is not guessed.
-- Implemented `reading.html` + `reading.js`: weekly edition and full-feed views, section/publication/form/access filters, read/unread persistence, hide-and-replace from reserves, undo and reset. Added a compact homepage link without changing existing search/editor/flower code.
+- Implemented `reading.html` + `reading.js`: weekly edition and full-feed views, section/publication/form/access filters, read/unread persistence, hide-and-replace from reserves, undo and reset. Added a compact homepage link without changing existing search/editor/flower code. Confirmed JavaScript syntax and static JSON/UI data contracts; browser interaction and screen-reader testing remain outstanding.
 - Corrected the edition key to use the Europe/Paris Monday calendar date (rather than the preceding UTC date); regression tests cover standard and summer offsets.
 
 ## Files created or modified
@@ -29,6 +29,7 @@ Stage A ingestion foundation and initial data complete; Stage B static reading U
 - `python -m unittest aggregator.test_core -v`: 10 tests pass, including sanitization/stable IDs, RSS/Atom, host rejection, listing dedupe, reviewed classification, issue/collection reorder, failure preservation, merge idempotence, Paris-week keys, edition diversity and repeatability.
 - `python -m compileall -q aggregator`: passed.
 - `node --check reading.js`: passed.
+- Static UI/data contract assertions: passed (83 unique records, all publisher URLs are HTTP(S), selected/reserve IDs resolve and are disjoint, correct Paris Monday ID, five enabled sources, Interlude disabled, frontend JSON paths and homepage link present).
 - `python -m aggregator.validate_sources`: latest live fetch/parse evidence pass succeeded for five enabled sources plus the disabled Interlude Docs prototype index; robots permission, final URLs, parse results, item counts, latest valid dates, metadata counts, access unknown and sample titles recorded.
 - `python -m aggregator.run`: generated the first normalized local data set and corrected Monday edition. Edition selected IDs resolve to records; no dangling selected IDs.
 - Public Pages API had previously returned unauthenticated 404 for settings; repository metadata indicated Pages enabled but deployment details remain unconfirmed. No workflow activated.
@@ -49,10 +50,9 @@ Stage A ingestion foundation and initial data complete; Stage B static reading U
 - No deployment automation. Confirm Pages source, preview approach, workflow permissions and rollback path before any remote publishing.
 
 ## Next specific tasks
-1. Finish review of UI state transitions (replace/undo/reset and local storage) and verify static JSON/API contracts; keep existing homepage behavior intact.
-2. Run the complete test/evidence pass; inspect staged file list, update this checkpoint and make a small tested commit.
-3. Add any additional UI regressions/operational notes, then make a separate small UI commit.
-4. Inspect remote Pages deployment configuration safely. Do not push, merge, activate a workflow, or deploy until safe preview/publishing verification is available.
+1. Run an interactive browser test of read/unread, replacement, undo, reset, full-feed filters and mobile layout; keep existing homepage behavior intact.
+2. Inspect the repository's remote Pages deployment configuration safely. Do not push, merge, activate a workflow or deploy until a safe preview/publishing method and rollback are verified.
+3. If deployment remains unverified, finish with a no-deploy handover and preserve the local feature branch; do not push speculatively.
 
 ## Resume instructions for another coding agent
 1. Work only in `C:\Users\Epitech\Documents\Coding\homepage-live` on `feature/publication-aggregator`.
