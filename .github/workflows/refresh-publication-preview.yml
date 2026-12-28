@@ -67,4 +67,5 @@ jobs:
             publication-site/
             aggregator/evidence.json
           if-no-files-found: error
+          include-hidden-files: true # include the reviewed .nojekyll Pages marker
           retention-days: 7
