@@ -61,10 +61,47 @@
           assert(h.defaultView.getComputedStyle(h.querySelector("#homeLinks")).columnCount === String(columns), "Unexpected directory columns");
         }
         checks.push("1440px and 960px desktop columns; 390px single-column fallback without overflow");
-        assert(home.querySelector("#publicationHeading").textContent === "reading corner", "Homepage heading changed");
-        assert(home.querySelector("#publicationHeading a").pathname.endsWith("/reading.html") && desk.querySelector("header a").pathname.endsWith("/index.html"), "Broken local navigation");
-        assert(items(home).map((row) => row.dataset.id).join() === edition.selected_ids.join(), "Homepage does not show saved weekly selection");
-        assert(sections(desk).map((col) => col.dataset.section).join() === "culture,literature,politics", "Full-feed order is incorrect");
+        const css = (doc, node) => doc.defaultView.getComputedStyle(node);
+        const originalHeading = css(home, home.querySelector("#searchHeading"));
+        for (const doc of [home, desk, mediumHome, mediumDesk, narrowHome, narrowDesk]) {
+          for (const heading of doc.querySelectorAll(".reading-title, .reading-column h2, .reading-column h3")) {
+            const style = css(doc, heading);
+            assert(["color", "textShadow", "fontFamily", "fontWeight", "opacity"].every((key) => style[key] === originalHeading[key]), "Reading heading no longer matches original treatment");
+            assert(Math.abs(parseFloat(style.letterSpacing) / parseFloat(style.fontSize) - .14) < .001, "Reading heading letter spacing changed");
+          }
+          const columns = sections(doc);
+          for (const column of columns) {
+            const style = css(doc, column);
+            assert(style.backgroundColor === "rgba(9, 36, 101, 0.24)" && style.borderTopWidth === "0px" && style.borderLeftWidth === "0px" && style.borderRadius === "0px" && style.boxShadow === "none" && style.backdropFilter === "none", "Reading column backing differs from mockup");
+          }
+          if (doc.defaultView.innerWidth > 760) {
+            assert(columns.every((column) => Math.abs(column.getBoundingClientRect().height - columns[0].getBoundingClientRect().height) < 1), "Desktop columns should have equal heights");
+          }
+          for (const item of items(doc)) {
+            const bullet = doc.defaultView.getComputedStyle(item, "::before");
+            const title = item.querySelector("a");
+            const meta = item.querySelector(".reading-meta");
+            const box = item.getBoundingClientRect();
+            assert(bullet.content.includes("✿") && bullet.color === "rgb(255, 243, 166)" && bullet.fontSize === "15px", "Decorative flower glyph differs from mockup");
+            assert(Math.abs(title.getBoundingClientRect().left - meta.getBoundingClientRect().left) < 1, "Hanging metadata indent is incorrect");
+            assert(title.getBoundingClientRect().right <= box.right + 1, "Long title overlaps a neighbouring column");
+          }
+        }
+        for (const doc of [home, mediumHome, narrowHome]) {
+          const search = doc.querySelector("#homepageSearch");
+          assert(search.getBoundingClientRect().top >= doc.querySelector("#homeLinks").getBoundingClientRect().bottom, "Search must follow the directory");
+          assert(["#searchHeading", "#quickTerm", "#quickGo", ".advanced-search", "#randomFlower"].every((selector) => search.contains(doc.querySelector(selector))), "Search and flower must stay together");
+        }
+        checks.push("Outlined headings, translucent blue columns, aligned flower glyphs, wrapping and bottom search verified");
+        const greeting = home.querySelector("#greeting");
+        const greetingLink = greeting.querySelector("a");
+        assert(greeting.textContent === "hello :)" && !home.querySelector("#publicationHeading"), "Unexpected homepage heading");
+        assert(greetingLink.pathname.endsWith("/reading.html") && desk.querySelector("header a").pathname.endsWith("/index.html"), "Broken local navigation");
+        assert(["color", "fontSize", "fontFamily", "fontWeight", "textShadow"].every((key) => css(home, greetingLink)[key] === css(home, greeting)[key]), "Greeting link changed original appearance");
+        const displayOrder = ["culture", "literature", "politics"];
+        const weeklyIds = displayOrder.flatMap((section) => edition.selected_by_section[section]);
+        assert(items(home).map((row) => row.dataset.id).join() === weeklyIds.join(), "Homepage does not show saved weekly selection");
+        assert([home, desk].every((doc) => sections(doc).map((col) => col.dataset.section).join() === displayOrder.join()), "Reading column order is incorrect");
         assert(items(desk).length === eligible.length, "Full feeds omit classified items");
         assert(!home.querySelector("#publicationHome button") && !desk.querySelector("button,select"), "Retired controls are visible");
         checks.push(`Weekly and full views are independent, with working navigation and ${eligible.length} full-feed entries`);
@@ -112,6 +149,16 @@
         assert(links.some((link) => link.href === opened[1]) && opened[2]?.startsWith("https://www.google.com/search?"), "Flower interactions failed");
         const advanced = await page(home.querySelector("a.advanced-search").href, 960);
         assert(advanced.querySelector("#groups input") && advanced.querySelector("#searchBtn"), "Advanced search did not load");
+        const advancedOpened = [];
+        advanced.defaultView.open = (url) => advancedOpened.push(url);
+        advanced.querySelector("#term").value = "advanced homepage test";
+        const selectedSite = advanced.querySelector('#groups input[type="checkbox"][data-domain]');
+        selectedSite.checked = true;
+        selectedSite.dispatchEvent(new Event("change", { bubbles: true }));
+        advanced.querySelector("#searchBtn").click();
+        const advancedQuery = new URL(advancedOpened[0]).searchParams.get("q");
+        assert(advancedQuery.includes("advanced homepage test") && advancedQuery.includes("site:" + selectedSite.dataset.domain), "Advanced search query failed");
+        assert(JSON.parse(localStorage.getItem(searchKey)).includes("homepage test"), "Search-term storage no longer works");
         const editor = await page("editor.html", 960);
         editor.querySelector("#btnAutoLoad").click();
         await wait(() => editor.querySelector("#sections").children.length > 1, "editor load");
@@ -129,7 +176,7 @@
         ]);
         for (const doc of [missing, empty]) {
           await wait(() => sections(doc).length === 3, "empty section fallback");
-          assert(!items(doc).length && doc.querySelectorAll("#homeLinks a").length === links.length && doc.querySelector("#publicationHeading a"), "Missing or empty data broke the homepage");
+          assert(!items(doc).length && doc.querySelectorAll("#homeLinks a").length === links.length && doc.querySelector("#greeting a"), "Missing or empty data broke the homepage");
         }
         checks.push("Missing and empty aggregator data leave the homepage directory and navigation intact");
         output.dataset.result = "passed";

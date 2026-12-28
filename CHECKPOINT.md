@@ -1,4 +1,14 @@
-# Publication aggregator — phase 3 checkpoint
+# Publication aggregator — phase 4 checkpoint
+
+## Final desktop refinement
+
+- Continued from `dc05545` and the saved, uncommitted Phase 4 work. The newer mockup supersedes the previous transparent ruled-list treatment: `hello :)` links to the aggregator without changing its appearance; the separate homepage reading heading is gone. The directory and grouped bottom search/flower remain intact.
+- Both pages use Culture / Literature / Politics with distinct `rgba(9, 36, 101, .24)` blue backings, equal-height desktop columns, small gaps, no borders/rounded corners/shadows/blur, and pale-yellow text-presentation ✿ bullets implemented as decorative CSS pseudo-elements. Wrapped titles and metadata use a hanging indent. Original pink outlined category styling remains. Below 760px the layout is single-column.
+- Headless Chrome smoke checks passed at 1440, 960 and 390px for geometry, headings, backing, bullets, wrapping, directory links, read state, quick and advanced search, editor, both flower interactions and missing/empty data. A real click on the greeting navigated to the full feed. Screenshots were captured and reviewed before the separate CDP screenshot session disconnected while continuing to auxiliary captures; the required three screenshots were already saved. A second independent Chrome launch exited -1 without diagnostics. The successful browser assertion result is saved in [browser-result.txt](docs/desktop-final-preview/browser-result.txt).
+- Updated 1440×1050 screenshots: [homepage](docs/desktop-final-preview/homepage.png), [full aggregator](docs/desktop-final-preview/aggregator.png), and [search and flower](docs/desktop-final-preview/homepage-bottom.png). Earlier [Phase 4 screenshots](docs/phase4-preview/homepage.png) show the superseded ruled design and are retained as a record, not the current appearance.
+- 30 Python tests, JS syntax checks and three shared-state scenarios passed. Git comparison against `dc05545` confirms ingestion, generated data, configuration, automation, editor and search sources were not modified. Preview: `http://127.0.0.1:8765/` and `/reading.html`. No push, merge or deployment.
+
+## Historical phase 3 checkpoint
 
 ## Phase 3 handover
 

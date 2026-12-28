@@ -9,22 +9,45 @@
     font-family: var(--homepage-font);
 }
 .reading-corner { margin: 0 0 1rem; }
-.reading-title { margin: 0 0 .25em; font-size: 1.15em; letter-spacing: .14em; }
-.reading-title, .reading-title a:any-link, .reading-column h2, .reading-column h3 {
+.reading-title { margin: 0 0 .35em; font-size: 1.15em; }
+/* Exact original .subhead lettering and eight-direction fuchsia outline.
+   Keep this scoped to reading headings; the original headings are untouched. */
+.reading-title, .reading-column h2, .reading-column h3 {
     color: var(--homepage-pink);
+    font-family: var(--homepage-font);
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-shadow:
+        2px 0   0 rgba(255,90,165,0.75),
+       -2px 0   0 rgba(255,90,165,0.75),
+        0   2px 0 rgba(255,90,165,0.75),
+        0  -2px 0 rgba(255,90,165,0.75),
+        2px 2px 0 rgba(255,90,165,0.75),
+       -2px 2px 0 rgba(255,90,165,0.75),
+        2px -2px 0 rgba(255,90,165,0.75),
+       -2px -2px 0 rgba(255,90,165,0.75);
 }
+.reading-title a:any-link { color: inherit; }
 .reading-corner a:any-link, .reading-desk a:any-link { font-size: inherit; text-decoration: none; }
 .reading-corner a:hover, .reading-desk a:hover { text-decoration: underline; }
 .reading-corner a:focus-visible, .reading-desk a:focus-visible {
     outline: 2px solid var(--homepage-pink); outline-offset: 2px;
 }
-.reading-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.35rem; }
-.reading-column { min-width: 0; }
-.reading-column h2, .reading-column h3 { margin: 0 0 .22em; font-size: .9em; }
+.reading-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .55rem; align-items: stretch; }
+.reading-column { min-width: 0; padding: .35rem .55rem; background: rgba(9, 36, 101, .24); }
+.reading-column h2, .reading-column h3 { margin: 0 0 .25em; font-size: .9em; }
 .reading-items { list-style: none; padding: 0; margin: 0; }
-.reading-item { margin: 0 0 .5em; line-height: 1.16; color: var(--homepage-green); overflow-wrap: anywhere; }
+.reading-item {
+    position: relative; margin: 0; padding: .22em 0 .28em 1.25em; line-height: 1.16;
+    color: var(--homepage-green); overflow-wrap: anywhere;
+}
+.reading-item::before {
+    content: "\273F\FE0E"; position: absolute; left: 0; top: .32em;
+    color: #fff3a6; font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", sans-serif;
+    font-size: 15px; line-height: 1; font-variant-emoji: text;
+}
 .reading-item a:any-link { color: inherit; font-size: .92em; }
-.reading-meta { display: block; font-size: .69em; line-height: 1.2; }
+.reading-meta { display: block; margin-top: .1em; font-size: .72em; line-height: 1.2; }
 /* Keep passive open state without dimming already-low-contrast background areas. */
 .reading-item.is-read a { text-decoration: underline dotted; text-underline-offset: .13em; }
 .reading-lock { font-size: .75em; margin-inline-start: .3em; }

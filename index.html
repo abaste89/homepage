@@ -47,6 +47,9 @@
             text-decoration: none;
         }
         a:visited, a:active { color: var(--homepage-green); }
+        /* The greeting is the aggregator link; retain the original h1 appearance. */
+        h1 .greeting-link:any-link { color: inherit; font-size: inherit; text-decoration: none; }
+        h1 .greeting-link:focus-visible { outline: 2px solid #d7b3e6; outline-offset: 3px; }
 
         /* ---------- SEARCH BOX ---------- */
         .search-wrap { margin-top: 10px; margin-bottom: 6px; }
@@ -136,22 +139,29 @@
 
 <body>
 
-<h1>hello :)</h1>
+<h1 id="greeting"><a class="greeting-link" href="reading.html">hello :)</a></h1>
 
-<section id="publicationHome" class="reading-corner" aria-labelledby="publicationHeading">
-    <h2 id="publicationHeading" class="reading-title"><a href="reading.html">reading corner</a></h2>
+<section id="publicationHome" class="reading-corner" aria-label="Weekly reading selection">
     <div id="publicationSections" class="reading-columns"></div>
 </section>
 
-<span class="subhead">s e a r c h</span><br>
-<div class="search-wrap">
-    <input id="quickTerm" type="text" aria-label="Search the homepage sites">
-    <button id="quickGo">search</button>
-</div>
-<a href="site-search.html" class="advanced-search">advanced search</a>
-
 <!-- The existing directory is rendered from sites.js (window.SITEBOOK). -->
 <nav id="homeLinks" aria-label="Directory"></nav>
+
+<section id="homepageSearch" aria-labelledby="searchHeading">
+    <span id="searchHeading" class="subhead">s e a r c h</span><br>
+    <div class="search-wrap">
+        <input id="quickTerm" type="text" aria-label="Search the homepage sites">
+        <button id="quickGo">search</button>
+    </div>
+    <a href="site-search.html" class="advanced-search">advanced search</a>
+    <br>
+    <img src="flowergif.gif"
+         alt="flower"
+         class="bottom-gif"
+         id="randomFlower"
+         title="tap = strange search • long-press = random link">
+</section>
 
 <script src="sites.js"></script>
 <script src="publication-state.js"></script>
@@ -387,13 +397,6 @@ window.addEventListener("DOMContentLoaded", () => {
     updateParallax();
 });
 </script>
-
-<br>
-<img src="flowergif.gif"
-     alt="flower"
-     class="bottom-gif"
-     id="randomFlower"
-     title="tap = strange search • long-press = random link">
 
 </body>
 </html>
