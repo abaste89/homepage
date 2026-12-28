@@ -32,8 +32,11 @@ class CoreTests(unittest.TestCase):
         self.assertEqual(item["section"], "culture")
         self.assertEqual(item["published_at"], "2026-12-07T09:30:00Z")
         self.assertEqual(item["access"], "unknown")
+        self.assertEqual(item["publisher_categories"], ["essay"])
         atom = b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Poem</title><link href="https://paper.example/poem"/><published>2026-12-01</published><category term="poetry"/></entry></feed>'
         self.assertEqual(parse_feed(atom, self.source)[0]["section"], "literature")
+        updated_only = b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Changed, not published</title><link href="https://paper.example/updated"/><updated>2026-12-21T12:00:00Z</updated></entry></feed>'
+        self.assertIsNone(parse_feed(updated_only, self.source)[0]["published_at"])
 
     def test_cross_host_item_rejected(self):
         payload = RSS.replace(b'https://paper.example/story', b'https://evil.example/story')
@@ -99,20 +102,64 @@ class CoreTests(unittest.TestCase):
         now = dt.datetime(2026, 12, 28, 9, tzinfo=UTC)
         items = []
         for section in ("politics", "culture", "literature"):
-            for source in range(6):
+            for source in range(7):
                 for n in range(2):
                     d = (now - dt.timedelta(days=n + source)).replace(microsecond=0).isoformat().replace("+00:00", "Z")
                     items.append({"id": f"{section}-{source}-{n}", "source_id": f"s{source}", "section": section, "published_at": d})
-        edition = select_edition(items, {}, now, slots=4)
-        self.assertEqual(edition, select_edition(items, {}, now, slots=4))
+        edition = select_edition(items, {}, now, slots=5)
+        self.assertEqual(edition, select_edition(items, {}, now, slots=5))
+        self.assertEqual(edition["selection_version"], "section-week-v2")
+        self.assertEqual(edition["window_start"], "2026-12-20T23:00:00Z")
+        self.assertEqual(edition["window_end"], "2026-12-27T23:00:00Z")
         selected = edition["selected_ids"]
-        self.assertEqual(len(selected), 12)
+        self.assertEqual(len(selected), 15)
         self.assertEqual(len(set(selected)), len(selected))
         for section in ("politics", "culture", "literature"):
-            sec = [x for x in selected if x.startswith(section)]
+            sec = edition["selected_by_section"][section]
+            self.assertEqual(len(sec), 5)
             self.assertEqual(len({x.split("-")[1] for x in sec}), len(sec))
-        self.assertTrue(set(edition["reserve_ids"]).isdisjoint(selected))
+            self.assertTrue(set(edition["reserves_by_section"][section]).isdisjoint(selected))
         self.assertEqual(select_edition([], {}, now)["selected_ids"], [])
+
+    def test_edition_uses_completed_week_and_never_current_or_undated_items(self):
+        now = dt.datetime(2026, 12, 28, 9, tzinfo=UTC)
+        items = [
+            {"id": "boundary-in", "source_id": "a", "section": "politics", "published_at": "2026-12-20T23:00:00Z"},
+            {"id": "boundary-out", "source_id": "b", "section": "politics", "published_at": "2026-12-20T22:59:59Z"},
+            {"id": "current-week", "source_id": "c", "section": "politics", "published_at": "2026-12-27T23:00:00Z"},
+            {"id": "unknown-date", "source_id": "d", "section": "politics", "published_at": None},
+        ]
+        edition = select_edition(items, {}, now, slots=3)
+        self.assertEqual(edition["selected_by_section"]["politics"], ["boundary-in"])
+        self.assertNotIn("boundary-out", edition["selected_ids"])
+        self.assertNotIn("current-week", edition["selected_ids"])
+        self.assertNotIn("unknown-date", edition["selected_ids"])
+
+    def test_literature_uses_recent_primary_then_older_rotation_fallback(self):
+        now = dt.datetime(2026, 12, 28, 9, tzinfo=UTC)
+        week_start = monday_start(now)
+        ago = lambda days: (week_start - dt.timedelta(days=days)).isoformat().replace("+00:00", "Z")
+        items = [
+            {"id": "recent", "source_id": "a", "section": "literature", "published_at": ago(2)},
+            {"id": "older-b", "source_id": "b", "section": "literature", "published_at": ago(10)},
+            {"id": "older-c", "source_id": "c", "section": "literature", "published_at": ago(20)},
+            {"id": "too-old", "source_id": "d", "section": "literature", "published_at": ago(29)},
+        ]
+        edition = select_edition(items, {}, now, slots=3)
+        self.assertEqual(edition["selected_by_section"]["literature"], ["recent", "older-b", "older-c"])
+        self.assertEqual(edition["reserves_by_section"]["literature"], [])
+
+    def test_rotation_breaks_equal_history_by_newer_publication(self):
+        now = dt.datetime(2026, 12, 28, 9, tzinfo=UTC)
+        items = [
+            {"id": f"i{n}", "source_id": f"s{n}", "section": "culture", "published_at": f"2026-12-{27-n:02d}T12:00:00Z"}
+            for n in range(4)
+        ]
+        history = {"last_featured": {"culture": {"s0": "2026-12-25", "s1": "2026-12-24", "s2": "2026-12-26", "s3": "2026-12-26"}}}
+        edition = select_edition(items, history, now, slots=3)
+        # s0 and s1 are the two recency picks. Among equally rotated sources,
+        # the newer remaining publication wins the final slot.
+        self.assertEqual(edition["selected_by_section"]["culture"], ["i0", "i1", "i2"])
 
 
 if __name__ == "__main__":

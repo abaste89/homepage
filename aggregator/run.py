@@ -17,9 +17,10 @@ history_path = DATA / "selection-history.json"
 history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {"last_featured": {}}
 week = monday_id(now)
 edition_path = DATA / "editions" / f"{week}.json"
-if edition_path.exists():
-    edition = json.loads(edition_path.read_text(encoding="utf-8"))
-else:
+edition = json.loads(edition_path.read_text(encoding="utf-8")) if edition_path.exists() else None
+# Regenerate only when the persisted selection schema changes; ordinary data
+# refreshes never reshuffle an edition during its week.
+if not edition or edition.get("selection_version") != "section-week-v2":
     edition = select_edition(items_doc["items"], history, now)
     edition_path.parent.mkdir(parents=True, exist_ok=True)
     _atomic_json(edition_path, edition)

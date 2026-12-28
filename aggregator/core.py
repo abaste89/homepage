@@ -115,10 +115,13 @@ def parse_feed(payload: bytes, source: dict[str, Any], fetched_at: str | None = 
         url = canonical_url(urllib.parse.urljoin(source["homepage"], url))
         if not title or not url or not allowed_host(url, source):
             continue
-        published = parse_date(first("published", "pubdate", "date", "updated"))
+        # Item update timestamps are not publication timestamps. Use only fields
+        # whose publisher semantics identify publication time; leave the item
+        # undated when no such field is present.
+        published = parse_date(first("published", "pubdate", "date"))
         author = clean_text(first("creator", "author", "name"), 160)
-        categories = [clean_text(value, 100).casefold() for value in fields.get("category", []) if clean_text(value, 100)]
-        category = categories[0] if categories else ""
+        publisher_categories = [clean_text(value, 100) for value in fields.get("category", []) if clean_text(value, 100)]
+        categories = [value.casefold() for value in publisher_categories]
         # Only reviewed per-source exact rules assign a primary section.
         section_rules = source.get("section_rules", {})
         section = next((section_rules[c] for c in categories if c in section_rules), source.get("default_section"))
@@ -140,7 +143,7 @@ def parse_feed(payload: bytes, source: dict[str, Any], fetched_at: str | None = 
             "id": stable_id(source["id"], url, title, author), "source_id": source["id"],
             "source": source["name"], "title": title, "url": url, "author": author or None,
             "published_at": published, "first_seen_at": fetched_at or dt.datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
-            "section": section, "kind": kind, "access": access,
+            "section": section, "kind": kind, "publisher_categories": publisher_categories, "access": access,
         })
     return results
 
@@ -410,50 +413,94 @@ def monday_id(now: dt.datetime) -> str:
 
 
 def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now: dt.datetime, slots: int = 4) -> dict[str, Any]:
-    """Stable 2-recent + 2-publication-rotation selection and reserve ordering."""
+    """Choose up to 3–5 distinct-publication items independently per section."""
     if not 3 <= slots <= 5:
         raise ValueError("slots must be between 3 and 5")
-    week_start = monday_start(now)
-    edition_id = monday_id(now)
-    all_items = list(items)
-    selected: list[str] = []
-    reserves: list[str] = []
-    used_sources: set[str] = set()
-    used_ids: set[str] = set()
+    instant = now.replace(tzinfo=UTC) if now.tzinfo is None else now.astimezone(UTC)
+    week_start = monday_start(instant)
+    primary_start = week_start - dt.timedelta(days=7)
+    literature_start = week_start - dt.timedelta(days=28)
+    edition_id = monday_id(instant)
+    # A source may expose the same canonical item through more than one path.
+    by_id = {item["id"]: item for item in items if item.get("id")}
     last = history.get("last_featured", {})
-    for section in ("politics", "culture", "literature"):
-        lookback = 28 if section == "literature" else 7
-        cutoff = now.astimezone(UTC) - dt.timedelta(days=lookback)
-        candidates = [i for i in all_items if i.get("section") == section and i.get("published_at") and _date_dt(i["published_at"]) >= cutoff]
-        candidates.sort(key=lambda i: (i.get("published_at") or "", i["id"]), reverse=True)
-        ordered: list[dict[str, Any]] = []
-        recent_used: set[str] = set()
-        # First two favor recency and distinct publication identity.
-        for item in candidates:
-            sid = item.get("source_id", "")
-            if sid not in recent_used and item["id"] not in used_ids:
-                ordered.append(item); recent_used.add(sid)
-                if len(ordered) == min(2, slots): break
-        # Remaining choices favor sources least recently shown; never featured wins.
-        remaining = [i for i in candidates if i["id"] not in {x["id"] for x in ordered}]
-        remaining.sort(key=lambda i: (last.get(section, {}).get(i.get("source_id", ""), "0000-00-00"), i.get("published_at") or "", i["id"]), reverse=False)
-        chosen_sources = {i.get("source_id", "") for i in ordered}
-        for item in remaining:
-            if len(ordered) >= slots: break
-            sid = item.get("source_id", "")
-            if sid in chosen_sources or item["id"] in used_ids:
+    selected_by_section: dict[str, list[str]] = {}
+    reserves_by_section: dict[str, list[str]] = {}
+    used_ids: set[str] = set()
+    sections = ("politics", "culture", "literature")
+
+    def recent_key(item: dict[str, Any]) -> tuple[float, str]:
+        return (-_date_dt(item["published_at"]).timestamp(), item["id"])
+
+    def rotation_key(section: str, item: dict[str, Any]) -> tuple[str, float, str]:
+        source_id = item.get("source_id", "")
+        return (last.get(section, {}).get(source_id, "0000-00-00"), -_date_dt(item["published_at"]).timestamp(), item["id"])
+
+    for section in sections:
+        dated = [item for item in by_id.values()
+                 if item.get("section") == section and item.get("published_at")
+                 and _date_dt(item["published_at"]) < week_start]
+        primary = [item for item in dated if _date_dt(item["published_at"]) >= primary_start]
+        primary.sort(key=recent_key)
+        selected: list[dict[str, Any]] = []
+        chosen_sources: set[str] = set()
+
+        # Two newest eligible items from distinct sources, then rotate source
+        # exposure while using recency (newest first) and ID as stable tie-breaks.
+        for item in primary:
+            source_id = item.get("source_id", "")
+            if source_id not in chosen_sources and item["id"] not in used_ids:
+                selected.append(item)
+                chosen_sources.add(source_id)
+                if len(selected) == min(2, slots):
+                    break
+        for item in sorted(primary, key=lambda row: rotation_key(section, row)):
+            source_id = item.get("source_id", "")
+            if len(selected) >= slots:
+                break
+            if source_id in chosen_sources or item["id"] in used_ids:
                 continue
-            ordered.append(item)
-            chosen_sources.add(sid)
-        selected.extend(i["id"] for i in ordered)
-        used_ids.update(i["id"] for i in ordered)
-        # Reserve list follows the same deterministic rotation ordering and is
-        # kept disjoint from the edition selections and other sections.
-        for item in remaining:
-            if item["id"] not in used_ids and item["id"] not in reserves:
-                reserves.append(item["id"])
-        used_sources.update(i.get("source_id", "") for i in ordered)
-    return {"schema_version": 1, "edition_id": edition_id, "generated_at": now.astimezone(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z"), "selected_ids": selected, "reserve_ids": reserves, "selection_version": "diversity-v1", "status": "generated" if selected else "not_generated"}
+            selected.append(item)
+            chosen_sources.add(source_id)
+
+        older_literature: list[dict[str, Any]] = []
+        if section == "literature" and len(selected) < slots:
+            older_literature = [item for item in dated
+                                if literature_start <= _date_dt(item["published_at"]) < primary_start]
+            for item in sorted(older_literature, key=lambda row: rotation_key(section, row)):
+                source_id = item.get("source_id", "")
+                if len(selected) >= slots:
+                    break
+                if source_id in chosen_sources or item["id"] in used_ids:
+                    continue
+                selected.append(item)
+                chosen_sources.add(source_id)
+
+        selected_ids = [item["id"] for item in selected]
+        selected_by_section[section] = selected_ids
+        used_ids.update(selected_ids)
+        reserve_pool = [item for item in dated
+                        if item["id"] not in used_ids and
+                        (section != "literature" or _date_dt(item["published_at"]) >= literature_start)]
+        reserves_by_section[section] = [item["id"] for item in sorted(reserve_pool, key=lambda row: rotation_key(section, row))]
+
+    selected_flat = [item_id for section in sections for item_id in selected_by_section[section]]
+    reserve_flat = [item_id for section in sections for item_id in reserves_by_section[section]
+                    if item_id not in used_ids]
+    return {
+        "schema_version": 2,
+        "edition_id": edition_id,
+        "generated_at": instant.replace(microsecond=0).isoformat().replace("+00:00", "Z"),
+        "window_start": primary_start.isoformat().replace("+00:00", "Z"),
+        "window_end": week_start.isoformat().replace("+00:00", "Z"),
+        "selected_by_section": selected_by_section,
+        "reserves_by_section": reserves_by_section,
+        "selected_ids": selected_flat,
+        "reserve_ids": reserve_flat,
+        "selection_version": "section-week-v2",
+        "missing_sections": [section for section in sections if not selected_by_section[section]],
+        "status": "generated" if selected_flat else "not_generated",
+    }
 
 
 def _date_dt(value: str) -> dt.datetime:

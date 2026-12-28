@@ -12,7 +12,7 @@ python -m aggregator.validate_sources
 python -m aggregator.run
 ```
 
-`validate_sources` records a live evidence snapshot at `aggregator/evidence.json`. `run` refreshes the normalized publisher metadata and writes `aggregator/data/` (items, source fetch state, current weekly edition, and rotation history). The weekly edition is deterministic for a given Monday and is written once; later refreshes in that week do not reshuffle it. The week boundary is Monday 00:00 Europe/Paris. Times are stored in UTC.
+`validate_sources` records a live evidence snapshot at `aggregator/evidence.json`. `run` refreshes the normalized publisher metadata and writes `aggregator/data/` (items, source fetch state, current weekly edition, and rotation history). The weekly edition is stable within its Monday key and later refreshes do not reshuffle it (unless a selection-schema migration is required). Its primary window is the completed Monday-to-Monday week in Europe/Paris; dated literature may use older, not-yet-featured material within a 28-day maximum lookback only to fill a short section. Times are stored in UTC.
 
 Open `reading.html` from a local static server at the repository root so its relative JSON fetches work. The homepage links to this page. The full-feed view includes unclassified entries; the weekly edition only uses dated, reviewed section classifications. Read/unread marks persist only in this browser. Replacements and undo are edition-scoped; reset clears only aggregator browser state. Browser storage is not synchronized across devices.
 
@@ -24,7 +24,7 @@ Edit `sources.json` (the operational catalog) for ingestion behavior and `source
 - **Disable/remove:** set `enabled: false` first. Existing metadata is retained, not silently deleted. Remove records only through an explicit reviewed data migration.
 - **Repair:** inspect `evidence.json` and source state in `data/ingestion-state.json`; fix a confirmed feed/index change, add a fixture, and validate again. Do not add scraping workarounds for blocks or paywalls.
 - **Run:** `python -m aggregator.run`. Conditional HTTP headers are cached when publishers send them. Each source is isolated; a failed source preserves previously collected records.
-- **Selection:** `core.select_edition` uses dated items, source diversity, a seven-day primary window (28 days for literature), and a stable source-rotation history. Undated issue/index entries remain in full feeds but are not guessed into a dated edition.
+- **Selection:** `core.select_edition` independently selects up to 3–5 dated, reviewed items per section from distinct publications. The completed seven-day week is primary for every section; literature may fall back to older dated items, no more than 28 days old, when its primary pool is sparse. Per-section reserve IDs are stable and disjoint from selected IDs. Undated issue/index entries and undated Atom `updated` timestamps remain in full feeds but are not guessed into a dated edition.
 
 ## Current limitations and publication safety
 
