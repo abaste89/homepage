@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homepage publication smoke test</title>
+  <style>
+    body { font: 16px/1.45 system-ui, sans-serif; margin: 20px; color: #123; }
+    #result { white-space: pre-wrap; padding: 12px; background: #eef4ff; border-radius: 8px; }
+    iframe { position: absolute; left: -10000px; width: 1280px; height: 900px; border: 0; }
+    iframe.mobile { width: 390px; height: 844px; }
+  </style>
+</head>
+<body>
+  <h1>Homepage / reading desk smoke test</h1>
+  <p id="result" role="status">Running…</p>
+  <iframe id="home" title="Homepage" src="index.html"></iframe>
+  <iframe id="desk" title="Reading desk" src="reading.html"></iframe>
+  <iframe id="mobile" class="mobile" title="Mobile homepage" src="index.html"></iframe>
+  <iframe id="mobileDesk" class="mobile" title="Mobile reading desk" src="reading.html"></iframe>
+  <script>
+    (async () => {
+      const output = document.getElementById("result");
+      const key = "adam_publication_aggregator_v1";
+      localStorage.removeItem(key);
+      const homeFrame = document.getElementById("home");
+      const deskFrame = document.getElementById("desk");
+      const mobileFrame = document.getElementById("mobile");
+      const mobileDeskFrame = document.getElementById("mobileDesk");
+      const waitFor = async (predicate, label, timeout = 12000) => {
+        const end = Date.now() + timeout;
+        while (Date.now() < end) {
+          try { if (predicate()) return; } catch (_) {}
+          await new Promise((resolve) => setTimeout(resolve, 50));
+        }
+        throw new Error(`Timed out waiting for ${label}`);
+      };
+      const doc = (frame) => frame.contentDocument;
+      const readState = () => JSON.parse(localStorage.getItem(key) || "{}");
+      const assert = (condition, message) => { if (!condition) throw new Error(message); };
+      const checks = [];
+      try {
+        await waitFor(() => doc(homeFrame)?.querySelectorAll("#publicationSections .publication-item").length === 10, "homepage edition");
+        await waitFor(() => doc(deskFrame)?.querySelector("#items .item"), "reading desk edition");
+        await waitFor(() => doc(mobileFrame)?.querySelectorAll("#publicationSections .publication-item").length === 10, "mobile homepage edition");
+        await waitFor(() => doc(mobileDeskFrame)?.querySelector("#items .item"), "mobile reading desk edition");
+        const home = doc(homeFrame);
+        const desk = doc(deskFrame);
+        const mobile = doc(mobileFrame);
+        const mobileDesk = doc(mobileDeskFrame);
+        const id = home.querySelector("#publicationSections .publication-section:first-child button[data-action=read]").dataset.id;
+        const edition = "2026-12-28";
+        const listsAreSemantic = [...home.querySelectorAll("#publicationSections ul")].every((list) => [...list.children].every((node) => node.tagName === "LI"));
+        assert(listsAreSemantic, "Homepage edition lists must contain list items.");
+        checks.push("homepage renders 10 edition slots with semantic lists");
+
+        home.querySelector(`#publicationSections button[data-action=read][data-id="${id}"]`).click();
+        await waitFor(() => readState().read?.[id] === true, "read mark persistence");
+        await waitFor(() => desk.querySelector(`#items button[data-action=read][data-id="${id}"]`)?.getAttribute("aria-pressed") === "true", "shared read mark");
+        checks.push("read mark persists and appears on the reading desk");
+
+        home.querySelector(`#publicationSections button[data-action=replace][data-id="${id}"]`).click();
+        await waitFor(() => readState().hidden?.[edition]?.includes(id), "edition hide");
+        await waitFor(() => !desk.querySelector(`#items button[data-action=replace][data-id="${id}"]`), "shared replacement");
+        const replacementState = readState();
+        assert(home.querySelector("#publicationUndo") && !home.querySelector("#publicationUndo").disabled, "Homepage undo should be enabled after replacement.");
+        checks.push(`hide & replace updates shared edition state (${Object.keys(replacementState.replacements?.[edition]?.politics || {}).length ? "reserve used" : "no unused reserve; slot hidden"})`);
+
+        home.querySelector("#publicationUndo").click();
+        await waitFor(() => !readState().hidden?.[edition]?.includes(id), "undo replacement");
+        await waitFor(() => desk.querySelector(`#items button[data-action=replace][data-id="${id}"]`), "restored reading desk item");
+        checks.push("undo restores the hidden slot across both pages");
+
+        desk.querySelector("#feedTab").click();
+        await waitFor(() => desk.querySelector("#feedTab")?.getAttribute("aria-pressed") === "true" && desk.querySelectorAll("#items .item").length > 50, "full-feed rendering");
+        assert(desk.querySelector(`#items button[data-action=read][data-id="${id}"]`)?.getAttribute("aria-pressed") === "true", "Full feed should retain the shared read mark.");
+        checks.push(`full feed renders ${desk.querySelectorAll("#items .item").length} records and retains read state`);
+
+        const mobileWidth = mobile.documentElement.scrollWidth;
+        const mobileViewport = mobile.defaultView.innerWidth;
+        const mobileOverflow = [...mobile.querySelectorAll("body *")]
+          .map((node) => ({ tag: node.tagName.toLowerCase(), className: String(node.className || ""), right: Math.ceil(node.getBoundingClientRect().right) }))
+          .filter((node) => node.right > mobileViewport + 1).slice(0, 5);
+        assert(mobileWidth <= mobileViewport + 1, `Mobile layout overflows by ${mobileWidth - mobileViewport}px: ${JSON.stringify(mobileOverflow)}`);
+        checks.push(`mobile homepage fits a ${mobileViewport}px viewport`);
+        const mobileControls = ["#editionTab", "#feedTab", "#undoButton", "#resetButton"].map((selector) => {
+          const node = mobileDesk.querySelector(selector);
+          return { selector, right: Math.ceil(node.getBoundingClientRect().right) };
+        });
+        assert(mobileControls.every((control) => control.right <= mobileDesk.defaultView.innerWidth + 1), `Mobile reading controls exceed viewport: ${JSON.stringify(mobileControls)}`);
+        checks.push("mobile reading controls remain within the viewport");
+        mobileDesk.querySelector("#feedTab").click();
+        await waitFor(() => mobileDesk.querySelector("#feedTab")?.getAttribute("aria-pressed") === "true" && mobileDesk.querySelectorAll("#items .item").length > 50, "mobile full-feed rendering");
+        const mobileDeskWidth = mobileDesk.documentElement.scrollWidth;
+        const mobileDeskViewport = mobileDesk.defaultView.innerWidth;
+        const deskOverflow = [...mobileDesk.querySelectorAll("body *")]
+          .map((node) => ({ tag: node.tagName.toLowerCase(), id: node.id, className: String(node.className || ""), right: Math.ceil(node.getBoundingClientRect().right) }))
+          .filter((node) => node.right > mobileDeskViewport + 1).slice(0, 5);
+        assert(mobileDeskWidth <= mobileDeskViewport + 1, `Mobile reading desk overflows by ${mobileDeskWidth - mobileDeskViewport}px: ${JSON.stringify(deskOverflow)}`);
+        checks.push(`mobile reading desk fits a ${mobileDeskViewport}px viewport`);
+
+        desk.querySelector("#editionTab").click();
+        await waitFor(() => desk.querySelector("#editionTab")?.getAttribute("aria-pressed") === "true", "edition view before reset");
+        deskFrame.contentWindow.confirm = () => true;
+        desk.querySelector("#resetButton").click();
+        await waitFor(() => {
+          const state = readState();
+          return Object.keys(state.read || {}).length === 0 && Object.keys(state.hidden || {}).length === 0 && Object.keys(state.replacements || {}).length === 0 && state.undo === null;
+        }, "reset");
+        checks.push("reading-desk reset clears shared read/replacement/undo state");
+        output.dataset.result = "passed";
+        output.textContent = `PASS\n${checks.map((check) => `✓ ${check}`).join("\n")}`;
+      } catch (error) {
+        output.dataset.result = "failed";
+        output.textContent = `FAIL\n${checks.map((check) => `✓ ${check}`).join("\n")}\n✗ ${error.message}`;
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -118,6 +118,32 @@
             max-width: 38em;
             text-shadow: 2px 2px 4px rgba(255, 90, 95, 0.65);
         }
+        .publication-home {
+            max-width: 1180px; margin: 12px 0 18px; padding: 10px 12px;
+            background: rgba(255,255,255,.82); border: 1px solid rgba(23,67,166,.2); border-radius: 12px;
+            color: #1743a6; font-size: .68em; box-shadow: 0 2px 9px rgba(25,40,80,.12);
+        }
+        .publication-home-top, .publication-home-tools, .publication-actions { display:flex; align-items:center; flex-wrap:wrap; gap:7px 12px; }
+        .publication-home-top { justify-content:space-between; }
+        .publication-home .subhead { margin:0; font-size:1.05em; }
+        .publication-home a:link, .publication-home a:visited { color:#075d16; font-size:1em; text-decoration:underline; text-underline-offset:2px; }
+        .publication-home-status { margin:4px 0 8px; font-size:.85em; color:#354c83; }
+        .publication-sections { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px; }
+        .publication-section { min-width:0; padding:8px; border-radius:9px; background:rgba(235,244,255,.86); }
+        .publication-section h3 { margin:0 0 6px; text-transform:capitalize; color:#1743a6; font-size:1.08em; }
+        .publication-section ul { list-style:none; margin:0; padding:0; }
+        .publication-item { padding:6px 0; border-top:1px solid rgba(23,67,166,.14); }
+        .publication-item.is-read { opacity:.68; }
+        .publication-item a { display:block; font-weight:bold; line-height:1.18; overflow-wrap:anywhere; }
+        .publication-meta { margin-top:3px; color:#37466d; font-size:.8em; }
+        .publication-actions { margin-top:4px; }
+        .publication-actions button { padding:2px 7px; color:#1743a6; background:#fff; border:1px solid #8192aa; border-radius:7px; font:inherit; font-size:.78em; cursor:pointer; }
+        .publication-actions button:focus-visible, .publication-home a:focus-visible { outline:3px solid #ed4e91; outline-offset:2px; }
+        .publication-empty { padding:6px 0; color:#354c83; font-size:.85em; }
+        @media(max-width:760px) {
+            .publication-sections { grid-template-columns:1fr; }
+            .search-wrap input[type="text"] { box-sizing:border-box; width:min(320px,100%); min-width:0; }
+        }
     </style>
 </head>
 
@@ -125,10 +151,21 @@
 
 <h1>hello :)</h1>
 
+<section id="publicationHome" class="publication-home" aria-labelledby="publicationHeading">
+    <div class="publication-home-top">
+        <span id="publicationHeading" class="subhead">this week's reading corner</span>
+        <a href="reading.html">open the full reading desk →</a>
+    </div>
+    <p id="publicationHomeStatus" class="publication-home-status" role="status" aria-live="polite">Loading publisher titles…</p>
+    <div id="publicationSections" class="publication-sections"></div>
+    <div class="publication-home-tools">
+        <button id="publicationUndo" type="button" disabled>undo last replacement</button>
+        <button id="publicationReset" type="button">reset reading state</button>
+    </div>
+</section>
+
 <!-- Homepage links will be rendered here from sites.js (window.SITEBOOK) -->
 <div id="homeLinks"></div>
-
-<div class="aggregator-link"><a href="reading.html">reading desk — politics, culture &amp; literature</a></div>
 
 <br><br>
 
@@ -142,6 +179,8 @@
 <a href="site-search.html" class="advanced-search">advanced search</a>
 
 <script src="sites.js"></script>
+<script src="publication-state.js"></script>
+<script src="publication-home.js"></script>
 <script>
 /* ==========================================================
    Flower portal (reliable tab behavior):

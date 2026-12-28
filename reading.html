@@ -26,6 +26,7 @@
     .filters select { max-width:13rem; }
     .status { min-height:1.5em; color:#354c83; }
     .items { list-style:none; margin:.55rem 0; padding:0; }
+    .section-heading { margin:1rem 0 .25rem; padding:0 0 .2rem; border-bottom:1px solid rgba(23,67,166,.2); color:#1743a6; font-size:1.18rem; text-transform:capitalize; }
     .item { padding:.65rem .75rem; margin:.5rem 0; border-radius:10px; background:rgba(255,255,255,.9); border-left:4px solid #88b865; }
     .item.is-read { opacity:.68; border-left-color:#9ba4b2; }
     .item h3 { margin:0; font-size:1.18rem; font-weight:600; }
@@ -37,7 +38,18 @@
     .empty { padding:.7rem; background:var(--paper); border-radius:9px; }
     .error { color:#8c1f39; font-weight:bold; }
     .site-nav { margin-top:.4rem; }
-    @media(max-width:600px) { body { padding:10px 12px 30px; font-size:1.08rem; background-attachment:scroll; } h1 { font-size:2rem; } .filters { display:grid; grid-template-columns:1fr; } .filters select { width:100%; max-width:none; } .tabs button { flex:1; } .item { padding:.6rem; } }
+    @media(max-width:600px) {
+      body { padding:10px 12px 30px; font-size:1.08rem; background-attachment:scroll; }
+      h1 { font-size:2rem; }
+      .filters { display:grid; grid-template-columns:1fr; }
+      .filters select { width:100%; max-width:none; }
+      .tabs { gap:.35rem; }
+      .tabs button { flex:1 1 0; min-width:0; padding:.32rem .4rem; overflow-wrap:anywhere; }
+      .toolbar > * { min-width:0; }
+      .toolbar button { max-width:100%; white-space:normal; }
+      .item { padding:.6rem; }
+      .item-meta > * { min-width:0; max-width:100%; overflow-wrap:anywhere; }
+    }
   </style>
 </head>
 <body>
@@ -64,6 +76,7 @@
   <div id="status" class="status" role="status" aria-live="polite"></div>
   <ul id="items" class="items" aria-label="Publication titles"></ul>
 </main>
+<script src="publication-state.js"></script>
 <script src="reading.js"></script>
 </body>
 </html>
