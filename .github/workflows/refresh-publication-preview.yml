@@ -46,6 +46,7 @@ jobs:
           node --check publication-home.js
           node --check reading.js
           node publication-state.test.js
+          node publication-order.test.js
 
       - name: Refresh live source evidence (optional)
         if: ${{ inputs.refresh_evidence }}
@@ -54,12 +55,16 @@ jobs:
       - name: Build and validate a candidate without replacing the baseline
         run: python -m aggregator.snapshot --output publication-candidate
 
+      - name: Stage the exact public site package without deploying
+        run: python -m ops.build_publication_site --from publication-candidate --output publication-site
+
       - name: Upload review artifact (no site deployment)
         uses: actions/upload-artifact@v4
         with:
           name: publication-preview-${{ github.run_number }}
           path: |
             publication-candidate/
+            publication-site/
             aggregator/evidence.json
           if-no-files-found: error
           retention-days: 7

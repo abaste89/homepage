@@ -58,8 +58,14 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
         raise ValueError("missing edition generation time")
     state_path = path / "ingestion-state.json"
     state = read_json(state_path) if state_path.exists() else {}
+    # The edition is deliberately stable across later polls. A newer verified
+    # issue check must be judged at the candidate snapshot time, not at the
+    # unchanged edition's original generation time.
+    observed = parse_date(doc.get("generated_at"))
+    if not observed:
+        raise ValueError("missing snapshot generation time")
     issues = current_literary_issues(config["sources"], state,
-                                     dt.datetime.fromisoformat(generated.replace("Z", "+00:00")))
+                                     dt.datetime.fromisoformat(observed.replace("Z", "+00:00")))
     if set(groups) != set(SECTIONS) or set(reserves) != set(SECTIONS):
         raise ValueError("edition requires every section key")
     flattened = [item_id for section in SECTIONS for item_id in groups[section]]

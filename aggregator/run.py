@@ -60,6 +60,7 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
     if offline:
         items_doc = json.loads(items_path.read_text(encoding="utf-8"))
         items_doc["items"] = apply_publication_policy(items_doc["items"], config["sources"])
+        items_doc["generated_at"] = now.astimezone(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
         _atomic_json(items_path, items_doc)
         summary = {"items": len(items_doc["items"]), "offline": True}
     else:

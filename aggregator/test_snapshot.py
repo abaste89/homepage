@@ -81,6 +81,11 @@ class SnapshotTests(unittest.TestCase):
         path.write_text(json.dumps(doc), encoding="utf-8")
         refresh(config, self.seed, NOW + dt.timedelta(hours=1), offline=True)
         self.assertEqual((self.seed / "latest-edition.json").read_bytes(), initial)
+        # A successful later source check may update the TOC verification time
+        # without reshuffling the same week's unchanged edition.
+        state["sources"]["poet"]["followups_checked_at"] = "2026-12-28T09:00:00Z"
+        (self.seed / "ingestion-state.json").write_text(json.dumps(state), encoding="utf-8")
+        self.assertEqual(validate_snapshot(self.seed, config)["selected"]["literature"], 1)
         state["sources"]["poet"]["followups_checked_at"] = "2027-01-04T07:00:00Z"
         (self.seed / "ingestion-state.json").write_text(json.dumps(state), encoding="utf-8")
         refresh(config, self.seed, NOW + dt.timedelta(days=7), offline=True)

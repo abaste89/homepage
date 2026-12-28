@@ -1,9 +1,12 @@
 """Regression checks for the Pages artifact's strict public-asset allowlist."""
+import json
+import shutil
 import tempfile
 import unittest
 from pathlib import Path
 
 from ops.build_publication_site import PUBLIC_DATA, PUBLIC_FILES, ROOT, stage_site
+from ops.persist_publication_state import persist
 
 
 class SiteStagingTests(unittest.TestCase):
@@ -18,6 +21,31 @@ class SiteStagingTests(unittest.TestCase):
             self.assertIn('href="index.html"', (target / "reading.html").read_text(encoding="utf-8"))
             self.assertNotIn("CHECKPOINT.md", files)
             self.assertNotIn("aggregator/data/ingestion-state.json", files)
+
+    def test_persist_preserves_full_history_and_rejects_regression(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            worktree = base / "worktree"
+            worktree.mkdir()
+            (worktree / ".git").write_text("gitdir: mock", encoding="utf-8")
+            durable = worktree / "data"
+            shutil.copytree(ROOT / "aggregator" / "data", durable)
+            candidate = base / "candidate"
+            shutil.copytree(durable, candidate)
+            doc_path = candidate / "items.json"
+            doc = json.loads(doc_path.read_text(encoding="utf-8"))
+            doc["generated_at"] = "2026-12-28T21:00:00Z"
+            doc_path.write_text(json.dumps(doc), encoding="utf-8")
+            (durable / "unrelated.txt").write_text("keep", encoding="utf-8")
+            self.assertEqual(persist(candidate, worktree)["items"], 659)
+            self.assertEqual(json.loads((durable / "items.json").read_text(encoding="utf-8"))["generated_at"], doc["generated_at"])
+            self.assertEqual((durable / "unrelated.txt").read_text(encoding="utf-8"), "keep")
+            doc["items"].pop()
+            doc_path.write_text(json.dumps(doc), encoding="utf-8")
+            previous = (durable / "items.json").read_bytes()
+            with self.assertRaisesRegex(ValueError, "removed 1 archived item"):
+                persist(candidate, worktree)
+            self.assertEqual((durable / "items.json").read_bytes(), previous)
 
     def test_invalid_snapshot_leaves_no_site(self):
         with tempfile.TemporaryDirectory() as tmp:

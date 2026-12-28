@@ -1,0 +1,96 @@
+name: Publish validated publication updates (manual)
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: publication-production
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    name: Validate, persist, and package publication metadata
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write # push only the isolated publication-data branch; never commit main
+    steps:
+      - name: Check out reviewed main branch
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Test aggregator and site behavior
+        run: |
+          python -m unittest discover -s aggregator -q
+          node publication-state.test.js
+          node publication-order.test.js
+
+      - name: Fetch durable last-good snapshot (missing branch is an error)
+        run: |
+          git fetch --no-tags origin refs/heads/publication-data:refs/remotes/origin/publication-data
+          git worktree add --detach publication-last origin/publication-data
+          python - <<'PY'
+          from pathlib import Path
+          from aggregator.snapshot import read_json, validate_snapshot
+          config = read_json(Path('aggregator/sources.json'))
+          print('durable seed', validate_snapshot(Path('publication-last/data'), config, Path('aggregator/data')))
+          PY
+
+      - name: Stage and validate current publisher data
+        run: |
+          if [ "${{ github.event_name }}" = 'schedule' ]; then
+            python -m aggregator.snapshot --from publication-last/data --output publication-next --scheduled
+          else
+            python -m aggregator.snapshot --from publication-last/data --output publication-next
+          fi
+          python -m ops.build_publication_site --from publication-next --output publication-site
+
+      - name: Persist verified full state before publishing
+        run: |
+          python -m ops.persist_publication_state --from publication-next --worktree publication-last
+          git -C publication-last config user.name 'github-actions[bot]'
+          git -C publication-last config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C publication-last add -- data
+          if ! git -C publication-last diff --cached --quiet; then
+            git -C publication-last commit -m "data: preserve validated publication snapshot (${{ github.run_id }})"
+            git -C publication-last push origin HEAD:refs/heads/publication-data
+          else
+            echo 'No new state; previously validated snapshot remains intact.'
+          fi
+
+      - name: Package reviewed public files only
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: publication-site
+
+  deploy:
+    name: Deploy static Pages artifact from main
+    needs: prepare
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - name: Deploy validated Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@v4
