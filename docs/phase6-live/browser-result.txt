@@ -1,0 +1,9 @@
+PASS
+1440px and 960px desktop columns; 390px single-column fallback without overflow
+Outlined headings, translucent blue columns, no article bullets, wrapping and bottom search verified
+Weekly and full views are independent, with working navigation and 629 full-feed entries
+Provenance, deduplication, links, access and diversified chronological periods verified
+Opening a headline passively marks it in both views
+56 original directory links and all headings preserved in order
+Quick search, both flower interactions, advanced search, and editor load/preview work
+Missing and empty aggregator data leave the homepage directory and navigation intact
