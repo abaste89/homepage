@@ -3,7 +3,8 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
+from urllib.error import HTTPError
 
 from aggregator.core import FetchResult, apply_publication_policy, canonical_url, clean_text, ingest, merge_source, current_literary_issues, monday_id, monday_start, parse_article_metadata, parse_collection_index, parse_date, parse_feed, parse_issue_index, parse_listing, retrieve_items, select_edition, source_scope_signature, stable_id
 
@@ -37,6 +38,23 @@ class CoreTests(unittest.TestCase):
         self.assertEqual(parse_feed(atom, self.source)[0]["section"], "literature")
         updated_only = b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Changed, not published</title><link href="https://paper.example/updated"/><updated>2026-12-21T12:00:00Z</updated></entry></feed>'
         self.assertIsNone(parse_feed(updated_only, self.source)[0]["published_at"])
+
+    def test_transient_fetch_has_one_bounded_retry_but_permanent_error_does_not(self):
+        from aggregator.core import fetch
+        transient = HTTPError(self.source["homepage"], 503, "unavailable", {}, None)
+        unchanged = HTTPError(self.source["homepage"], 304, "unchanged", {}, None)
+        opener = Mock()
+        opener.open.side_effect = [transient, unchanged]
+        with patch("aggregator.core._robots_permits", return_value=(True, None)), \
+                patch("aggregator.core.urllib.request.build_opener", return_value=opener), \
+                patch("aggregator.core.time.sleep") as sleep:
+            self.assertEqual(fetch(self.source["homepage"], self.source, {"etag": "old"}).status, "not_modified")
+            self.assertEqual(opener.open.call_count, 2)
+            sleep.assert_called_once_with(2)
+            opener.open.reset_mock()
+            opener.open.side_effect = [HTTPError(self.source["homepage"], 403, "forbidden", {}, None)]
+            self.assertEqual(fetch(self.source["homepage"], self.source, {}).error, "HTTP 403")
+            self.assertEqual(opener.open.call_count, 1)
 
     def test_cross_host_item_rejected(self):
         payload = RSS.replace(b'https://paper.example/story', b'https://evil.example/story')

@@ -475,22 +475,32 @@ def fetch(url: str, source: dict[str, Any], cache: dict[str, Any]) -> FetchResul
     if cache.get("last_modified"):
         headers["If-Modified-Since"] = cache["last_modified"]
     req = urllib.request.Request(url, headers=headers)
-    try:
-        opener = urllib.request.build_opener(_PublisherRedirect(source, verify_robots=True))
-        with opener.open(req, timeout=18) as response:
-            final_url = response.geturl()
-            if not allowed_host(final_url, source):
-                return FetchResult("error", final_url, None, None, None, "redirect left publisher allowlist")
-            body = response.read(MAX_RESPONSE + 1)
-            if len(body) > MAX_RESPONSE:
-                return FetchResult("error", final_url, None, None, None, "response exceeds size limit")
-            return FetchResult("ok", final_url, body, response.headers.get("ETag"), response.headers.get("Last-Modified"))
-    except urllib.error.HTTPError as exc:
-        if exc.code == 304:
-            return FetchResult("not_modified", url, None, cache.get("etag"), cache.get("last_modified"))
-        return FetchResult("error", url, None, None, None, f"HTTP {exc.code}")
-    except Exception as exc:  # source errors must not abort batch
-        return FetchResult("error", url, None, None, None, f"{type(exc).__name__}: {exc}")
+    opener = urllib.request.build_opener(_PublisherRedirect(source, verify_robots=True))
+    for attempt in range(2):  # one bounded retry, only for transient transport failures
+        try:
+            with opener.open(req, timeout=18) as response:
+                final_url = response.geturl()
+                if not allowed_host(final_url, source):
+                    return FetchResult("error", final_url, None, None, None, "redirect left publisher allowlist")
+                body = response.read(MAX_RESPONSE + 1)
+                if len(body) > MAX_RESPONSE:
+                    return FetchResult("error", final_url, None, None, None, "response exceeds size limit")
+                return FetchResult("ok", final_url, body, response.headers.get("ETag"), response.headers.get("Last-Modified"))
+        except urllib.error.HTTPError as exc:
+            if exc.code == 304:
+                return FetchResult("not_modified", url, None, cache.get("etag"), cache.get("last_modified"))
+            if attempt == 0 and exc.code in (429, 502, 503, 504):
+                time.sleep(2)
+                continue
+            return FetchResult("error", url, None, None, None, f"HTTP {exc.code}")
+        except (urllib.error.URLError, TimeoutError) as exc:
+            if attempt == 0:
+                time.sleep(1)
+                continue
+            return FetchResult("error", url, None, None, None, f"{type(exc).__name__}: {exc}")
+        except Exception as exc:  # source errors must not abort batch
+            return FetchResult("error", url, None, None, None, f"{type(exc).__name__}: {exc}")
+    raise AssertionError("bounded fetch attempts exhausted")
 
 
 def retrieve_items(result: FetchResult, source: dict[str, Any], observed: str | None = None,
