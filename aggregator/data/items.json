@@ -175,7 +175,7 @@
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "b9b9234c9a1e38ea1e3a",
@@ -227,7 +227,7 @@
       "url": "https://africasacountry.com/2026/12/who-are-we-writing-for",
       "author": "Shamira Ibrahim",
       "published_at": "2026-12-23T21:31:27Z",
-      "section": "culture",
+      "section": "politics",
       "publisher_categories": [
         "Culture"
       ],
@@ -958,7 +958,7 @@
       "url": "https://africasacountry.com/2026/12/is-candombe-left-wing",
       "author": "Mariana Giacobbe",
       "published_at": "2026-12-21T15:18:53Z",
-      "section": "culture",
+      "section": "politics",
       "publisher_categories": [
         "Culture"
       ],
@@ -979,7 +979,7 @@
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "7e231e4ff226b22acd37",
@@ -1251,7 +1251,7 @@
       "url": "https://africasacountry.com/2026/12/the-anxieties-of-an-economy-built-on-hope",
       "author": "Kufreabasi Eyo",
       "published_at": "2026-12-18T20:11:29Z",
-      "section": "culture",
+      "section": "politics",
       "publisher_categories": [
         "Culture"
       ],
@@ -1314,7 +1314,7 @@
       "access": "unknown"
     },
     {
-      "kind": null,
+      "kind": "fiction",
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "271bf41ed96d1a864b34",
       "source_id": "granta",
@@ -1346,7 +1346,7 @@
       "access": "unknown"
     },
     {
-      "kind": null,
+      "kind": "fiction",
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "f42228a7ebc0e76cb4b7",
       "source_id": "baffler",
@@ -1386,7 +1386,7 @@
       "url": "https://africasacountry.com/2026/12/being-looked-at-is-not-the-same-as-being-seen",
       "author": "Zayaan Jappie",
       "published_at": "2026-12-18T12:36:00Z",
-      "section": "culture",
+      "section": "politics",
       "publisher_categories": [
         "Culture"
       ],
@@ -1782,7 +1782,7 @@
       "access": "unknown"
     },
     {
-      "kind": null,
+      "kind": "poetry",
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "6c407e23f7e47794ff4e",
       "source_id": "granta",
@@ -1919,7 +1919,7 @@
       "access": "unknown"
     },
     {
-      "kind": null,
+      "kind": "fiction",
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "9fb3d67550fb940510f1",
       "source_id": "granta",
@@ -2197,7 +2197,7 @@
       "url": "https://frustrationmagazine.fr/articles/les-braves-la-tendresse-et-la-nation",
       "author": "Nicolas Framont",
       "published_at": "2026-12-15T07:34:42Z",
-      "section": "culture",
+      "section": "politics",
       "publisher_categories": [
         "On a vu, lu, joué"
       ],
@@ -2220,7 +2220,7 @@
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "dcc91962b627b8f51cb5",
@@ -2488,7 +2488,7 @@
       "url": "https://africasacountry.com/2026/12/a-forgotten-site",
       "author": "Bárbara Rousseaux",
       "published_at": "2026-12-11T15:00:50Z",
-      "section": "culture",
+      "section": "politics",
       "publisher_categories": [
         "Culture"
       ],
@@ -2509,7 +2509,7 @@
       "access": "unknown"
     },
     {
-      "kind": null,
+      "kind": "fiction",
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "69389cfaf2719c316484",
       "source_id": "baffler",
@@ -2583,14 +2583,14 @@
       "url": "https://africasacountry.com/2026/12/the-art-of-making-ends-meet",
       "author": "Khanya Mtshali",
       "published_at": "2026-12-10T17:37:13Z",
-      "section": "culture",
+      "section": "politics",
       "publisher_categories": [
         "Culture"
       ],
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "5b63ce5d37656908db8e",
@@ -2622,7 +2622,7 @@
       "access": "unknown"
     },
     {
-      "kind": null,
+      "kind": "criticism",
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "233b7a6a2aab04551134",
       "source_id": "baffler",
@@ -2631,7 +2631,7 @@
       "url": "https://thebaffler.com/latest/seeing-into-hell-tan",
       "author": "Alex Tan",
       "published_at": "2026-12-10T12:59:00Z",
-      "section": "politics",
+      "section": null,
       "publisher_categories": [
         "Politics",
         "Austria",
@@ -2724,7 +2724,7 @@
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "f0787ed3d8c8d1f485ea",
@@ -2749,11 +2749,11 @@
       "title": "Hermione Hoby: “Sisterly Ties”",
       "url": "https://newleftreview.org/sidecar/posts/sisterly-ties",
       "published_at": "2026-12-09T15:16:50Z",
-      "section": "culture",
+      "section": null,
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "765e75ae825152d218b8",
@@ -2804,7 +2804,7 @@
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "ccb43c354882009d944b",
@@ -2862,7 +2862,7 @@
       "url": "https://africasacountry.com/2026/12/five-plus-five-equals",
       "author": "Maher Mezahi",
       "published_at": "2026-12-08T15:58:25Z",
-      "section": "culture",
+      "section": "politics",
       "publisher_categories": [
         "Culture"
       ],
@@ -2983,14 +2983,14 @@
       "url": "https://africasacountry.com/2026/12/edna-kiplagats-long-run",
       "author": "Lorna Jepkoech Kimaiyo",
       "published_at": "2026-12-05T04:53:45Z",
-      "section": "culture",
+      "section": "politics",
       "publisher_categories": [
         "Culture"
       ],
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "b668b7b5a9807c5b62c0",
@@ -3028,7 +3028,7 @@
       "title": "James Wham: “Asymptote”",
       "url": "https://newleftreview.org/sidecar/posts/asymptote",
       "published_at": "2026-12-04T13:52:03Z",
-      "section": "culture",
+      "section": null,
       "access": "unknown"
     },
     {
@@ -3104,7 +3104,7 @@
       "url": "https://africasacountry.com/2026/12/who-decides-where-they-go-next",
       "author": "Zayaan Jappie",
       "published_at": "2026-12-03T14:59:50Z",
-      "section": "culture",
+      "section": "politics",
       "publisher_categories": [
         "Culture"
       ],
@@ -3232,7 +3232,7 @@
       "access": "unknown"
     },
     {
-      "kind": null,
+      "kind": "criticism",
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "b50beda8f1aaa9853101",
       "source_id": "baffler",
@@ -3254,7 +3254,7 @@
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "5a75a8ff3d4b4252a210",
@@ -3301,7 +3301,7 @@
       "access": "unknown"
     },
     {
-      "kind": null,
+      "kind": "fiction",
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "4f663c11cf28bebcaee3",
       "source_id": "granta",
@@ -3401,7 +3401,7 @@
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "c8cc82b1185b7a55613b",
@@ -3444,11 +3444,11 @@
       "title": "Owen Hatherley: “Subtle Moves”",
       "url": "https://newleftreview.org/sidecar/posts/subtle-moves",
       "published_at": "2026-11-26T10:28:22Z",
-      "section": "culture",
+      "section": null,
       "access": "unknown"
     },
     {
-      "kind": null,
+      "kind": "fiction",
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "580ad93d770ba5382309",
       "source_id": "baffler",
@@ -3465,7 +3465,7 @@
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "0087ffc8a84a4194b94e",
@@ -3522,7 +3522,7 @@
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "243416c57cd3bf4a7d4b",
@@ -3564,7 +3564,7 @@
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "f95572f888ab7ba2560c",
@@ -3582,7 +3582,7 @@
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "29980b9494ae31b1dc2b",
@@ -3635,7 +3635,7 @@
       "access": "unknown"
     },
     {
-      "section": null,
+      "section": "politics",
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "4e0bfb5aef12efa66086",
@@ -3676,11 +3676,11 @@
       "title": "Erika Balsom: “On Target”",
       "url": "https://newleftreview.org/sidecar/posts/on-target",
       "published_at": "2026-11-13T16:05:17Z",
-      "section": "culture",
+      "section": null,
       "access": "unknown"
     },
     {
-      "kind": null,
+      "kind": "fiction",
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "cd416b326483cd112eb6",
       "source_id": "baffler",
@@ -3754,7 +3754,7 @@
       "title": "Dustin Illingworth: “Casting Back”",
       "url": "https://newleftreview.org/sidecar/posts/casting-back",
       "published_at": "2026-11-06T16:54:22Z",
-      "section": "culture",
+      "section": null,
       "access": "unknown"
     },
     {
@@ -3828,7 +3828,7 @@
       "access": "unknown"
     },
     {
-      "kind": null,
+      "kind": "fiction",
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "91605eb46e5067eb3aa4",
       "source_id": "baffler",
@@ -3858,7 +3858,7 @@
       "access": "unknown"
     },
     {
-      "kind": null,
+      "kind": "criticism",
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "3707368eeac396a8e7d4",
       "source_id": "baffler",
@@ -3948,7 +3948,7 @@
       "title": "Tony Wood: “Obstinate Memory”",
       "url": "https://newleftreview.org/sidecar/posts/obstinate-memory",
       "published_at": "2026-10-15T11:03:59Z",
-      "section": "culture",
+      "section": null,
       "access": "unknown"
     },
     {
@@ -3987,7 +3987,7 @@
       "title": "Agata Pyzik: “Days of Exile”",
       "url": "https://newleftreview.org/sidecar/posts/days-of-exile",
       "published_at": "2026-10-07T10:30:03Z",
-      "section": "culture",
+      "section": null,
       "access": "unknown"
     },
     {
@@ -4013,7 +4013,7 @@
       "title": "Luke Roberts: “Weather Report”",
       "url": "https://newleftreview.org/sidecar/posts/weather-report",
       "published_at": "2026-10-02T16:43:20Z",
-      "section": "culture",
+      "section": null,
       "access": "unknown"
     },
     {
@@ -4052,7 +4052,7 @@
       "title": "Morten Høi Jensen: “Against the Tide”",
       "url": "https://newleftreview.org/sidecar/posts/against-the-tide",
       "published_at": "2026-09-18T18:37:14Z",
-      "section": "culture",
+      "section": null,
       "access": "unknown"
     },
     {

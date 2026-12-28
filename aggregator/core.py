@@ -79,6 +79,65 @@ def _local_name(tag: str) -> str:
     return tag.rsplit("}", 1)[-1].lower()
 
 
+def permitted_section(source: dict[str, Any], section: str | None) -> str | None:
+    """Publication provenance is a hard boundary, not a classification hint."""
+    return section if section in ("politics", "culture", "literature") and section in source.get("permitted_sections", []) else None
+
+
+def classify_feed_item(source: dict[str, Any], title: str, publisher_categories: list[str]) -> tuple[str | None, str | None]:
+    categories = {value.casefold() for value in publisher_categories}
+    rules = source.get("section_rules", {})
+    matches = {rules[c] for c in categories if c in rules}
+    matched_sections = {section for match in matches if (section := permitted_section(source, match))}
+    section = permitted_section(source, source.get("default_section"))
+    if len(matched_sections) == 1:
+        section = next(iter(matched_sections))
+    elif len(matched_sections) > 1:
+        section = None
+    else:
+        for rule in source.get("title_rules", []):
+            reviewed = permitted_section(source, rule.get("section"))
+            if reviewed and re.search(rule.get("pattern", r"(?!)"), title, re.I):
+                section = reviewed
+                break
+    genre_rules = source.get("kind_rules", {})
+    genres = {genre_rules[c] for c in categories if c in genre_rules}
+    kind = next(iter(genres)) if len(genres) == 1 else (None if genres else source.get("default_kind"))
+    return section, kind
+
+
+def apply_publication_policy(items: Iterable[dict[str, Any]], sources: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Apply current eligibility to retained records even on 304s or outages."""
+    catalog = {source["id"]: source for source in sources}
+    result = []
+    for old in items:
+        source = catalog.get(old.get("source_id"), {})
+        row = dict(old)
+        if not source.get("enabled"):
+            row["section"] = None  # keep archived metadata, not in the visible feeds
+        elif "publisher_categories" in row and source.get("adapter", "rss") == "rss":
+            excluded = {value.casefold() for value in source.get("exclude_categories", [])}
+            if excluded.intersection(value.casefold() for value in row["publisher_categories"]):
+                row["section"] = None
+            else:
+                row["section"], row["kind"] = classify_feed_item(source, row["title"], row["publisher_categories"])
+        elif row.get("section") and not permitted_section(source, row["section"]):
+            row["section"] = None
+        result.append(row)
+    # Multiple endpoints may expose the same canonical item. Retain all IDs for
+    # archival/local-state continuity but publish only one section assignment.
+    seen_urls: set[str] = set()
+    classified = sorted((row for row in result if row.get("section")),
+                        key=lambda row: (not bool(row.get("published_at")), row.get("first_seen_at") or "", row["id"]))
+    for row in classified:
+        url = canonical_url(row.get("url", ""))
+        if url and url in seen_urls:
+            row["section"] = None
+        elif url:
+            seen_urls.add(url)
+    return result
+
+
 def parse_feed(payload: bytes, source: dict[str, Any], fetched_at: str | None = None) -> list[dict[str, Any]]:
     """Parse RSS 2/1 or Atom into metadata-only normalized records."""
     if len(payload) > MAX_RESPONSE:
@@ -125,19 +184,7 @@ def parse_feed(payload: bytes, source: dict[str, Any], fetched_at: str | None = 
         excluded_categories = {str(value).casefold() for value in source.get("exclude_categories", [])}
         if any(category in excluded_categories for category in categories):
             continue
-        # Only reviewed per-source exact rules assign a primary section. If
-        # publisher labels map to different sections, keep the item unclassified.
-        section_rules = source.get("section_rules", {})
-        matched_sections = {section_rules[category] for category in categories if category in section_rules}
-        section = next(iter(matched_sections)) if len(matched_sections) == 1 else (None if matched_sections else source.get("default_section"))
-        for rule in source.get("title_rules", []):
-            if re.search(rule.get("pattern", r"(?!)"), title, re.I):
-                section = rule.get("section")
-                break
-        if section not in ("politics", "culture", "literature"):
-            section = None
-        kind_rules = source.get("kind_rules", {})
-        kind = next((kind_rules[c] for c in categories if c in kind_rules), source.get("default_kind"))
+        section, kind = classify_feed_item(source, title, publisher_categories)
         access = "unknown"
         raw_access = first("isaccessibleforfree", "access")
         if raw_access.lower() in ("false", "0"):
@@ -180,7 +227,7 @@ class _Links(HTMLParser):
 
 
 def _record(source: dict[str, Any], title: str, url: str, fetched_at: str | None, section: str | None = None, kind: str | None = None) -> dict[str, Any]:
-    return {"id": stable_id(source["id"], url, title), "source_id": source["id"], "source": source["name"], "title": clean_text(title, 300), "url": canonical_url(url), "author": None, "published_at": None, "first_seen_at": fetched_at or dt.datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z"), "section": section if section in ("politics", "culture", "literature") else None, "kind": kind or source.get("default_kind"), "access": "unknown"}
+    return {"id": stable_id(source["id"], url, title), "source_id": source["id"], "source": source["name"], "title": clean_text(title, 300), "url": canonical_url(url), "author": None, "published_at": None, "first_seen_at": fetched_at or dt.datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z"), "section": permitted_section(source, section), "kind": kind or source.get("default_kind"), "access": "unknown"}
 
 
 def parse_issue_index(payload: bytes, source: dict[str, Any], fetched_at: str | None = None) -> list[dict[str, Any]]:
@@ -243,8 +290,7 @@ def parse_listing(payload: bytes, source: dict[str, Any], fetched_at: str | None
             continue
         if any(parts.path.startswith(p) for p in exclude) or url == canonical_url(source["homepage"]):
             continue
-        rid = stable_id(source["id"], url, title)
-        records.append({"id": rid, "source_id": source["id"], "source": source["name"], "title": title, "url": url, "author": None, "published_at": None, "first_seen_at": fetched_at or dt.datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z"), "section": source.get("default_section"), "kind": source.get("default_kind"), "access": "unknown"})
+        records.append(_record(source, title, url, fetched_at, source.get("default_section")))
     unique: dict[str, dict[str, Any]] = {r["id"]: r for r in records}
     return list(unique.values())
 
@@ -378,6 +424,7 @@ def ingest(config: dict[str, Any], data_dir: Path, now: dt.datetime | None = Non
             statuses[source_id].update({"status": "ok", "checked_at": observed, "error": None, "items": len(source_rows), "verified_url": success.final_url})
         else:
             statuses[source_id] = {**statuses.get(source_id, {}), "status": "error", "checked_at": observed, "error": "; ".join(errors) or "no endpoint configured", "items": sum(1 for r in existing if r.get("source_id") == source_id)}
+    existing = apply_publication_policy(existing, config.get("sources", []))
     doc = {"schema_version": 1, "generated_at": observed, "items": existing}
     _atomic_json(data_path, doc)
     _atomic_json(state_path, state)
@@ -419,7 +466,7 @@ def monday_id(now: dt.datetime) -> str:
 
 def source_scope_signature(sources: Iterable[dict[str, Any]]) -> str:
     """Stable fingerprint for fetch and classification config affecting edition candidates."""
-    fields = ("id", "enabled", "adapter", "feed_urls", "homepage", "listing_url", "listing", "sections", "default_section", "section_rules", "title_rules", "exclude_categories")
+    fields = ("id", "enabled", "adapter", "feed_urls", "homepage", "listing_url", "listing", "permitted_sections", "default_section", "section_rules", "title_rules", "kind_rules", "exclude_categories")
     normalized = [{field: source.get(field) for field in fields} for source in sources]
     normalized.sort(key=lambda source: str(source.get("id", "")))
     payload = json.dumps(normalized, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")

@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from aggregator.core import FetchResult, canonical_url, clean_text, ingest, merge_source, monday_id, monday_start, parse_collection_index, parse_date, parse_feed, parse_issue_index, parse_listing, select_edition, source_scope_signature, stable_id
+from aggregator.core import FetchResult, apply_publication_policy, canonical_url, clean_text, ingest, merge_source, monday_id, monday_start, parse_collection_index, parse_date, parse_feed, parse_issue_index, parse_listing, select_edition, source_scope_signature, stable_id
 
 UTC = dt.timezone.utc
 
@@ -14,7 +14,7 @@ RSS = b'''<?xml version="1.0"?><rss version="2.0"><channel><item><title><![CDATA
 
 class CoreTests(unittest.TestCase):
     def setUp(self):
-        self.source = {"id": "demo", "name": "Demo", "homepage": "https://paper.example/", "allowed_hosts": [], "default_section": "culture", "default_kind": "essay", "section_rules": {"poetry": "literature"}}
+        self.source = {"id": "demo", "name": "Demo", "homepage": "https://paper.example/", "allowed_hosts": [], "permitted_sections": ["politics", "culture", "literature"], "default_section": "culture", "default_kind": "essay", "section_rules": {"poetry": "literature"}}
 
     def test_clean_stable_url_and_date(self):
         self.assertEqual(clean_text('<script>alert(1)</script><b>safe</b>'), "safe")
@@ -67,6 +67,41 @@ class CoreTests(unittest.TestCase):
         rows = parse_feed(feed, src)
         self.assertEqual([row["title"] for row in rows], ["Mixed labels", "Culture only"])
         self.assertEqual([row["section"] for row in rows], [None, "culture"])
+
+    def test_political_publication_cannot_be_sent_to_culture_or_literature(self):
+        source = {**self.source, "permitted_sections": ["politics"], "default_section": "politics",
+                  "section_rules": {"essay": "culture", "poetry": "literature"},
+                  "title_rules": [{"pattern": ".", "section": "culture"}], "enabled": True}
+        self.assertEqual(parse_feed(RSS, source)[0]["section"], "politics")
+        self.assertIsNone(parse_listing(b'<a href="/one">One</a>', dict(source, default_section="literature"))[0]["section"])
+        old = parse_feed(RSS, self.source)
+        self.assertEqual(old[0]["section"], "culture")
+        self.assertEqual(apply_publication_policy(old, [source])[0]["section"], "politics")
+        self.assertIsNone(apply_publication_policy(old, [dict(source, enabled=False)])[0]["section"])
+
+    def test_shared_publisher_genre_is_distinct_and_duplicate_url_gets_one_section(self):
+        shared = {**self.source, "section_rules": {"poetry": "literature"},
+                  "kind_rules": {"poetry": "poetry"}, "enabled": True}
+        poem = parse_feed(RSS.replace(b'<category>essay', b'<category>poetry'), shared)[0]
+        self.assertEqual((poem["section"], poem["kind"]), ("literature", "poetry"))
+        essay = dict(parse_feed(RSS, shared)[0], id="alternate-id", source_id="other")
+        rows = apply_publication_policy([poem, essay], [shared, dict(shared, id="other")])
+        self.assertEqual(sum(bool(row["section"]) for row in rows), 1)
+
+    def test_runtime_catalog_permissions_match_recorded_provenance(self):
+        root = Path(__file__).parent
+        catalog = json.loads((root / "sources.json").read_text(encoding="utf-8"))["sources"]
+        register = {x["id"]: x for x in json.loads((root / "source-register.json").read_text(encoding="utf-8"))["sources"]}
+        for source in catalog:
+            allowed = set(source["permitted_sections"])
+            self.assertEqual("politics" in allowed, "politics" in register[source["id"]]["sections"])
+            if allowed & {"culture", "literature"}:
+                self.assertTrue(source["provenance"]["original_homepage_id"] or source["id"] == "tolka")
+            self.assertTrue(set(source.get("section_rules", {}).values()) <= allowed)
+            self.assertTrue({r["section"] for r in source.get("title_rules", [])} <= allowed)
+        by_id = {source["id"]: source for source in catalog}
+        self.assertEqual(by_id["aiac"]["permitted_sections"], ["politics"])
+        self.assertEqual(set(by_id["baffler"]["permitted_sections"]), {"politics", "culture", "literature"})
 
     def test_issue_and_collection_reorder_are_idempotent(self):
         src = {**self.source, "default_section": None, "listing": {"issue_regex": r"(?<!\d)\d{1,2}[_.]\d{1,2}(?!\d)"}}

@@ -1,4 +1,14 @@
-# Publication aggregator — phase 2 checkpoint
+# Publication aggregator — phase 3 checkpoint
+
+## Phase 3 · publication categorisation
+
+- Started on clean `feature/publication-aggregator` at `314d671`. Read the original handoff in Downloads (`homepage-aggregator-DSH-handoff.md`), the research register, and the actual pre-aggregator Git tree `4b12a41`.
+- The register's Politics list and the visible original `sites.js` directory are separate gates. Every runtime source now has `permitted_sections` and a provenance record. Culture/Literature need a verified original-directory match (or the explicit Tolka addition). The Drift is politics-only under that rule; The White Review and The Stinging Fly lack a visible baseline match. Distinct original entries not in the register were not silently enabled. A qualifying overlap does not duplicate individual articles: The Baffler is an original cultural link and a registered political source, with verified original-fiction labels for Literature.
+- The policy gates RSS defaults/category/title rules and listing/index sections, and is reapplied to retained records even on fetch failure/304. It retains metadata/IDs while ensuring only one visible section per canonical URL. AIAC's 20 saved items are all Politics. Baffler fiction and criticism and Granta poetry/fiction retain distinct genre labels; ambiguous mixed labels aren't guessed. Register statuses are unchanged.
+- `python -m aggregator.run --offline` rebuilt the cached 244-item snapshot and weekly edition without network calls: 139 Politics, 70 Culture, 9 Literature, 26 unclassified; weekly selection 4/3/2. `python -m unittest aggregator.test_core` passed 18 tests including provenance/overrides, cached reclassification, and canonical-URL duplicate handling.
+- Next: redesign both pages and verify in Chrome (screenshots) **before** broad onboarding. Then audit prior evidence, batch confirmed feed/listing work, revisit literary issue metadata, and prepare (do not activate) production automation. No push/merge/deploy.
+
+## Historical phase 2 record
 
 ## Baseline and branch
 - Baseline commit: `4b12a413c7743e3241d5223f2b192182fa4c75eb` (`origin/main`, 2026-02-04 tree snapshot).
