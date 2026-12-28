@@ -1,7 +1,15 @@
-name: Publish validated publication updates (manual)
+name: Publish validated publication updates
 
 on:
   workflow_dispatch:
+    inputs:
+      due_only:
+        description: Honor scheduled source polling intervals in this manual verification
+        required: false
+        type: boolean
+        default: false
+  schedule:
+    - cron: '17 0,6,12,18 * * *' # UTC; first Monday slot is after 06:00 Paris
 
 permissions: {}
 
@@ -12,7 +20,7 @@ concurrency:
 jobs:
   prepare:
     name: Validate, persist, and package publication metadata
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || vars.PUBLICATION_SCHEDULE_ENABLED == 'true')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     permissions:
@@ -52,7 +60,7 @@ jobs:
 
       - name: Stage and validate current publisher data
         run: |
-          if [ "${{ github.event_name }}" = 'schedule' ]; then
+          if [ "${{ github.event_name }}" = 'schedule' ] || [ "${{ inputs.due_only }}" = 'true' ]; then
             python -m aggregator.snapshot --from publication-last/data --output publication-next --scheduled
           else
             python -m aggregator.snapshot --from publication-last/data --output publication-next
