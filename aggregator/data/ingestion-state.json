@@ -239,6 +239,156 @@
       "error": null,
       "items": 20,
       "verified_url": "https://artreview.com/rss.xml"
+    },
+    "damage": {
+      "cache": {
+        "https://www.damagemag.com/feed": {
+          "etag": "W/\"55493-UXZqfJc1QZgxvGQo5dv7kXZ5kX4\"",
+          "last_modified": null,
+          "checked_at": "2026-12-28T11:57:46Z",
+          "final_url": "https://www.damagemag.com/feed"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:57:46Z",
+      "error": null,
+      "items": 20,
+      "verified_url": "https://www.damagemag.com/feed"
+    },
+    "dissent": {
+      "cache": {
+        "https://dissentmagazine.org/feed/": {
+          "etag": "W/\"70ebcb20f6012fc2b04d8ac50056a5de\"",
+          "last_modified": "Wed, 23 Dec 2026 19:28:42 GMT",
+          "checked_at": "2026-12-28T11:57:46Z",
+          "final_url": "https://dissentmagazine.org/feed/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:57:46Z",
+      "error": null,
+      "items": 35,
+      "verified_url": "https://dissentmagazine.org/feed/"
+    },
+    "freedom": {
+      "cache": {
+        "https://freedompress.org.uk/feed/": {
+          "etag": null,
+          "last_modified": "Mon, 28 Dec 2026 08:35:07 GMT",
+          "checked_at": "2026-12-28T11:57:46Z",
+          "final_url": "https://freedompress.org.uk/feed/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:57:46Z",
+      "error": null,
+      "items": 10,
+      "verified_url": "https://freedompress.org.uk/feed/"
+    },
+    "lundimatin": {
+      "cache": {
+        "https://lundi.am/spip.php?page=backend": {
+          "etag": null,
+          "last_modified": null,
+          "checked_at": "2026-12-28T11:57:46Z",
+          "final_url": "https://lundi.am/spip.php?page=backend"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:57:46Z",
+      "error": null,
+      "items": 10,
+      "verified_url": "https://lundi.am/spip.php?page=backend"
+    },
+    "mia": {
+      "cache": {
+        "https://mars-infos.org/spip.php?page=backend": {
+          "etag": null,
+          "last_modified": "Mon, 28 Dec 2026 11:57:53 GMT",
+          "checked_at": "2026-12-28T11:57:46Z",
+          "final_url": "https://mars-infos.org/spip.php?page=backend"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:57:46Z",
+      "error": null,
+      "items": 10,
+      "verified_url": "https://mars-infos.org/spip.php?page=backend"
+    },
+    "monde-diplo": {
+      "cache": {
+        "https://mondediplo.com/rss/": {
+          "etag": null,
+          "last_modified": "Mon, 28 Dec 2026 11:57:42 GMT",
+          "checked_at": "2026-12-28T11:57:46Z",
+          "final_url": "https://mondediplo.com/rss/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:57:46Z",
+      "error": null,
+      "items": 10,
+      "verified_url": "https://mondediplo.com/rss/"
+    },
+    "lrb-blog": {
+      "cache": {
+        "https://www.lrb.co.uk/blog/feed": {
+          "etag": null,
+          "last_modified": null,
+          "checked_at": "2026-12-28T11:57:46Z",
+          "final_url": "https://www.lrb.co.uk/blog/feed"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:57:46Z",
+      "error": null,
+      "items": 5,
+      "verified_url": "https://www.lrb.co.uk/blog/feed"
+    },
+    "jacket2": {
+      "cache": {
+        "https://jacket2.org/rss.xml": {
+          "etag": "\"1798457391\"",
+          "last_modified": "Mon, 28 Dec 2026 11:29:51 GMT",
+          "checked_at": "2026-12-28T11:57:46Z",
+          "final_url": "https://jacket2.org/rss.xml"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:57:46Z",
+      "error": null,
+      "items": 9,
+      "verified_url": "https://jacket2.org/rss.xml"
+    },
+    "datableed": {
+      "cache": {
+        "https://www.datableed.co.uk/malware?format=rss": {
+          "etag": "W/\"5f46ef4e1766b4947d009a00da49f271\"",
+          "last_modified": null,
+          "checked_at": "2026-12-28T11:57:46Z",
+          "final_url": "https://www.datableed.co.uk/malware?format=rss"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:57:46Z",
+      "error": null,
+      "items": 12,
+      "verified_url": "https://www.datableed.co.uk/malware?format=rss"
+    },
+    "wire": {
+      "cache": {
+        "https://www.thewire.co.uk/home/rss": {
+          "etag": null,
+          "last_modified": null,
+          "checked_at": "2026-12-28T11:57:46Z",
+          "final_url": "https://www.thewire.co.uk/home/rss"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:57:46Z",
+      "error": null,
+      "items": 26,
+      "verified_url": "https://www.thewire.co.uk/home/rss"
     }
   }
 }

@@ -20,6 +20,12 @@
 - Visually inspected and saved 1440 × 1050 viewport screenshots in `docs/phase3-preview/` for both pages. The original imagery and green links still occasionally have low contrast, by design; dedicated mobile styling remains deferred. External links were checked for rendered destinations, not mass-clicked in the browser.
 - The `publication-state` Node suite (3 scenarios), JS syntax checks, parser suite (18 tests) and whitespace checks passed. Next: source audit and verified feed batch. The screenshot review flagged Granta's explicitly named `Top Reads` roundups as editorial, not original genre work; exclude them from Literature in the coverage milestone.
 
+## Phase 3 · verified feed batch
+
+- Added 10 usable sources via the shared RSS adapter: Damage (20 articles), Dissent (35), Freedom News (10), lundimatin (10), Marseille Infos Autonomes (10), Le Monde diplomatique English (10), LRB Blog (5), Jacket2 (9), datableed's Malware archive (12), and The Wire (26). Both the evidence pass and the actual targeted import succeeded for all ten. Dissent uses its observed non-`www` endpoint and excludes podcasts/announcements; Freedom's old domain redirects to its publisher's current home; Wire/Jacket2 restrict to written paths. LRB Blog articles are undated in the feed; Malware is an older literary archive rather than evidence of recent publication.
+- Evidence validation now persists each result and logs short Windows-safe summaries. Feed admission requires at least one useful article; reusable URL/category filters apply to cached metadata as well. Fetch/robots redirects are allowlisted before following, and content redirects require robots permission at the destination. `aggregator.run --source ID` supports targeted imports. Granta's exact editorial `Top Reads |` roundups now go to Culture instead of inheriting original-work genres.
+- Current snapshot: 391 records, 234 Politics / 113 Culture / 19 Literature / 25 unclassified. 26 operational adapters; DIAGRAM's undated issue pointer is still not a contributing publication, so 25 currently contribute classified material. Edition 4 / 3 / 2. Next: shared listing/issue retrieval (start with e-flux Journal, LARB, BOMB Painting, TANK, Texte, TripleAmpersand, Emergence, Grey Room, and literary tables of contents); investigate Tolka genres and the thin literary date window. First-pass checks of the dormant/blocked/mixed/stale candidates are durable in `aggregator/evidence.json`; do not count them on HTTP status alone.
+
 ## Historical phase 2 record
 
 ## Baseline and branch

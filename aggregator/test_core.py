@@ -103,6 +103,15 @@ class CoreTests(unittest.TestCase):
         self.assertEqual(by_id["aiac"]["permitted_sections"], ["politics"])
         self.assertEqual(set(by_id["baffler"]["permitted_sections"]), {"politics", "culture", "literature"})
 
+    def test_feed_path_filters_and_reviewed_editorial_override(self):
+        payload = RSS.replace(b'<category>essay', b'<category>poetry').replace(
+            b'<![CDATA[<b>New essay</b> &amp; review]]>', b'Top Reads | Poetry')
+        source = {**self.source, "title_rules": [{"pattern": r"^Top Reads \|", "section": "culture", "kind": "roundup"}],
+                  "entry_url_include": r"^/story$"}
+        item = parse_feed(payload, source)[0]
+        self.assertEqual((item["section"], item["kind"]), ("culture", "roundup"))
+        self.assertEqual(parse_feed(payload, dict(source, entry_url_exclude=r"^/story$")), [])
+
     def test_issue_and_collection_reorder_are_idempotent(self):
         src = {**self.source, "default_section": None, "listing": {"issue_regex": r"(?<!\d)\d{1,2}[_.]\d{1,2}(?!\d)"}}
         issue_a = b'<a href="26_3/index.html">26.3</a><a href="26_2/index.html">26.2</a>'

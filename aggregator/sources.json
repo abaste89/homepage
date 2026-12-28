@@ -13,9 +13,9 @@
       ],
       "listing_url": "https://damagemag.com/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-feed-and-robots-verified",
       "notes": "Reported full-text feed; metadata only by default.",
       "permitted_sections": [
         "politics"
@@ -23,7 +23,10 @@
       "provenance": {
         "original_homepage_id": "damage",
         "politics_register": true
-      }
+      },
+      "allowed_hosts": [
+        "https://www.damagemag.com/"
+      ]
     },
     {
       "id": "nlr-sidecar",
@@ -85,13 +88,13 @@
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
-        "https://www.dissentmagazine.org/feed/"
+        "https://dissentmagazine.org/feed/"
       ],
       "listing_url": "https://www.dissentmagazine.org/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-feed-and-robots-verified",
       "notes": "",
       "permitted_sections": [
         "politics"
@@ -99,7 +102,16 @@
       "provenance": {
         "original_homepage_id": "dissent",
         "politics_register": true
-      }
+      },
+      "allowed_hosts": [
+        "https://dissentmagazine.org/"
+      ],
+      "exclude_categories": [
+        "Podcast",
+        "Events",
+        "Announcements"
+      ],
+      "entry_url_include": "^/(?:article|online_articles)/"
     },
     {
       "id": "canary",
@@ -123,7 +135,16 @@
       "provenance": {
         "original_homepage_id": "the-canary",
         "politics_register": true
-      }
+      },
+      "entry_url_exclude": "^/discovery/",
+      "exclude_categories": [
+        "Lifestyle",
+        "Property",
+        "Travel",
+        "Sports",
+        "Sponsored",
+        "Commercial"
+      ]
     },
     {
       "id": "baffler",
@@ -168,7 +189,7 @@
       "id": "drift",
       "name": "The Drift",
       "homepage": "https://www.thedriftmag.com/",
-      "default_section": "politics",
+      "default_section": null,
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
@@ -237,9 +258,9 @@
       ],
       "listing_url": "https://freedomnews.org.uk/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-feed-and-robots-verified",
       "notes": "Verify redirected publisher identity; exclude obvious merchandise/bookshop ads.",
       "permitted_sections": [
         "politics"
@@ -247,7 +268,10 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "allowed_hosts": [
+        "https://freedompress.org.uk/"
+      ]
     },
     {
       "id": "new-socialist",
@@ -257,7 +281,7 @@
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
-        "https://newsocialist.org.uk/rss"
+        "https://newsocialist.org.uk/rss/"
       ],
       "listing_url": "https://newsocialist.org.uk/",
       "listing": {},
@@ -285,9 +309,9 @@
       ],
       "listing_url": "https://lundi.am/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-feed-and-robots-verified",
       "notes": "SPIP feed; French.",
       "permitted_sections": [
         "politics"
@@ -395,9 +419,9 @@
       ],
       "listing_url": "https://mars-infos.org/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-feed-and-robots-verified",
       "notes": "Distinguish local event listings and communiques from editorial material; French.",
       "permitted_sections": [
         "politics"
@@ -490,14 +514,13 @@
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
-        "https://mondediplo.com/rss/",
-        "https://www.monde-diplomatique.fr/rss/"
+        "https://mondediplo.com/rss/"
       ],
       "listing_url": "https://mondediplo.com/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-feed-and-robots-verified",
       "notes": "English edition default; French edition optional, do not duplicate translations. Subscription/free access varies.",
       "permitted_sections": [
         "politics"
@@ -587,6 +610,7 @@
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
+        "https://www.democracynow.org/feeds/headlines.rss",
         "https://www.democracynow.org/democracynow.rss"
       ],
       "listing_url": "https://www.democracynow.org/",
@@ -601,16 +625,18 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "entry_url_include": "^/\\d{4}/\\d{1,2}/\\d{1,2}/headlines/[^/]+"
     },
     {
       "id": "e-flux",
       "name": "e-flux Journal",
       "homepage": "https://www.e-flux.com/journal",
-      "default_section": null,
+      "default_section": "culture",
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
+        "https://www.e-flux.com/journal/rss",
         "https://www.e-flux.com/feed.xml"
       ],
       "listing_url": "https://www.e-flux.com/journal",
@@ -625,7 +651,8 @@
       "provenance": {
         "original_homepage_id": "eflux",
         "politics_register": false
-      }
+      },
+      "entry_url_include": "^/journal/\\d+/\\d+/"
     },
     {
       "id": "artforum",
@@ -858,7 +885,7 @@
       "id": "cabinet",
       "name": "Cabinet",
       "homepage": "https://www.cabinetmagazine.org/",
-      "default_section": null,
+      "default_section": "culture",
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
@@ -876,7 +903,10 @@
       "provenance": {
         "original_homepage_id": "cabinet",
         "politics_register": false
-      }
+      },
+      "allowed_hosts": [
+        "https://cabinetmagazine.org/"
+      ]
     },
     {
       "id": "triple-ampersand",
@@ -931,7 +961,14 @@
       "kind_rules": {
         "poetry": "poetry",
         "fiction": "fiction"
-      }
+      },
+      "title_rules": [
+        {
+          "pattern": "^Top Reads\\s*\\|",
+          "section": "culture",
+          "kind": "roundup"
+        }
+      ]
     },
     {
       "id": "nplusone",
@@ -985,7 +1022,7 @@
       "id": "lrb-blog",
       "name": "LRB Blog",
       "homepage": "https://www.lrb.co.uk/blog/",
-      "default_section": null,
+      "default_section": "culture",
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
@@ -993,9 +1030,9 @@
       ],
       "listing_url": "https://www.lrb.co.uk/blog/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-feed-and-robots-verified",
       "notes": "Blog only, not all LRB issues.",
       "permitted_sections": [
         "culture"
@@ -1003,7 +1040,8 @@
       "provenance": {
         "original_homepage_id": "lrb-blog",
         "politics_register": false
-      }
+      },
+      "entry_url_include": "^/blog/\\d{4}/[^/]+/[^/]+/?$"
     },
     {
       "id": "larb",
@@ -1097,7 +1135,7 @@
       "id": "jacket2",
       "name": "Jacket2",
       "homepage": "https://jacket2.org/",
-      "default_section": null,
+      "default_section": "culture",
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
@@ -1105,9 +1143,9 @@
       ],
       "listing_url": "https://jacket2.org/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-feed-and-robots-verified",
       "notes": "Validate feed freshness; commentary/poetics primarily culture, classify actual original works separately.",
       "permitted_sections": [
         "culture",
@@ -1116,7 +1154,8 @@
       "provenance": {
         "original_homepage_id": "jacket2",
         "politics_register": false
-      }
+      },
+      "entry_url_include": "^/(?:article|interviews|commentary|reviews)/[^/]+"
     },
     {
       "id": "blackbox",
@@ -1303,7 +1342,7 @@
       "id": "datableed",
       "name": "Datableed",
       "homepage": "https://www.datableed.co.uk/",
-      "default_section": null,
+      "default_section": "literature",
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
@@ -1311,9 +1350,9 @@
       ],
       "listing_url": "https://www.datableed.co.uk/malware",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-feed-and-robots-verified",
       "notes": "New domain replaces old datableedzine.com. Monthly showcase described by publisher; verify actual freshness. Dossier editorial content classification separate; do not flood archive.",
       "permitted_sections": [
         "culture",
@@ -1322,7 +1361,8 @@
       "provenance": {
         "original_homepage_id": "datableed",
         "politics_register": false
-      }
+      },
+      "entry_url_include": "^/malware/[^/]+/?$"
     },
     {
       "id": "permeable-barrier",
@@ -1445,7 +1485,7 @@
       "id": "wire",
       "name": "The Wire",
       "homepage": "https://www.thewire.co.uk/",
-      "default_section": null,
+      "default_section": "culture",
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
@@ -1453,9 +1493,9 @@
       ],
       "listing_url": "https://www.thewire.co.uk/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-feed-and-robots-verified",
       "notes": "Website articles; complete magazine archive subscription separately. Exclude shop and audio/video-only.",
       "permitted_sections": [
         "culture"
@@ -1463,7 +1503,8 @@
       "provenance": {
         "original_homepage_id": "the-wire",
         "politics_register": false
-      }
+      },
+      "entry_url_include": "^/in-writing/(?:essays|interviews|articles|reviews|columns|features|the-portal|book-reviews)/"
     },
     {
       "id": "ambient-receiver",

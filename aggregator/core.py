@@ -94,16 +94,25 @@ def classify_feed_item(source: dict[str, Any], title: str, publisher_categories:
         section = next(iter(matched_sections))
     elif len(matched_sections) > 1:
         section = None
-    else:
-        for rule in source.get("title_rules", []):
-            reviewed = permitted_section(source, rule.get("section"))
-            if reviewed and re.search(rule.get("pattern", r"(?!)"), title, re.I):
-                section = reviewed
-                break
+    for rule in source.get("title_rules", []):
+        reviewed = permitted_section(source, rule.get("section"))
+        if reviewed and re.search(rule.get("pattern", r"(?!)"), title, re.I):
+            return reviewed, rule.get("kind")
     genre_rules = source.get("kind_rules", {})
     genres = {genre_rules[c] for c in categories if c in genre_rules}
     kind = next(iter(genres)) if len(genres) == 1 else (None if genres else source.get("default_kind"))
     return section, kind
+
+
+def feed_item_permitted(source: dict[str, Any], url: str, categories: list[str]) -> bool:
+    path = urllib.parse.urlsplit(url).path
+    include, exclude = source.get("entry_url_include"), source.get("entry_url_exclude")
+    if include and not re.search(include, path, re.I):
+        return False
+    if exclude and re.search(exclude, path, re.I):
+        return False
+    excluded = {value.casefold() for value in source.get("exclude_categories", [])}
+    return not excluded.intersection(value.casefold() for value in categories)
 
 
 def apply_publication_policy(items: Iterable[dict[str, Any]], sources: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -116,8 +125,7 @@ def apply_publication_policy(items: Iterable[dict[str, Any]], sources: Iterable[
         if not source.get("enabled"):
             row["section"] = None  # keep archived metadata, not in the visible feeds
         elif "publisher_categories" in row and source.get("adapter", "rss") == "rss":
-            excluded = {value.casefold() for value in source.get("exclude_categories", [])}
-            if excluded.intersection(value.casefold() for value in row["publisher_categories"]):
+            if not feed_item_permitted(source, row.get("url", ""), row["publisher_categories"]):
                 row["section"] = None
             else:
                 row["section"], row["kind"] = classify_feed_item(source, row["title"], row["publisher_categories"])
@@ -171,7 +179,7 @@ def parse_feed(payload: bytes, source: dict[str, Any], fetched_at: str | None = 
         url = next((href for rel, href in links if rel == "alternate"), "")
         if not url:
             url = first("guid", "id")
-        url = canonical_url(urllib.parse.urljoin(source["homepage"], url))
+        url = canonical_url(urllib.parse.urljoin(source["homepage"], url)) if url else ""
         if not title or not url or not allowed_host(url, source):
             continue
         # Item update timestamps are not publication timestamps. Use only fields
@@ -180,9 +188,7 @@ def parse_feed(payload: bytes, source: dict[str, Any], fetched_at: str | None = 
         published = parse_date(first("published", "pubdate", "date"))
         author = clean_text(first("creator", "author", "name"), 160)
         publisher_categories = [clean_text(value, 100) for value in fields.get("category", []) if clean_text(value, 100)]
-        categories = [value.casefold() for value in publisher_categories]
-        excluded_categories = {str(value).casefold() for value in source.get("exclude_categories", [])}
-        if any(category in excluded_categories for category in categories):
+        if not feed_item_permitted(source, url, publisher_categories):
             continue
         section, kind = classify_feed_item(source, title, publisher_categories)
         access = "unknown"
@@ -305,11 +311,27 @@ class FetchResult:
     error: str | None = None
 
 
+class _PublisherRedirect(urllib.request.HTTPRedirectHandler):
+    def __init__(self, source: dict[str, Any], *, verify_robots: bool) -> None:
+        self.source = source
+        self.verify_robots = verify_robots
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not allowed_host(newurl, self.source) or not canonical_url(newurl):
+            raise ValueError(f"redirect left publisher allowlist: {newurl}")
+        if self.verify_robots:
+            permitted, error = _robots_permits(newurl, self.source)
+            if not permitted:
+                raise ValueError(error or f"robots.txt disallows redirect target: {newurl}")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def _robots_permits(url: str, source: dict[str, Any]) -> tuple[bool, str | None]:
     parts = urllib.parse.urlsplit(url)
     robots_url = urllib.parse.urlunsplit((parts.scheme, parts.netloc, "/robots.txt", "", ""))
     try:
-        with urllib.request.urlopen(urllib.request.Request(robots_url, headers={"User-Agent": USER_AGENT}), timeout=10) as response:
+        opener = urllib.request.build_opener(_PublisherRedirect(source, verify_robots=False))
+        with opener.open(urllib.request.Request(robots_url, headers={"User-Agent": USER_AGENT}), timeout=10) as response:
             if not allowed_host(response.geturl(), source):
                 return False, "robots.txt redirected outside publisher host"
             body = response.read(256_000).decode("utf-8", errors="replace")
@@ -341,7 +363,8 @@ def fetch(url: str, source: dict[str, Any], cache: dict[str, Any]) -> FetchResul
         headers["If-Modified-Since"] = cache["last_modified"]
     req = urllib.request.Request(url, headers=headers)
     try:
-        with urllib.request.urlopen(req, timeout=18) as response:
+        opener = urllib.request.build_opener(_PublisherRedirect(source, verify_robots=True))
+        with opener.open(req, timeout=18) as response:
             final_url = response.geturl()
             if not allowed_host(final_url, source):
                 return FetchResult("error", final_url, None, None, None, "redirect left publisher allowlist")
@@ -371,7 +394,7 @@ def merge_source(old: list[dict[str, Any]], fresh: list[dict[str, Any]], source_
     return sorted(by_id.values(), key=lambda r: (r.get("published_at") or "", r.get("id", "")), reverse=True)
 
 
-def ingest(config: dict[str, Any], data_dir: Path, now: dt.datetime | None = None) -> dict[str, Any]:
+def ingest(config: dict[str, Any], data_dir: Path, now: dt.datetime | None = None, *, only_sources: set[str] | None = None) -> dict[str, Any]:
     data_dir.mkdir(parents=True, exist_ok=True)
     data_path, state_path = data_dir / "items.json", data_dir / "ingestion-state.json"
     old_data = json.loads(data_path.read_text(encoding="utf-8")) if data_path.exists() else {"schema_version": 1, "items": []}
@@ -381,9 +404,9 @@ def ingest(config: dict[str, Any], data_dir: Path, now: dt.datetime | None = Non
     instant = now or dt.datetime.now(UTC)
     observed = instant.replace(microsecond=0).isoformat().replace("+00:00", "Z")
     for source in config.get("sources", []):
-        if not source.get("enabled"):
-            continue
         source_id = source["id"]
+        if not source.get("enabled") or (only_sources is not None and source_id not in only_sources):
+            continue
         urls = source.get("feed_urls", []) if source.get("adapter", "rss") == "rss" else [source.get("listing_url", "")]
         source_rows: list[dict[str, Any]] = []
         success: FetchResult | None = None
@@ -412,6 +435,9 @@ def ingest(config: dict[str, Any], data_dir: Path, now: dt.datetime | None = Non
                     parsed = parse_collection_index(result.body, source, observed)
                 else:
                     parsed = parse_listing(result.body, source, observed)
+                if not parsed:
+                    errors.append("valid response but no eligible items")
+                    continue
                 source_rows.extend(parsed)
                 success = result
                 cache = statuses.setdefault(source_id, {}).setdefault("cache", {})
@@ -466,7 +492,7 @@ def monday_id(now: dt.datetime) -> str:
 
 def source_scope_signature(sources: Iterable[dict[str, Any]]) -> str:
     """Stable fingerprint for fetch and classification config affecting edition candidates."""
-    fields = ("id", "enabled", "adapter", "feed_urls", "homepage", "listing_url", "listing", "permitted_sections", "default_section", "section_rules", "title_rules", "kind_rules", "exclude_categories")
+    fields = ("id", "enabled", "adapter", "feed_urls", "homepage", "listing_url", "listing", "permitted_sections", "default_section", "section_rules", "title_rules", "kind_rules", "exclude_categories", "entry_url_include", "entry_url_exclude")
     normalized = [{field: source.get(field) for field in fields} for source in sources]
     normalized.sort(key=lambda source: str(source.get("id", "")))
     payload = json.dumps(normalized, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")

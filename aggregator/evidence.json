@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T10:26:41Z",
+  "checked_at": "2026-12-28T11:56:30Z",
   "selection": "explicit IDs",
   "results": [
     {
@@ -733,15 +733,65 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "culture"
+      ],
       "checks": [
         {
           "url": "https://cabinetmagazine.org/rss/rss.xml",
           "final_url": "https://cabinetmagazine.org/rss/rss.xml",
-          "result": "error",
-          "error": "URL host is not allowlisted",
-          "robots": "not confirmed; see error",
-          "access": "unknown"
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 3,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 3,
+            "authors": 0,
+            "dated": 0,
+            "classified": 3,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {
+              "culture": 3
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 3
+            }
+          },
+          "sample_items": [
+            {
+              "title": "“Book Launch / “On a Wire above the Abyss: Walking the Tightrope through the Rise and Fall of Nazism,” with Yuliya Komska and Michael Lobel”",
+              "url": "http://www.cabinetmagazine.org/events/komska_lobel_on_a_wire_above_the_abyss.php",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "“Semi-Participatory Fundraiser / “The Book Handling Agency ❤️ Cabinet!,” with Jeff Dolven, Merve Emre, Hal Foster, Heidi Julavits, and others”",
+              "url": "http://www.cabinetmagazine.org/events/dolven_emre_foster_julavits.php",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "“Falling Out of the World” by George Prochnik",
+              "url": "http://www.cabinetmagazine.org/issues/72/prochnik.php",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            }
+          ]
         }
       ]
     },
@@ -751,7 +801,10 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:26:41Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "politics"
+      ],
       "checks": [
         {
           "url": "https://www.thecanary.co/feed/",
@@ -761,26 +814,21 @@
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
           "parse": "ok",
-          "items": 50,
-          "latest_date": "2026-12-26T12:06:16Z",
+          "items": 31,
+          "latest_date": "2026-10-31T13:19:38Z",
           "metadata": {
-            "titles": 50,
-            "authors": 50,
-            "dated": 50,
-            "classified": 0,
-            "with_publisher_categories": 50,
+            "titles": 31,
+            "authors": 31,
+            "dated": 31,
+            "classified": 31,
+            "with_publisher_categories": 31,
             "publisher_category_counts": {
-              "Lifestyle": 7,
-              "Travel": 3,
-              "Syria": 3,
-              "Property": 4,
               "Editorial": 1,
               "independent media": 1,
-              "Health": 1,
               "Analysis": 3,
               "Global": 5,
               "israel": 12,
-              "palestine": 11,
+              "palestine": 8,
               "war": 3,
               "Explainer": 1,
               "Africa": 1,
@@ -789,14 +837,11 @@
               "Turkey": 1,
               "US": 5,
               "News": 6,
-              "UK": 14,
+              "UK": 13,
               "Reform": 1,
               "Skwawkbox's Opinion": 17,
               "corporate media": 1,
               "Northern Ireland": 1,
-              "Opinion": 2,
-              "Sports": 4,
-              "football": 4,
               "Green party": 5,
               "racism": 3,
               "Labour Party": 4,
@@ -806,76 +851,98 @@
               "wales": 1,
               "Human rights": 1,
               "elections": 1,
+              "Syria": 2,
               "UAE": 2,
               "EU": 1,
               "police": 1,
               "animal rights": 1,
               "hunting": 1,
               "Plaid Cymru": 1,
-              "Ireland": 1,
               "immigration": 1,
               "trade unions": 1,
               "militarism": 1,
               "Donald Trump": 1,
-              "Refugees": 1
+              "Refugees": 1,
+              "Opinion": 1
             },
-            "section_counts": {}
+            "section_counts": {
+              "politics": 31
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 31
+            }
           },
           "sample_items": [
             {
-              "title": "How the Rising Cost of Living Is Changing the Habits of British Families",
-              "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/26/how-the-rising-cost-of-living-is-changing-the-habits-of-british-families/",
-              "published_at": "2026-12-26T12:06:16Z",
-              "author": "Nathan Spears",
+              "title": "The Canary issues a statement over online allegations against us",
+              "url": "https://www.thecanary.co/editorial/2026/10/31/the-canary-latest/",
+              "published_at": "2026-10-31T13:19:38Z",
+              "author": "The Canary",
               "publisher_categories": [
-                "Lifestyle"
+                "Editorial",
+                "independent media"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
-              "title": "The Wonderful British Art of Being a Little Outrageous",
-              "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/21/the-wonderful-british-art-of-being-a-little-outrageous/",
-              "published_at": "2026-12-21T15:21:01Z",
-              "author": "Nathan Spears",
+              "title": "Man, 44, shot dead by ‘Israeli’ fire during olive harvest",
+              "url": "https://www.thecanary.co/global/2026/10/07/olive-harvest-west-bank-2026/",
+              "published_at": "2026-10-07T21:16:03Z",
+              "author": "Charlie Jaay",
               "publisher_categories": [
-                "Lifestyle"
+                "Analysis",
+                "Global",
+                "israel",
+                "palestine",
+                "war"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
-              "title": "Why Access to Emergency Vet Care Is a Growing Concern for Pet Owners",
-              "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/21/why-access-to-emergency-vet-care-is-a-growing-concern-for-pet-owners/",
-              "published_at": "2026-12-21T10:45:47Z",
-              "author": "Nathan Spears",
+              "title": "Somalia faces hunger crisis amid climate chaos and global power struggles",
+              "url": "https://www.thecanary.co/explainer/2026/10/07/somalia-climate-crisis/",
+              "published_at": "2026-10-07T16:30:12Z",
+              "author": "Ed Sykes",
               "publisher_categories": [
-                "Lifestyle"
+                "Explainer",
+                "Africa",
+                "climate crisis",
+                "Colonialism",
+                "israel",
+                "Turkey",
+                "US"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
-              "title": "Best places to stay on the South West Coast Path",
-              "url": "https://www.thecanary.co/discovery/travel/2026/12/08/best-places-to-stay-on-the-south-west-coast-path/",
-              "published_at": "2026-12-08T10:43:31Z",
-              "author": "Nathan Spears",
+              "title": "Dewsbury campaigners urge Reform council to reopen vital sports centre",
+              "url": "https://www.thecanary.co/uk/2026/10/07/dewsbury-sports-centre-oct-2026/",
+              "published_at": "2026-10-07T12:20:13Z",
+              "author": "Ed Sykes",
               "publisher_categories": [
-                "Travel",
-                "Syria"
+                "News",
+                "UK",
+                "Reform"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
-              "title": "Mexico Calling: Discover Your Next Dream Holiday",
-              "url": "https://www.thecanary.co/discovery/travel/2026/11/25/mexico-calling-discover-your-next-dream-holiday/",
-              "published_at": "2026-11-25T12:31:17Z",
-              "author": "Nathan Spears",
+              "title": "Israel began Gaza genocide three years ago today on 7 October",
+              "url": "https://www.thecanary.co/skwawkbox/2026/10/07/7-october-anniversary/",
+              "published_at": "2026-10-07T11:10:21Z",
+              "author": "Skwawkbox",
               "publisher_categories": [
-                "Travel"
+                "Skwawkbox's Opinion",
+                "israel",
+                "palestine",
+                "war"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             }
           ]
@@ -1086,15 +1153,83 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "politics"
+      ],
       "checks": [
         {
           "url": "https://www.damagemag.com/feed",
           "final_url": "https://www.damagemag.com/feed",
-          "result": "error",
-          "error": "URL host is not allowlisted",
-          "robots": "not confirmed; see error",
-          "access": "unknown"
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 20,
+          "latest_date": "2026-12-21T13:02:03Z",
+          "metadata": {
+            "titles": 20,
+            "authors": 20,
+            "dated": 20,
+            "classified": 20,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {
+              "politics": 20
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 20
+            }
+          },
+          "sample_items": [
+            {
+              "title": "Does “The Left” Need a Presidential Candidate?",
+              "url": "https://www.damagemag.com/p/does-the-left-need-a-president",
+              "published_at": "2026-12-21T13:02:03Z",
+              "author": "Damage Magazine",
+              "publisher_categories": [],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "The Socialist Case for Markets and Efficiency",
+              "url": "https://www.damagemag.com/p/the-socialist-case-for-markets",
+              "published_at": "2026-12-16T13:00:51Z",
+              "author": "Damage Magazine",
+              "publisher_categories": [],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "Entrepreneurial Fatigue",
+              "url": "https://www.damagemag.com/p/entrepreneurial-fatigue",
+              "published_at": "2026-12-09T13:02:23Z",
+              "author": "Damage Magazine",
+              "publisher_categories": [],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "Is History Back?",
+              "url": "https://www.damagemag.com/p/is-history-back",
+              "published_at": "2026-12-02T13:01:03Z",
+              "author": "Damage Magazine",
+              "publisher_categories": [],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "Slumping Toward Nationalization",
+              "url": "https://www.damagemag.com/p/slumping-toward-nationalization",
+              "published_at": "2026-11-25T14:03:33Z",
+              "author": "Damage Magazine",
+              "publisher_categories": [],
+              "section": "politics",
+              "kind": null
+            }
+          ]
         }
       ]
     },
@@ -1104,7 +1239,11 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "culture",
+        "literature"
+      ],
       "checks": [
         {
           "url": "https://www.datableed.co.uk/malware?format=rss",
@@ -1120,8 +1259,16 @@
             "titles": 12,
             "authors": 12,
             "dated": 12,
-            "classified": 0,
-            "with_publisher_categories": 0
+            "classified": 12,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {
+              "literature": 12
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 12
+            }
           },
           "sample_items": [
             {
@@ -1130,7 +1277,7 @@
               "published_at": "2025-08-29T08:06:07Z",
               "author": "Nell Perry",
               "publisher_categories": [],
-              "section": null,
+              "section": "literature",
               "kind": null
             },
             {
@@ -1139,7 +1286,7 @@
               "published_at": "2025-08-29T08:05:58Z",
               "author": "Nell Perry",
               "publisher_categories": [],
-              "section": null,
+              "section": "literature",
               "kind": null
             },
             {
@@ -1148,7 +1295,7 @@
               "published_at": "2025-08-02T12:27:37Z",
               "author": "Nell Perry",
               "publisher_categories": [],
-              "section": null,
+              "section": "literature",
               "kind": null
             },
             {
@@ -1157,7 +1304,7 @@
               "published_at": "2025-08-02T12:26:30Z",
               "author": "Nell Perry",
               "publisher_categories": [],
-              "section": null,
+              "section": "literature",
               "kind": null
             },
             {
@@ -1166,7 +1313,7 @@
               "published_at": "2025-07-04T06:55:35Z",
               "author": "Nell Perry",
               "publisher_categories": [],
-              "section": null,
+              "section": "literature",
               "kind": null
             }
           ]
@@ -1370,8 +1517,19 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "politics"
+      ],
       "checks": [
+        {
+          "url": "https://www.democracynow.org/feeds/headlines.rss",
+          "final_url": "https://www.democracynow.org/feeds/headlines.rss",
+          "result": "error",
+          "error": "HTTP 404",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        },
         {
           "url": "https://www.democracynow.org/democracynow.rss",
           "final_url": "https://www.democracynow.org/democracynow.rss",
@@ -1379,63 +1537,21 @@
           "error": null,
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
-          "parse": "ok",
-          "items": 30,
-          "latest_date": "2026-12-25T13:01:07Z",
+          "parse": "valid response but no eligible items",
+          "items": 0,
+          "latest_date": "undated",
           "metadata": {
-            "titles": 30,
-            "authors": 30,
-            "dated": 30,
+            "titles": 0,
+            "authors": 0,
+            "dated": 0,
             "classified": 0,
-            "with_publisher_categories": 0
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {},
+            "kind_counts": {},
+            "access_counts": {}
           },
-          "sample_items": [
-            {
-              "title": "Democracy Now! Marks 30 Years with Angela Davis, Bruce Springsteen, Patti Smith, Michael Stipe & More",
-              "url": "http://www.democracynow.org/2026/12/25/democracy_now_marks_30_years_with",
-              "published_at": "2026-12-25T13:01:07Z",
-              "author": "webdev@democracynow.org (Democracy Now!)",
-              "publisher_categories": [],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "\"A Crackdown on All Independent Voices\": Egypt Shutters News Outlets, Prosecutes Editor Lina Attalah",
-              "url": "http://www.democracynow.org/2026/12/24/a_crackdown_on_all_independent_voices",
-              "published_at": "2026-12-24T13:45:32Z",
-              "author": "webdev@democracynow.org (Democracy Now!)",
-              "publisher_categories": [],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "\"Huna\": Egyptian Author Abdelrahman ElGendy on Prison, National Book Award & Being Denied U.S. Visa",
-              "url": "http://www.democracynow.org/2026/12/24/huna_egyptian_author_abdelrahman_elgendy_on",
-              "published_at": "2026-12-24T13:01:33Z",
-              "author": "webdev@democracynow.org (Democracy Now!)",
-              "publisher_categories": [],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "Trump Admin Moves to Dismiss Lummi Nation Lawsuit over Digging Up Burial Site, Citing BAAJA",
-              "url": "http://www.democracynow.org/2026/12/23/baaja",
-              "published_at": "2026-12-23T13:49:48Z",
-              "author": "webdev@democracynow.org (Democracy Now!)",
-              "publisher_categories": [],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "\"Nightmare of Corruption\": Rep. Raskin on Trump's Red Cross Deal, Crypto, Nvidia & New Congress",
-              "url": "http://www.democracynow.org/2026/12/23/jamie_raskin",
-              "published_at": "2026-12-23T13:24:49Z",
-              "author": "webdev@democracynow.org (Democracy Now!)",
-              "publisher_categories": [],
-              "section": null,
-              "kind": null
-            }
-          ]
+          "sample_items": []
         }
       ]
     },
@@ -1484,15 +1600,451 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "politics"
+      ],
       "checks": [
         {
-          "url": "https://www.dissentmagazine.org/feed/",
+          "url": "https://dissentmagazine.org/feed/",
           "final_url": "https://dissentmagazine.org/feed/",
-          "result": "error",
-          "error": "redirect left publisher allowlist",
-          "robots": "not confirmed; see error",
-          "access": "unknown"
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 35,
+          "latest_date": "2026-12-22T18:36:28Z",
+          "metadata": {
+            "titles": 35,
+            "authors": 35,
+            "dated": 35,
+            "classified": 35,
+            "with_publisher_categories": 35,
+            "publisher_category_counts": {
+              "Online Articles": 23,
+              "Show on Homepage": 31,
+              "Bleak Moments": 1,
+              "film": 3,
+              "Film criticism": 1,
+              "film review": 2,
+              "Happy-Go-Lucky": 1,
+              "Hard Labour": 1,
+              "Hard Truths": 1,
+              "High Hopes": 1,
+              "Margaret Thatcher": 1,
+              "Meantime": 1,
+              "Mike Leigh": 1,
+              "safety net": 1,
+              "Social work": 1,
+              "Tender Loving Care": 1,
+              "Article": 12,
+              "Books and Culture": 5,
+              "apps": 2,
+              "Brian Callaci": 1,
+              "Chains of Command": 1,
+              "Disposable Workers": 1,
+              "DoorDash": 1,
+              "franchising": 1,
+              "gig economy": 1,
+              "gig workers": 1,
+              "Instacart": 1,
+              "Lyft": 1,
+              "marginal work": 1,
+              "Paul Osterman": 1,
+              "platforms": 1,
+              "Uber": 1,
+              "work": 1,
+              "citizens' assembly": 1,
+              "Climate Change": 4,
+              "Connecticut": 1,
+              "democracy": 2,
+              "direct demoracy": 1,
+              "France": 2,
+              "Taxes": 1,
+              "U.S. Politics": 2,
+              "auto industry": 1,
+              "auto manufacturers": 1,
+              "automakers": 1,
+              "Big Three": 1,
+              "China": 2,
+              "decarbonization": 1,
+              "electric vehicles": 1,
+              "EV": 1,
+              "Ford": 2,
+              "General Motors": 1,
+              "Jeremy Wallace": 1,
+              "Labor": 2,
+              "National Labor Relations Board": 1,
+              "protectionism": 1,
+              "right-to-work": 1,
+              "tariffs": 1,
+              "technology transfer": 1,
+              "tesla": 1,
+              "unions": 2,
+              "United States": 1,
+              "Xiaomi": 1,
+              "Bolsonaro": 3,
+              "Brazil": 3,
+              "Evangelicalism": 1,
+              "far right": 3,
+              "religion": 1,
+              "religious politics": 1,
+              "Bhaskar Sunkara": 1,
+              "Capitalism": 1,
+              "Economics": 2,
+              "Market socialism": 1,
+              "planning": 1,
+              "Socialism": 1,
+              "supply chains": 1,
+              "2000s": 1,
+              "digital media": 2,
+              "indie": 1,
+              "music": 1,
+              "music criticism": 1,
+              "AI policy": 1,
+              "Andrew Yang": 1,
+              "Artificial Intelligence": 2,
+              "benefit programs": 1,
+              "EITC": 1,
+              "Innovation": 1,
+              "Marc Aidinoff": 1,
+              "New Deal": 1,
+              "UBI": 1,
+              "Universal Basic Income": 1,
+              "Welfare state": 1,
+              "Benjamin Netanyahu": 1,
+              "Gadi Eisenkot": 1,
+              "Gaza": 1,
+              "Israel": 1,
+              "Israel/Palestine": 2,
+              "Palestine": 2,
+              "West Bank": 1,
+              "book": 1,
+              "border control": 1,
+              "gender": 1,
+              "interview": 2,
+              "Language": 1,
+              "Natasha Lennard": 1,
+              "On Un/Certainty": 1,
+              "Q&A": 1,
+              "Verso": 2,
+              "Wittgenstein": 1,
+              "Adam Smith": 1,
+              "Antara Haldar": 1,
+              "books": 2,
+              "Fiction": 1,
+              "neoliberalism": 1,
+              "Political economy": 1,
+              "Timothy Shenk": 1,
+              "censorship": 1,
+              "Fortnite": 1,
+              "Free speech": 1,
+              "George E. Osborn": 1,
+              "Grand Theft Auto": 1,
+              "hardware": 1,
+              "Jarod Facundo": 1,
+              "military-industrial complex": 1,
+              "online radicalization": 1,
+              "Power Play": 1,
+              "Russia": 1,
+              "Saudi Arabia": 1,
+              "The Last of Us": 1,
+              "Ukraine": 1,
+              "Video games": 1,
+              "Groundhog Day": 1,
+              "Jennifer Russel": 1,
+              "Matt Weir": 1,
+              "New Directions": 1,
+              "On the Calculation of Volume": 1,
+              "Solvej Balle": 1,
+              "Sophia Hersi Smith": 1,
+              "Tara Selter": 1,
+              "time loop": 1,
+              "AI-mediated management": 1,
+              "algorithm": 1,
+              "algorithmic prices": 1,
+              "algorithmic wage discrimination": 1,
+              "algorithmic wages": 1,
+              "credit": 1,
+              "Data": 1,
+              "debt": 1,
+              "Katie Wells": 1,
+              "platform logics": 1,
+              "precarity": 1,
+              "predetermined purchasing power": 1,
+              "rent": 1,
+              "surveillance": 1,
+              "surveillance prices": 1,
+              "Veena Dubal": 1,
+              "2028": 1,
+              "Alexandria Ocasio-Cortez": 2,
+              "Angie Nixon": 1,
+              "AOC": 5,
+              "Congress": 1,
+              "Democrats": 1,
+              "Donald Trump": 3,
+              "Florida": 1,
+              "midterm elections": 2,
+              "Senate": 1,
+              "2026 Elections": 1,
+              "Barack Obama": 1,
+              "Democratic Party": 2,
+              "DSA": 6,
+              "George W. Bush": 1,
+              "ICE": 1,
+              "Jon Ossoff": 1,
+              "MAGA": 2,
+              "Republican Party": 1,
+              "trade": 2,
+              "Flavio Bolsonaro": 2,
+              "Latin America": 2,
+              "left": 1,
+              "Luiz Inácio Lula da Silva": 1,
+              "Lula": 2,
+              "South America": 2,
+              "Coupang": 1,
+              "delivery workers": 1,
+              "Labor rights": 1,
+              "Logistics": 1,
+              "South Korea": 1,
+              "Emmanuel Macron": 1,
+              "France protests": 1,
+              "French Politics": 1,
+              "La France Insoumise": 1,
+              "Marine Le Pen": 1,
+              "American socialism": 5,
+              "Bernie Sanders": 1,
+              "Democratic Socialists of America": 5,
+              "NYC-DSA": 4,
+              "socialist strategy": 5,
+              "Zohran Mamdani": 2,
+              "Michael Harrington": 1,
+              "SDS": 1,
+              "Students for a Democratic Society": 1,
+              "Socialist Party": 1,
+              "Socialist Party of America": 1,
+              "Mahmoud Abbas": 1,
+              "Palestinian Authority": 1,
+              "Palestinian Liberation Organization": 1,
+              "Palestinian National Council": 1,
+              "Anya Bostock": 1,
+              "art": 1,
+              "Art and Revolution": 1,
+              "criticism": 1,
+              "essays": 1,
+              "John Berger": 1,
+              "Lorraine Gill": 1,
+              "Nella Bielski": 1,
+              "novels": 1,
+              "NYRB Classics": 1,
+              "painting": 1,
+              "plays": 1,
+              "poetry": 1,
+              "polemic": 1,
+              "Ways of Seeing": 1,
+              "Ben Tarnoff": 2,
+              "Drug war": 1,
+              "drugs": 1,
+              "Elon Musk": 2,
+              "Fordism": 2,
+              "Muskism": 2,
+              "pharmaceutical companies": 1,
+              "psychedelics": 1,
+              "psychoactive drugs": 1,
+              "Quinn Slobodian": 2,
+              "Silicon Valley": 2,
+              "tech": 1,
+              "Technology": 1,
+              "transhumanism": 1,
+              "War on drugs": 1,
+              "collective bargaining": 1,
+              "Khadija Hussain": 1,
+              "landlord-tenant relations": 1,
+              "landlords": 1,
+              "leases": 1,
+              "National Tenants Union": 1,
+              "renters": 1,
+              "renting": 1,
+              "tenant associations": 1,
+              "tenant unions": 1,
+              "tenants": 1,
+              "apartheid": 1,
+              "Kim Phillips-Fein": 1,
+              "Slobodian and Tarnoff": 1,
+              "South Africa": 1,
+              "SpaceX": 1,
+              "Twitter": 1,
+              "X": 1,
+              "Citizenship": 1,
+              "denaturalization": 1,
+              "Fascism": 1,
+              "Ilhan Omar": 1,
+              "totalitarianism": 1,
+              "Trumpism": 1,
+              "Alternative for Germany": 1,
+              "cold war": 1,
+              "Deindustrialization": 1,
+              "East Germany": 1,
+              "Germany": 1,
+              "Satire": 1,
+              "Theater": 1,
+              "journalism": 1,
+              "Media": 1,
+              "worker cooperatives": 1,
+              "Jair Bolsonaro": 1,
+              "Andy Burnham": 1,
+              "Britain": 1,
+              "by-election": 1,
+              "doom loop": 1,
+              "Greens": 1,
+              "James Stafford": 1,
+              "Kier Starmer": 1,
+              "Labour Party": 1,
+              "Manchester": 1,
+              "Nigel Farage": 1,
+              "prime minister": 1,
+              "reform": 1,
+              "Scotland": 1,
+              "Tory": 1,
+              "UK": 1,
+              "Wales": 1
+            },
+            "section_counts": {
+              "politics": 35
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 35
+            }
+          },
+          "sample_items": [
+            {
+              "title": "Moments of Grace",
+              "url": "https://dissentmagazine.org/online_articles/mike-leigh-tender-loving-care-film-review/",
+              "published_at": "2026-12-22T18:36:28Z",
+              "author": "Dan Schindel",
+              "publisher_categories": [
+                "Online Articles",
+                "Show on Homepage",
+                "Bleak Moments",
+                "film",
+                "Film criticism",
+                "film review",
+                "Happy-Go-Lucky",
+                "Hard Labour",
+                "Hard Truths",
+                "High Hopes",
+                "Margaret Thatcher",
+                "Meantime",
+                "Mike Leigh",
+                "safety net",
+                "Social work",
+                "Tender Loving Care"
+              ],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "The Myth of the Gig Economy",
+              "url": "https://dissentmagazine.org/article/gig-economy-franchise-economy-disposable-workers-book-review/",
+              "published_at": "2026-12-18T14:20:28Z",
+              "author": "Veena Dubal",
+              "publisher_categories": [
+                "Article",
+                "Books and Culture",
+                "Show on Homepage",
+                "apps",
+                "Brian Callaci",
+                "Chains of Command",
+                "Disposable Workers",
+                "DoorDash",
+                "franchising",
+                "gig economy",
+                "gig workers",
+                "Instacart",
+                "Lyft",
+                "marginal work",
+                "Paul Osterman",
+                "platforms",
+                "Uber",
+                "work"
+              ],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "Practice for Self-Government",
+              "url": "https://dissentmagazine.org/online_articles/connecticut-citizens-assembly/",
+              "published_at": "2026-12-17T16:18:19Z",
+              "author": "Sophie Shepherd",
+              "publisher_categories": [
+                "Online Articles",
+                "Show on Homepage",
+                "citizens' assembly",
+                "Climate Change",
+                "Connecticut",
+                "democracy",
+                "direct demoracy",
+                "France",
+                "Taxes",
+                "U.S. Politics"
+              ],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "China Takes the Wheel",
+              "url": "https://dissentmagazine.org/article/chinese-automakers-electric-vehicles-labor/",
+              "published_at": "2026-12-16T13:58:03Z",
+              "author": "Jeremy Wallace",
+              "publisher_categories": [
+                "Article",
+                "Show on Homepage",
+                "auto industry",
+                "auto manufacturers",
+                "automakers",
+                "Big Three",
+                "China",
+                "decarbonization",
+                "electric vehicles",
+                "EV",
+                "Ford",
+                "General Motors",
+                "Jeremy Wallace",
+                "Labor",
+                "National Labor Relations Board",
+                "protectionism",
+                "right-to-work",
+                "tariffs",
+                "technology transfer",
+                "tesla",
+                "unions",
+                "United States",
+                "Xiaomi"
+              ],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "Brazil’s Right-Wing Dream Machine",
+              "url": "https://dissentmagazine.org/online_articles/brazil-evangelical-politics-far-right/",
+              "published_at": "2026-12-10T15:54:21Z",
+              "author": "Rodrigo D. E. Campos",
+              "publisher_categories": [
+                "Article",
+                "Show on Homepage",
+                "Bolsonaro",
+                "Brazil",
+                "Evangelicalism",
+                "far right",
+                "religion",
+                "religious politics"
+              ],
+              "section": "politics",
+              "kind": null
+            }
+          ]
         }
       ]
     },
@@ -1577,7 +2129,10 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "politics"
+      ],
       "checks": [
         {
           "url": "https://www.thedriftmag.com/feed/",
@@ -1594,7 +2149,21 @@
             "authors": 2,
             "dated": 2,
             "classified": 0,
-            "with_publisher_categories": 2
+            "with_publisher_categories": 2,
+            "publisher_category_counts": {
+              "Issue 19": 2,
+              "Aliens": 1,
+              "death": 1,
+              "old age": 1,
+              "attention": 1,
+              "book criticism": 1,
+              "experience": 1
+            },
+            "section_counts": {},
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 2
+            }
           },
           "sample_items": [
             {
@@ -1635,8 +2204,19 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "culture"
+      ],
       "checks": [
+        {
+          "url": "https://www.e-flux.com/journal/rss",
+          "final_url": "https://www.e-flux.com/journal/rss",
+          "result": "error",
+          "error": "HTTP 404",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        },
         {
           "url": "https://www.e-flux.com/feed.xml",
           "final_url": "https://www.e-flux.com/feed.xml",
@@ -1644,73 +2224,21 @@
           "error": null,
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
-          "parse": "ok",
-          "items": 100,
-          "latest_date": "2026-12-23T00:00:00Z",
+          "parse": "valid response but no eligible items",
+          "items": 0,
+          "latest_date": "undated",
           "metadata": {
-            "titles": 100,
-            "authors": 100,
-            "dated": 100,
+            "titles": 0,
+            "authors": 0,
+            "dated": 0,
             "classified": 0,
-            "with_publisher_categories": 100
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {},
+            "kind_counts": {},
+            "access_counts": {}
           },
-          "sample_items": [
-            {
-              "title": "Sound Always Alive",
-              "url": "https://www.e-flux.com/announcements/6785865/sound-always-alive",
-              "published_at": "2026-12-23T00:00:00Z",
-              "author": "SeMA, Buk-Seoul Museum of Art",
-              "publisher_categories": [
-                "e-flux"
-              ],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "KOO JEONG A: VACUUMOUSSS",
-              "url": "https://www.e-flux.com/announcements/6788777/koo-jeong-avacuumousss",
-              "published_at": "2026-12-23T00:00:00Z",
-              "author": "Aspen Art Museum",
-              "publisher_categories": [
-                "e-flux"
-              ],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "INTERLOCK",
-              "url": "https://www.e-flux.com/announcements/6788677/interlock",
-              "published_at": "2026-12-23T00:00:00Z",
-              "author": "MACA Art Center",
-              "publisher_categories": [
-                "e-flux"
-              ],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "30th anniversary",
-              "url": "https://www.e-flux.com/announcements/6788949/30th-anniversary",
-              "published_at": "2026-12-23T00:00:00Z",
-              "author": "Bureau des arts visuels | Institut francais Deutschland",
-              "publisher_categories": [
-                "e-flux"
-              ],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "And Still, Another After",
-              "url": "https://www.e-flux.com/announcements/6788954/and-still-another-after",
-              "published_at": "2026-12-23T00:00:00Z",
-              "author": "The Jim Thompson Art Center",
-              "publisher_categories": [
-                "e-flux"
-              ],
-              "section": null,
-              "kind": null
-            }
-          ]
+          "sample_items": []
         }
       ]
     },
@@ -1870,15 +2398,142 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "politics"
+      ],
       "checks": [
         {
           "url": "https://freedompress.org.uk/feed/",
           "final_url": "https://freedompress.org.uk/feed/",
-          "result": "error",
-          "error": "URL host is not allowlisted",
-          "robots": "not confirmed; see error",
-          "access": "unknown"
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 10,
+          "latest_date": "2026-12-28T08:30:10Z",
+          "metadata": {
+            "titles": 10,
+            "authors": 10,
+            "dated": 10,
+            "classified": 10,
+            "with_publisher_categories": 10,
+            "publisher_category_counts": {
+              "News": 6,
+              "Obituary": 1,
+              "Eastern Europe": 1,
+              "Russian Revolution": 1,
+              "War & Peace": 2,
+              "Features": 2,
+              "Interviews": 1,
+              "Music": 1,
+              "North America": 2,
+              "Political economy": 2,
+              "Comment": 4,
+              "Activism": 4,
+              "Britain": 3,
+              "media": 1,
+              "Technology": 1,
+              "Anti-fascism": 1,
+              "Analysis": 2,
+              "France": 1,
+              "Western Europe": 3,
+              "History": 1,
+              "Opinion": 2,
+              "anarchist theory": 2,
+              "borders": 1,
+              "Class struggle": 1,
+              "London": 1,
+              "Germany": 1,
+              "Housing": 2
+            },
+            "section_counts": {
+              "politics": 10
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 10
+            }
+          },
+          "sample_items": [
+            {
+              "title": "Prominent Makhno scholar confirmed dead in Ukraine",
+              "url": "https://freedompress.org.uk/2026/12/28/prominent-makhno-scholar-confirmed-dead-in-ukraine/",
+              "published_at": "2026-12-28T08:30:10Z",
+              "author": "Freedom Editor",
+              "publisher_categories": [
+                "News",
+                "Obituary",
+                "Eastern Europe",
+                "Russian Revolution",
+                "War & Peace"
+              ],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "“Capitalism has created an untenable model for the music industry”",
+              "url": "https://freedompress.org.uk/2026/12/27/capitalism-has-created-an-untenable-model-for-the-music-industry/",
+              "published_at": "2026-12-27T07:30:41Z",
+              "author": "Freedom Editor",
+              "publisher_categories": [
+                "Features",
+                "Interviews",
+                "Music",
+                "North America",
+                "Political economy"
+              ],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "Nobody expects the Copyright Mafia!",
+              "url": "https://freedompress.org.uk/2026/12/25/nobody-expects-the-copyright-mafia/",
+              "published_at": "2026-12-25T10:42:22Z",
+              "author": "JosieOS",
+              "publisher_categories": [
+                "Comment",
+                "Activism",
+                "Britain",
+                "media",
+                "Political economy",
+                "Technology"
+              ],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "The mutation of white supremacist terrorism",
+              "url": "https://freedompress.org.uk/2026/12/22/the-mutation-of-white-supremacist-terrorism/",
+              "published_at": "2026-12-22T08:30:31Z",
+              "author": "Freedom Editor",
+              "publisher_categories": [
+                "Comment",
+                "News",
+                "Anti-fascism",
+                "North America"
+              ],
+              "section": "politics",
+              "kind": null
+            },
+            {
+              "title": "France: A victory for the old world?",
+              "url": "https://freedompress.org.uk/2026/12/21/france-a-victory-for-the-old-world/",
+              "published_at": "2026-12-21T09:32:53Z",
+              "author": "Freedom Editor",
+              "publisher_categories": [
+                "Analysis",
+                "Comment",
+                "News",
+                "Activism",
+                "France",
+                "Western Europe"
+              ],
+              "section": "politics",
+              "kind": null
+            }
+          ]
         }
       ]
     },
@@ -2043,8 +2698,12 @@
       "name": "Granta",
       "adapter": "rss",
       "register_state": "planned",
-      "enabled": false,
-      "checked_at": "2026-12-28T10:26:41Z",
+      "enabled": true,
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "culture",
+        "literature"
+      ],
       "checks": [
         {
           "url": "https://granta.com/feed/",
@@ -2060,7 +2719,7 @@
             "titles": 10,
             "authors": 10,
             "dated": 10,
-            "classified": 0,
+            "classified": 5,
             "with_publisher_categories": 10,
             "publisher_category_counts": {
               "Fiction": 3,
@@ -2127,7 +2786,17 @@
               "girlhood": 1,
               "girls": 1
             },
-            "section_counts": {}
+            "section_counts": {
+              "literature": 2,
+              "culture": 3
+            },
+            "kind_counts": {
+              "fiction": 2,
+              "roundup": 3
+            },
+            "access_counts": {
+              "unknown": 10
+            }
           },
           "sample_items": [
             {
@@ -2141,8 +2810,8 @@
                 "nigeria",
                 "nigerian fiction"
               ],
-              "section": null,
-              "kind": null
+              "section": "literature",
+              "kind": "fiction"
             },
             {
               "title": "Top Reads | 2026 | Poetry",
@@ -2162,8 +2831,8 @@
                 "rae armantrout",
                 "robert hass"
               ],
-              "section": null,
-              "kind": null
+              "section": "culture",
+              "kind": "roundup"
             },
             {
               "title": "Top Reads | 2026 | Essays",
@@ -2188,8 +2857,8 @@
                 "stephanie wambugu",
                 "therapy"
               ],
-              "section": null,
-              "kind": null
+              "section": "culture",
+              "kind": "roundup"
             },
             {
               "title": "Top Reads | 2026 | Fiction",
@@ -2209,8 +2878,8 @@
                 "rebecca curtis",
                 "vivek shanbhag"
               ],
-              "section": null,
-              "kind": null
+              "section": "culture",
+              "kind": "roundup"
             },
             {
               "title": "Ga Ta Nan, Ga Ta Nan Ku",
@@ -2389,7 +3058,11 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:26:41Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "culture",
+        "literature"
+      ],
       "checks": [
         {
           "url": "https://jacket2.org/rss.xml",
@@ -2399,16 +3072,22 @@
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
           "parse": "ok",
-          "items": 10,
+          "items": 9,
           "latest_date": "2026-12-15T20:38:02Z",
           "metadata": {
-            "titles": 10,
-            "authors": 10,
-            "dated": 10,
-            "classified": 0,
+            "titles": 9,
+            "authors": 9,
+            "dated": 9,
+            "classified": 9,
             "with_publisher_categories": 0,
             "publisher_category_counts": {},
-            "section_counts": {}
+            "section_counts": {
+              "culture": 9
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 9
+            }
           },
           "sample_items": [
             {
@@ -2417,7 +3096,7 @@
               "published_at": "2026-12-15T20:38:02Z",
               "author": "mahoke@upenn.edu",
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
@@ -2426,16 +3105,7 @@
               "published_at": "2026-12-14T19:50:25Z",
               "author": "mahoke@upenn.edu",
               "publisher_categories": [],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "We are feeding each other (PoemTalk #223)",
-              "url": "https://jacket2.org/podcasts/we-are-feeding-each-other-poemtalk-223",
-              "published_at": "2026-12-02T23:42:58Z",
-              "author": "afilreis@upenn.edu",
-              "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
@@ -2444,7 +3114,7 @@
               "published_at": "2026-12-01T16:42:55Z",
               "author": "mahoke@upenn.edu",
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
@@ -2453,7 +3123,16 @@
               "published_at": "2026-11-09T20:41:29Z",
               "author": "mahoke@upenn.edu",
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Poetic connections",
+              "url": "https://jacket2.org/reviews/poetic-connections",
+              "published_at": "2026-11-02T17:14:16Z",
+              "author": "mahoke@upenn.edu",
+              "publisher_categories": [],
+              "section": "culture",
               "kind": null
             }
           ]
@@ -2543,7 +3222,10 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "culture"
+      ],
       "checks": [
         {
           "url": "https://www.lrb.co.uk/blog/feed",
@@ -2559,8 +3241,16 @@
             "titles": 5,
             "authors": 5,
             "dated": 0,
-            "classified": 0,
-            "with_publisher_categories": 0
+            "classified": 5,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {
+              "culture": 5
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 5
+            }
           },
           "sample_items": [
             {
@@ -2569,7 +3259,7 @@
               "published_at": null,
               "author": "Harriet Rix",
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
@@ -2578,7 +3268,7 @@
               "published_at": null,
               "author": "Hassan Ayman Herzallah",
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
@@ -2587,7 +3277,7 @@
               "published_at": null,
               "author": "Jeremy Harding",
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
@@ -2596,7 +3286,7 @@
               "published_at": null,
               "author": "Obongodu Paul Unanam",
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
@@ -2605,7 +3295,7 @@
               "published_at": null,
               "author": "Eliane Glaser",
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             }
           ]
@@ -2618,7 +3308,10 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "politics"
+      ],
       "checks": [
         {
           "url": "https://lundi.am/spip.php?page=backend",
@@ -2634,8 +3327,16 @@
             "titles": 10,
             "authors": 10,
             "dated": 10,
-            "classified": 0,
-            "with_publisher_categories": 0
+            "classified": 10,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {
+              "politics": 10
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 10
+            }
           },
           "sample_items": [
             {
@@ -2644,7 +3345,7 @@
               "published_at": "2026-12-21T21:23:36Z",
               "author": "dev",
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2653,7 +3354,7 @@
               "published_at": "2026-12-21T18:11:51Z",
               "author": "dev",
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2662,7 +3363,7 @@
               "published_at": "2026-12-21T18:07:15Z",
               "author": "dev",
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2671,7 +3372,7 @@
               "published_at": "2026-12-21T16:51:50Z",
               "author": "dev",
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2680,7 +3381,7 @@
               "published_at": "2026-12-21T16:36:24Z",
               "author": "dev",
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             }
           ]
@@ -2693,7 +3394,10 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "politics"
+      ],
       "checks": [
         {
           "url": "https://mars-infos.org/spip.php?page=backend",
@@ -2709,8 +3413,16 @@
             "titles": 10,
             "authors": 0,
             "dated": 10,
-            "classified": 0,
-            "with_publisher_categories": 0
+            "classified": 10,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {
+              "politics": 10
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 10
+            }
           },
           "sample_items": [
             {
@@ -2719,7 +3431,7 @@
               "published_at": "2026-12-28T05:30:00Z",
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2728,7 +3440,7 @@
               "published_at": "2026-12-27T11:11:14Z",
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2737,7 +3449,7 @@
               "published_at": "2026-12-27T10:54:24Z",
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2746,7 +3458,7 @@
               "published_at": "2026-12-27T05:30:00Z",
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2755,7 +3467,7 @@
               "published_at": "2026-12-26T05:00:00Z",
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             }
           ]
@@ -2768,7 +3480,10 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "politics"
+      ],
       "checks": [
         {
           "url": "https://mondediplo.com/rss/",
@@ -2784,8 +3499,16 @@
             "titles": 10,
             "authors": 8,
             "dated": 10,
-            "classified": 0,
-            "with_publisher_categories": 0
+            "classified": 10,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {
+              "politics": 10
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 10
+            }
           },
           "sample_items": [
             {
@@ -2794,7 +3517,7 @@
               "published_at": "2026-12-15T11:19:04Z",
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2803,7 +3526,7 @@
               "published_at": "2026-12-07T16:27:49Z",
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2812,7 +3535,7 @@
               "published_at": "2026-12-02T09:30:01Z",
               "author": "Benoît Bréville",
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2821,7 +3544,7 @@
               "published_at": "2026-12-02T09:29:58Z",
               "author": "Armèle Cloteau & Remy Ponge",
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2830,18 +3553,10 @@
               "published_at": "2026-12-02T09:29:57Z",
               "author": "Maurice Lemoine",
               "publisher_categories": [],
-              "section": null,
+              "section": "politics",
               "kind": null
             }
           ]
-        },
-        {
-          "url": "https://www.monde-diplomatique.fr/rss/",
-          "final_url": "https://www.monde-diplomatique.fr/rss/",
-          "result": "error",
-          "error": "URL host is not allowlisted",
-          "robots": "not confirmed; see error",
-          "access": "unknown"
         }
       ]
     },
@@ -2851,10 +3566,13 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "politics"
+      ],
       "checks": [
         {
-          "url": "https://newsocialist.org.uk/rss",
+          "url": "https://newsocialist.org.uk/rss/",
           "final_url": "https://newsocialist.org.uk/rss/",
           "result": "ok",
           "error": null,
@@ -2867,8 +3585,20 @@
             "titles": 5,
             "authors": 5,
             "dated": 5,
-            "classified": 0,
-            "with_publisher_categories": 5
+            "classified": 5,
+            "with_publisher_categories": 5,
+            "publisher_category_counts": {
+              "Books": 2,
+              "Essays": 1,
+              "From the River to the Sea": 2
+            },
+            "section_counts": {
+              "politics": 5
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 5
+            }
           },
           "sample_items": [
             {
@@ -2879,7 +3609,7 @@
               "publisher_categories": [
                 "Books"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2890,7 +3620,7 @@
               "publisher_categories": [
                 "Books"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2901,7 +3631,7 @@
               "publisher_categories": [
                 "Essays"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2912,7 +3642,7 @@
               "publisher_categories": [
                 "From the River to the Sea"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -2923,7 +3653,7 @@
               "publisher_categories": [
                 "From the River to the Sea"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             }
           ]
@@ -3012,7 +3742,10 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "politics"
+      ],
       "checks": [
         {
           "url": "https://peoplesdispatch.org/feed/",
@@ -3028,8 +3761,88 @@
             "titles": 12,
             "authors": 12,
             "dated": 12,
-            "classified": 0,
-            "with_publisher_categories": 12
+            "classified": 12,
+            "with_publisher_categories": 12,
+            "publisher_category_counts": {
+              "South Africa": 1,
+              "Apartheid in South Africa": 1,
+              "Economic crisis in South Africa": 1,
+              "Julius Malema": 1,
+              "South African Communist Party (SACP)": 1,
+              "Umkhonto we Sizwe (MK)": 1,
+              "Iran": 1,
+              "United States": 3,
+              "Donald Trump": 2,
+              "Gulf Cooperation Council (GCC)": 1,
+              "Oman": 1,
+              "Strait of Hormuz": 1,
+              "US-Israeli war on Iran": 2,
+              "Colombia": 1,
+              "Gustavo Petro": 1,
+              "Historic Pact": 1,
+              "Ivan Cepeda": 1,
+              "Right wing": 1,
+              "Bolivia": 1,
+              "government repression": 1,
+              "Movimiento al Socialismo": 1,
+              "Neoliberalism": 1,
+              "Rodrigo Paz": 1,
+              "Venezuela": 1,
+              "Bolivarian Venezuela": 1,
+              "Delcy Rodriguez": 1,
+              "Nicolás Maduro": 1,
+              "India": 1,
+              "Bharatiya Janata Party (BJP)": 1,
+              "Communist Party of India (Marxist)": 1,
+              "CPI(M)": 1,
+              "Kerala": 1,
+              "LDF government kerala": 1,
+              "M A Baby": 1,
+              "Narendra Modi": 1,
+              "Pinarayi Vijayan": 1,
+              "Netherlands": 1,
+              "Palestine": 1,
+              "Attacks on health workers in Gaza": 1,
+              "Attacks on healthcare in Palestine": 1,
+              "Genocide in Gaza": 3,
+              "Health workers against genocide": 1,
+              "Palestine solidarity": 1,
+              "People's Health Dispatch": 1,
+              "Peoples' Health Movement (PHM)": 1,
+              "Student movement": 1,
+              "Cuba": 2,
+              "Bruno Rodriguéz": 1,
+              "United Nations Security Council": 1,
+              "China": 1,
+              "World": 2,
+              "Blockade of Cuba": 1,
+              "Multilateralism": 1,
+              "UN Charter": 1,
+              "United Nations (UN)": 1,
+              "Wang Yi": 1,
+              "Israel": 1,
+              "Benjamin Netanyahu": 1,
+              "Global Sumud Flotilla": 1,
+              "Israeli apartheid": 1,
+              "Israeli occupation": 1,
+              "Sudan": 1,
+              "2019 Sudanese revolution": 1,
+              "Civil war in Sudan": 1,
+              "Emergency in Sudan": 1,
+              "Ethiopia-Sudan border clashes": 1,
+              "Rapid Support Forces (RSF)": 1,
+              "Sudanese Armed Forces (SAF)": 1,
+              "Brazil": 1,
+              "Labor reform": 1,
+              "Luis Inácio Lula da Silva": 1
+            },
+            "section_counts": {
+              "politics": 12
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 12
+            }
           },
           "sample_items": [
             {
@@ -3045,7 +3858,7 @@
                 "South African Communist Party (SACP)",
                 "Umkhonto we Sizwe (MK)"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -3062,7 +3875,7 @@
                 "Strait of Hormuz",
                 "US-Israeli war on Iran"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -3077,7 +3890,7 @@
                 "Ivan Cepeda",
                 "Right wing"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -3092,7 +3905,7 @@
                 "Neoliberalism",
                 "Rodrigo Paz"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             },
             {
@@ -3108,7 +3921,7 @@
                 "Donald Trump",
                 "Nicolás Maduro"
               ],
-              "section": null,
+              "section": "politics",
               "kind": null
             }
           ]
@@ -3591,7 +4404,11 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "culture",
+        "literature"
+      ],
       "checks": [
         {
           "url": "https://www.spamzine.co.uk/blog-feed.xml",
@@ -3608,7 +4425,20 @@
             "authors": 20,
             "dated": 20,
             "classified": 0,
-            "with_publisher_categories": 17
+            "with_publisher_categories": 17,
+            "publisher_category_counts": {
+              "SPAM Cuts": 2,
+              "Essays": 4,
+              "Reviews": 1,
+              "Announcements": 11,
+              "Digital Dreamland": 4,
+              "Interviews & Features": 1
+            },
+            "section_counts": {},
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 20
+            }
           },
           "sample_items": [
             {
@@ -4217,7 +5047,10 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:26:41Z",
+      "checked_at": "2026-12-28T11:56:30Z",
+      "permitted_sections": [
+        "culture"
+      ],
       "checks": [
         {
           "url": "https://www.thewire.co.uk/home/rss",
@@ -4227,16 +5060,22 @@
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
           "parse": "ok",
-          "items": 92,
-          "latest_date": "2026-12-17T00:00:00Z",
+          "items": 26,
+          "latest_date": "2026-12-11T00:00:00Z",
           "metadata": {
-            "titles": 92,
+            "titles": 26,
             "authors": 0,
-            "dated": 92,
-            "classified": 0,
+            "dated": 26,
+            "classified": 26,
             "with_publisher_categories": 0,
             "publisher_category_counts": {},
-            "section_counts": {}
+            "section_counts": {
+              "culture": 26
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 26
+            }
           },
           "sample_items": [
             {
@@ -4245,16 +5084,7 @@
               "published_at": "2026-12-11T00:00:00Z",
               "author": null,
               "publisher_categories": [],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "Joseph Stannard presents Adventures In Sound And Music",
-              "url": "https://www.thewire.co.uk/audio/on-air/joseph-stannard-presents-adventures-in-sound-and-music-80319",
-              "published_at": "2026-12-17T00:00:00Z",
-              "author": null,
-              "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
@@ -4263,16 +5093,7 @@
               "published_at": "2026-12-11T00:00:00Z",
               "author": null,
               "publisher_categories": [],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "The Wire ’s Releases of the Year 2026 playlist",
-              "url": "https://www.thewire.co.uk/audio/tracks/the-wire-s-releases-of-the-year-2026-playlist",
-              "published_at": "2026-12-08T00:00:00Z",
-              "author": null,
-              "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
@@ -4281,7 +5102,25 @@
               "published_at": "2026-12-11T00:00:00Z",
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Vital Organs",
+              "url": "https://www.thewire.co.uk/in-writing/essays/vital-organs",
+              "published_at": "2026-12-11T00:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Physical Resonance",
+              "url": "https://www.thewire.co.uk/in-writing/essays/physical-resonance",
+              "published_at": "2026-12-10T00:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
               "kind": null
             }
           ]

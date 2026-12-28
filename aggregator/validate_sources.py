@@ -8,7 +8,7 @@ from collections import Counter
 import time
 from pathlib import Path
 
-from aggregator.core import fetch, parse_collection_index, parse_feed, parse_issue_index, parse_listing
+from aggregator.core import _atomic_json, fetch, parse_collection_index, parse_feed, parse_issue_index, parse_listing
 
 root = Path(__file__).parent
 config = json.loads((root / "sources.json").read_text(encoding="utf-8"))
@@ -36,7 +36,8 @@ else:
     targets = [source for source in config["sources"] if source.get("enabled") or source.get("prototype_check")]
 
 targets = [source for source in targets
-           if source.get("register_state") not in ("inactive", "deferred_other_works", "discovery_required")]
+           if source.get("permitted_sections") and source.get("register_state") not in ("inactive", "deferred_other_works")
+    and (source.get("register_state") != "discovery_required" or source["id"] in requested)]
 
 previous_path = root / "evidence.json"
 previous = json.loads(previous_path.read_text(encoding="utf-8")) if previous_path.exists() else {"results": []}
@@ -48,7 +49,7 @@ for source in targets:
     row = {
         "id": source["id"], "name": source["name"], "adapter": source.get("adapter"),
         "register_state": source.get("register_state"), "enabled": bool(source.get("enabled")),
-        "checked_at": checked_at, "checks": [],
+        "checked_at": checked_at, "permitted_sections": source["permitted_sections"], "checks": [],
     }
     for index, url in enumerate(url for url in urls if url):
         result = fetch(url, source, {})
@@ -88,6 +89,8 @@ for source in targets:
                         "with_publisher_categories": sum(bool(item.get("publisher_categories")) for item in parsed),
                         "publisher_category_counts": dict(Counter(category for item in parsed for category in item.get("publisher_categories", []) if isinstance(category, str))),
                         "section_counts": dict(Counter(item["section"] for item in parsed if item.get("section"))),
+                        "kind_counts": dict(Counter(item["kind"] for item in parsed if item.get("kind"))),
+                        "access_counts": dict(Counter(item.get("access", "unknown") for item in parsed)),
                     },
                     "sample_items": samples,
                 })
@@ -97,11 +100,13 @@ for source in targets:
         if index + 1 < len(urls):
             time.sleep(args.delay)
     merged[source["id"]] = row
-    print(json.dumps(row, ensure_ascii=False))
-
-snapshot = {
-    "checked_at": checked_at,
-    "selection": "explicit IDs" if requested else ("all planned register entries" if args.all_planned else "enabled/prototype sources"),
-    "results": sorted(merged.values(), key=lambda row: row.get("id", "")),
-}
-previous_path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # Keep completed results even when a later publisher times out or the run
+    # is interrupted. Console output is concise and portable to Windows pipes.
+    _atomic_json(previous_path, {
+        "checked_at": checked_at,
+        "selection": "explicit IDs" if requested else ("all planned register entries" if args.all_planned else "enabled/prototype sources"),
+        "results": sorted(merged.values(), key=lambda row: row.get("id", "")),
+    })
+    print(json.dumps({"id": row["id"], "checks": [{k: c.get(k) for k in
+        ("url", "result", "error", "parse", "items", "latest_date")} | {
+        "sections": c.get("metadata", {}).get("section_counts", {})} for c in row["checks"]]}), flush=True)

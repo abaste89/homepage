@@ -11,7 +11,7 @@ from aggregator.core import _atomic_json, apply_publication_policy, ingest, mond
 ROOT = Path(__file__).parent
 
 
-def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False) -> dict:
+def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False, only_sources: set[str] | None = None) -> dict:
     items_path = data / "items.json"
     if offline:
         items_doc = json.loads(items_path.read_text(encoding="utf-8"))
@@ -19,7 +19,7 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
         _atomic_json(items_path, items_doc)
         summary = {"items": len(items_doc["items"]), "offline": True}
     else:
-        summary = ingest(config, data, now)
+        summary = ingest(config, data, now, only_sources=only_sources)
         items_doc = json.loads(items_path.read_text(encoding="utf-8"))
     history_path = data / "selection-history.json"
     history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {"last_featured": {}}
@@ -49,11 +49,17 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--offline", action="store_true", help="reclassify collected metadata and update edition without publisher requests")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--offline", action="store_true", help="reclassify collected metadata and update edition without publisher requests")
+    mode.add_argument("--source", action="append", help="retrieve only the named enabled source; repeat for a batch")
     args = parser.parse_args()
     config = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
+    selected = set(args.source) if args.source else None
+    missing = (selected or set()) - {x["id"] for x in config["sources"] if x.get("enabled")}
+    if missing:
+        parser.error("unknown or disabled source: " + ", ".join(sorted(missing)))
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
-    print(json.dumps(refresh(config, ROOT / "data", now, offline=args.offline), ensure_ascii=False, indent=2))
+    print(json.dumps(refresh(config, ROOT / "data", now, offline=args.offline, only_sources=selected), ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":
