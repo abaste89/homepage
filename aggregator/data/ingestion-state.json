@@ -957,6 +957,23 @@
       "items": 49,
       "verified_url": "https://www.nplusonemag.com/feed/",
       "followups": []
+    },
+    "spam": {
+      "cache": {
+        "https://www.spamzine.co.uk/blog-feed.xml": {
+          "etag": null,
+          "last_modified": "Mon, 28 Dec 2026 10:15:06 GMT",
+          "checked_at": "2026-12-28T18:57:11Z",
+          "final_url": "https://www.spamzine.co.uk/blog-feed.xml"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T18:57:11Z",
+      "error": null,
+      "items": 9,
+      "verified_url": "https://www.spamzine.co.uk/blog-feed.xml",
+      "followups": [],
+      "followups_checked_at": "2026-12-28T18:57:11Z"
     }
   }
 }

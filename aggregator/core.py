@@ -86,6 +86,8 @@ def permitted_section(source: dict[str, Any], section: str | None) -> str | None
 
 def classify_feed_item(source: dict[str, Any], title: str, publisher_categories: list[str]) -> tuple[str | None, str | None]:
     categories = {value.casefold() for value in publisher_categories}
+    if source.get("exclude_title_regex") and re.search(source["exclude_title_regex"], title, re.I):
+        return None, None
     rules = source.get("section_rules", {})
     matches = {rules[c] for c in categories if c in rules}
     matched_sections = {section for match in matches if (section := permitted_section(source, match))}
@@ -684,14 +686,55 @@ def monday_id(now: dt.datetime) -> str:
 
 def source_scope_signature(sources: Iterable[dict[str, Any]]) -> str:
     """Stable fingerprint for fetch and classification config affecting edition candidates."""
-    fields = ("id", "enabled", "adapter", "feed_urls", "homepage", "listing_url", "listing", "permitted_sections", "default_section", "section_rules", "title_rules", "kind_rules", "exclude_categories", "entry_url_include", "entry_url_exclude", "issue", "article_metadata")
+    fields = ("id", "enabled", "adapter", "feed_urls", "homepage", "listing_url", "listing", "permitted_sections", "default_section", "section_rules", "title_rules", "kind_rules", "exclude_title_regex", "exclude_categories", "entry_url_include", "entry_url_exclude", "issue", "article_metadata")
     normalized = [{field: source.get(field) for field in fields} for source in sources if source.get("enabled")]
     normalized.sort(key=lambda source: str(source.get("id", "")))
     payload = json.dumps(normalized, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     return hashlib.sha256(payload).hexdigest()
 
 
-def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now: dt.datetime, slots: int = 4) -> dict[str, Any]:
+def current_literary_issues(sources: Iterable[dict[str, Any]], state: dict[str, Any], now: dt.datetime) -> dict[str, dict[str, str]]:
+    """Return only verified latest TOCs with a publisher-supplied month/year.
+
+    A period is not converted to an article publication date. The 12-month
+    ceiling limits stale issues; an unverified pointer or failed TOC is excluded.
+    """
+    issues = {}
+    local_month = paris_local(now).year * 12 + paris_local(now).month
+    for source in sources:
+        if not source.get("enabled") or "literature" not in source.get("permitted_sections", []):
+            continue
+        spec = source.get("issue", {})
+        pattern = spec.get("period_regex")
+        status = state.get("sources", {}).get(source["id"], {})
+        if source.get("adapter") != "issue_contents" or not pattern or status.get("status") != "ok":
+            continue
+        checks = [x for x in status.get("followups", []) if x.get("detail") == "issue table of contents"]
+        # The first attempted TOC is numerically newest; never promote an older
+        # successful issue when the newest failed verification.
+        if not checks or checks[0].get("result") != "ok":
+            continue
+        url = checks[0].get("url", "")
+        match = re.search(pattern, urllib.parse.urlsplit(url).path, re.I)
+        if not match or not allowed_host(url, source):
+            continue
+        try:
+            month = list(calendar.month_name).index(match.group("month").capitalize())
+            year = int(match.group("year"))
+            distance = local_month - (year * 12 + month)
+        except (ValueError, IndexError):
+            continue
+        if not 0 <= distance <= 12:
+            continue
+        verified = status.get("followups_checked_at") or status.get("checked_at")
+        if not parse_date(verified) or not dt.timedelta(0) <= now.astimezone(UTC) - _date_dt(verified) <= dt.timedelta(days=45):
+            continue
+        issues[source["id"]] = {"url": url, "period": f"{year:04d}-{month:02d}", "verified_at": verified}
+    return issues
+
+
+def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now: dt.datetime, slots: int = 4,
+                   *, current_issues: dict[str, dict[str, str]] | None = None) -> dict[str, Any]:
     """Choose up to 3–5 distinct-publication items independently per section."""
     if not 3 <= slots <= 5:
         raise ValueError("slots must be between 3 and 5")
@@ -705,6 +748,14 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
     by_id = {item["id"]: item for item in items if item.get("id")}
     last = history.get("last_featured", {})
     featured_items = history.get("last_featured_items", {})
+    current_issues = current_issues or {}
+    issue_eligible: dict[str, dict[str, Any]] = {}
+    for item in by_id.values():
+        issue = current_issues.get(item.get("source_id"), {})
+        published = parse_date(item.get("published_at"))
+        if (item.get("section") == "literature" and issue.get("url") and item.get("issue_url") == issue["url"]
+                and (not published or _date_dt(published) < week_start) and item["id"] not in featured_items):
+            issue_eligible[item["id"]] = item
     selected_by_section: dict[str, list[str]] = {}
     reserves_by_section: dict[str, list[str]] = {}
     used_ids: set[str] = set()
@@ -717,6 +768,13 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
 
     def rotation_key(section: str, item: dict[str, Any]) -> tuple[str, int, int, float, str]:
         return (last.get(section, {}).get(item.get("source_id", ""), "0000-00-00"), *recent_key(item))
+
+    def form(item: dict[str, Any]) -> str:
+        label = (item.get("kind") or "").casefold()
+        for name in ("poetry", "fiction", "hybrid"):
+            if name in label or (name == "poetry" and "poem" in label):
+                return name
+        return ""
 
     for section in sections:
         dated = [item for item in by_id.values()
@@ -759,6 +817,31 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
                 selected.append(item)
                 chosen_sources.add(source_id)
 
+        if section == "literature":
+            pool = [item for item in issue_eligible.values() if item["id"] not in used_ids]
+            while len(selected) < slots:
+                forms = {form(item) for item in selected if form(item)}
+                choices = [item for item in pool if item.get("source_id", "") not in chosen_sources]
+                if not choices:
+                    break
+                choices.sort(key=lambda row: (last.get(section, {}).get(row.get("source_id", ""), "0000-00-00"),
+                                               0 if form(row) and form(row) not in forms else 1,
+                                               {"free": 0, "restricted": 2}.get(row.get("access"), 1), row["id"]))
+                row = choices[0]
+                selected.append(row)
+                chosen_sources.add(row.get("source_id", ""))
+            if len(selected) >= slots:
+                forms = [form(item) for item in selected]
+                missing = [item for item in pool if form(item) and form(item) not in forms
+                           and item.get("source_id", "") not in chosen_sources]
+                replaceable = [i for i in range(2, len(selected))
+                               if forms[i] and forms.count(forms[i]) > 1]
+                if missing and replaceable:
+                    missing.sort(key=lambda row: (last.get(section, {}).get(row.get("source_id", ""), "0000-00-00"),
+                                                  {"free": 0, "restricted": 2}.get(row.get("access"), 1), row["id"]))
+                    selected[replaceable[-1]] = missing[0]
+                    chosen_sources = {item.get("source_id", "") for item in selected}
+
         selected_ids = [item["id"] for item in selected]
         selected_by_section[section] = selected_ids
         used_ids.update(selected_ids)
@@ -767,6 +850,10 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
                         (section != "literature" or _date_dt(item["published_at"]) >= primary_start
                          or (_date_dt(item["published_at"]) >= literature_start and item["id"] not in featured_items))]
         reserves_by_section[section] = [item["id"] for item in sorted(reserve_pool, key=lambda row: rotation_key(section, row))]
+        if section == "literature":
+            existing_reserves = set(reserves_by_section[section])
+            reserves_by_section[section].extend(sorted(item_id for item_id in issue_eligible
+                                                        if item_id not in used_ids and item_id not in existing_reserves))
 
     selected_flat = [item_id for section in sections for item_id in selected_by_section[section]]
     reserve_flat = [item_id for section in sections for item_id in reserves_by_section[section]
@@ -781,7 +868,7 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
         "reserves_by_section": reserves_by_section,
         "selected_ids": selected_flat,
         "reserve_ids": reserve_flat,
-        "selection_version": "section-week-v3",
+        "selection_version": "section-week-v4",
         "missing_sections": [section for section in sections if not selected_by_section[section]],
         "status": "generated" if selected_flat else "not_generated",
     }

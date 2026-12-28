@@ -11,6 +11,11 @@ assert.deepEqual(order([...rows].reverse(), "politics").map(x => x.id), ["a1", "
 assert.equal(band(item("boundary", "x", "2026-12-27T23:30:00Z"), "politics"), "2026-12-28");
 assert.equal(band(item("boundary", "x", "2026-12-31T23:30:00Z"), "literature"), "2027-01");
 assert.equal(order(rows, "literature").length, rows.length);
+const issue = item("issue-poem", "poetry", null);
+issue.issue_period = "2026-12";
+assert.equal(band(issue, "literature"), "2026-12");
+assert.ok(order([...rows, issue], "literature").findIndex(x => x.id === issue.id) < rows.length - 1);
+assert.equal(band({ ...issue, issue_period: "2020-20" }, "literature"), "");
 const dataset = require("./aggregator/data/items.json").items;
 for (const section of ["politics", "culture", "literature"]) {
   const input = dataset.filter(x => x.section === section);

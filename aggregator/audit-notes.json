@@ -32,7 +32,7 @@
   "reporterre": {"note": "robots.txt request returns HTTP 403; fail closed."},
   "shitwonder": {"attempted": true, "note": "Publisher's project page has no reusable stable work links; don't poll the whole press feed as though it were the journal."},
   "slub-press": {"note": "Index exposes purchase links, not independently verified public works with usable titles/genre and dates. Shop changes do not count."},
-  "spam": {"note": "Wix feed parses but mixes events, announcements, excerpts and editorial posts without stable genre labels. Need a narrower Plaza/poetry collection or explicit label rules."},
+  "spam": {"note": "Live-verified Wix RSS: publisher-tagged Essays/Reviews only become Culture (4 dated works); announcement categories/titles excluded and ambiguous grouped pieces remain unclassified. No inferred poetry or item dates."},
   "spike": {"attempted": true, "note": "Index/search responses contain no stable editorial article list; candidate /articles returned 404. Only a shop/promotion link was server-visible on the main page."},
   "stinging-fly": {"note": "No match in the visible pre-aggregator homepage. The register alone does not grant Culture/Literature provenance in Phase 3."},
   "tank": {"note": "Current magazine article paths only, excluding front-of-book promo and audio/video routes. Issue number and headlines verified; do not supply a guessed day."},

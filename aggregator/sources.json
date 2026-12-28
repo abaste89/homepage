@@ -1261,10 +1261,15 @@
       ],
       "listing_url": "https://www.spamzine.co.uk/plaza",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
-      "notes": "Test candidate Wix feed; inspect Plaza category listing and main journal for original works, distinguish reviews/essays. Exclude submission/news announcements.",
+      "verification": "live_checked",
+      "notes": "Only publisher-tagged Essays and Reviews become Culture. Announcements, untagged items, and ambiguous grouped pieces remain unclassified; do not infer poetry from the publisher name.",
+      "section_rules": {"essays": "culture", "reviews": "culture"},
+      "kind_rules": {"essays": "essay"},
+      "exclude_categories": ["Announcements"],
+      "exclude_title_regex": "^\\s*\\(\\s*annou(?:nce|ce)ments?\\s*\\)",
+      "entry_url_include": "^/post/",
       "permitted_sections": [
         "culture",
         "literature"
@@ -1591,7 +1596,8 @@
         "politics_register": false
       },
       "issue": {
-        "path_regex": "/poetrymagazine/issue/(\\d+)/[^/]+/?"
+        "path_regex": "/poetrymagazine/issue/(\\d+)/[^/]+/?",
+        "period_regex": "^/poetrymagazine/issue/\\d+/(?P<month>january|february|march|april|may|june|july|august|september|october|november|december)-(?P<year>\\d{4})/?$"
       },
       "article_metadata": {
         "max_new_items": 12,

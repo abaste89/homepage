@@ -8,7 +8,7 @@
   const paris = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit" });
   function band(item, section) {
     const timestamp = Date.parse(item.published_at || "");
-    if (!Number.isFinite(timestamp)) return "";
+    if (!Number.isFinite(timestamp)) return section === "literature" && /^\d{4}-(0[1-9]|1[0-2])$/.test(item.issue_period || "") ? item.issue_period : "";
     const parts = Object.fromEntries(paris.formatToParts(timestamp).map((p) => [p.type, p.value]));
     if (section === "literature") return `${parts.year}-${parts.month}`;
     const d = new Date(Date.UTC(+parts.year, +parts.month - 1, +parts.day));

@@ -48,6 +48,9 @@
       const date = node("time", "", dates.format(epoch(item.published_at)));
       date.dateTime = item.published_at;
       meta.append(" · ", date);
+    } else if (/^\d{4}-(0[1-9]|1[0-2])$/.test(item.issue_period || "")) {
+      const [year, month] = item.issue_period.split("-").map(Number);
+      meta.append(` · ${new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(Date.UTC(year, month - 1, 1)))} issue`);
     }
     row.append(meta);
     return row;

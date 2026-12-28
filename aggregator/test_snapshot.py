@@ -53,6 +53,48 @@ class SnapshotTests(unittest.TestCase):
         self.assertEqual((self.seed / "latest-edition.json").read_bytes(), before)
         self.assertEqual(validate_snapshot(self.seed, self.config)["items"], 2)
 
+    def test_verified_issue_week_is_stable_and_rejects_forged_period(self):
+        issue_url = "https://poet.example/issue/may-2026"
+        source = {"id": "poet", "name": "Poetry", "homepage": "https://poet.example/", "enabled": True,
+                  "adapter": "issue_contents", "permitted_sections": ["literature"],
+                  "issue": {"period_regex": r"^/issue/(?P<month>[a-z]+)-(?P<year>\d{4})$"}}
+        config = {"sources": [self.source, source]}
+        state = {"sources": {"poet": {"status": "ok", "followups_checked_at": "2026-12-28T07:00:00Z",
+                              "followups": [{"url": issue_url, "result": "ok", "detail": "issue table of contents"}]}}}
+        (self.seed / "ingestion-state.json").write_text(json.dumps(state), encoding="utf-8")
+        path = self.seed / "items.json"
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        for n in range(6):
+            doc["items"].append({"id": f"poem-{n}", "source_id": "poet", "source": "Poetry",
+                                 "title": f"Poem {n}", "url": f"https://poet.example/poem-{n}",
+                                 "section": "literature", "kind": "poetry", "access": "unknown",
+                                 "issue_url": issue_url, "published_at": None})
+        path.write_text(json.dumps(doc), encoding="utf-8")
+        refresh(config, self.seed, NOW, offline=True)
+        initial = (self.seed / "latest-edition.json").read_bytes()
+        edition = json.loads(initial)
+        self.assertEqual(len(edition["selected_by_section"]["literature"]), 1)
+        self.assertEqual(set(edition["issue_period_by_item"].values()), {"2026-05"})
+        self.assertEqual(validate_snapshot(self.seed, config)["selected"]["literature"], 1)
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        doc["items"].append(dict(doc["items"][-1], id="poem-new", url="https://poet.example/new"))
+        path.write_text(json.dumps(doc), encoding="utf-8")
+        refresh(config, self.seed, NOW + dt.timedelta(hours=1), offline=True)
+        self.assertEqual((self.seed / "latest-edition.json").read_bytes(), initial)
+        state["sources"]["poet"]["followups_checked_at"] = "2027-01-04T07:00:00Z"
+        (self.seed / "ingestion-state.json").write_text(json.dumps(state), encoding="utf-8")
+        refresh(config, self.seed, NOW + dt.timedelta(days=7), offline=True)
+        next_edition = json.loads((self.seed / "latest-edition.json").read_text(encoding="utf-8"))
+        self.assertTrue(set(edition["selected_by_section"]["literature"]).isdisjoint(
+            next_edition["selected_by_section"]["literature"]))
+        self.assertEqual(validate_snapshot(self.seed, config)["selected"]["literature"], 1)
+        edition = next_edition
+        edition["issue_period_by_item"][edition["selected_by_section"]["literature"][0]] = "2026-12"
+        (self.seed / "latest-edition.json").write_text(json.dumps(edition), encoding="utf-8")
+        (self.seed / "editions" / f"{next_edition['edition_id']}.json").write_text(json.dumps(edition), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "stale or future edition reference"):
+            validate_snapshot(self.seed, config)
+
     def test_total_outage_keeps_seed_and_does_not_publish(self):
         fail = FetchResult("error", self.source["feed_urls"][0], None, None, None, "HTTP 503")
         before = (self.seed / "items.json").read_bytes()

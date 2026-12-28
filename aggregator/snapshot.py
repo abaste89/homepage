@@ -8,7 +8,7 @@ import shutil
 import tempfile
 from pathlib import Path
 
-from aggregator.core import allowed_host, canonical_url, parse_date, permitted_section
+from aggregator.core import allowed_host, canonical_url, current_literary_issues, parse_date, permitted_section
 from aggregator.run import ROOT, refresh
 
 SECTIONS = ("politics", "culture", "literature")
@@ -53,6 +53,13 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
     if not start or not end or start >= end:
         raise ValueError("invalid edition window")
     groups, reserves = edition["selected_by_section"], edition["reserves_by_section"]
+    generated = parse_date(edition.get("generated_at"))
+    if not generated:
+        raise ValueError("missing edition generation time")
+    state_path = path / "ingestion-state.json"
+    state = read_json(state_path) if state_path.exists() else {}
+    issues = current_literary_issues(config["sources"], state,
+                                     dt.datetime.fromisoformat(generated.replace("Z", "+00:00")))
     if set(groups) != set(SECTIONS) or set(reserves) != set(SECTIONS):
         raise ValueError("edition requires every section key")
     flattened = [item_id for section in SECTIONS for item_id in groups[section]]
@@ -67,7 +74,12 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
         for item_id in groups[section] + reserves[section]:
             row = by_id.get(item_id, {})
             day = parse_date(row.get("published_at"))
-            if row.get("section") != section or not day or day >= end:
+            issue = edition.get("issue_period_by_item", {}).get(item_id)
+            current_issue = issues.get(row.get("source_id"), {})
+            if (row.get("section") != section or (day and day >= end) or
+                    (not day and not (section == "literature" and current_issue.get("period")
+                                      and (item_id not in groups[section] or issue == current_issue["period"])
+                                      and row.get("issue_url") == current_issue.get("url")))):
                 raise ValueError(f"stale or future edition reference: {item_id}")
             if item_id in groups[section]:
                 if row["source_id"] in source_ids or (section != "literature" and day < start):

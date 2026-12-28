@@ -2,17 +2,17 @@
 
 Generated from the local catalog, source register, live evidence and static data using `python -m aggregator.audit`.
 
-**38/60 eligible active publications contribute classified items.** 65 registered; 5 outside the active queue. Eligibility is scope approval, not a register-state change. 'Integrated' means an enabled, live-verified endpoint with classified data; issue-only pointers and empty/broken feeds do not count. Older working archives are identified separately in the notes.
+**39/60 eligible active publications contribute classified items.** 65 registered; 5 outside the active queue. Eligibility is scope approval, not a register-state change. 'Integrated' means an enabled, live-verified endpoint with classified data; issue-only pointers and empty/broken feeds do not count. Older working archives are identified separately in the notes.
 
 | Section | Items | Contributing publications |
 | --- | ---: | ---: |
 | Politics | 249 | 18 |
-| Culture | 303 | 19 |
+| Culture | 307 | 20 |
 | Literature | 73 | 5 |
 
-25 unclassified archived records are not displayed. Publications spanning multiple sections count once in the overall total. Dated counts reflect publisher metadata, not discovery time; unknown access is not presumed free.
+30 unclassified archived records are not displayed. Publications spanning multiple sections count once in the overall total. Dated counts reflect publisher metadata, not discovery time; unknown access is not presumed free.
 
-## Integrated (38)
+## Integrated (39)
 
 | Publication | Permitted sections | Last verified or checked endpoint | Usable snapshot metadata | Access | Limitations / next step |
 | --- | --- | --- | --- | --- | --- |
@@ -47,6 +47,7 @@ Generated from the local catalog, source register, live evidence and static data
 | n+1 | culture, literature | [rss](https://www.nplusonemag.com/feed/) | 49 titles/links; 49 bylines; 49 dated (latest 2026-12-16) | unknown 49 | Verified publisher-declared RSS at www. Only reviewed issue paths/labels: fiction and drama to Literature; essays, reviews and intellectual-situation pieces to Culture. Original homepage provenance grants no Politics permission. |
 | LRB Blog | culture | [rss](https://www.lrb.co.uk/blog/feed) | 5 titles/links; 5 bylines; 0 dated | unknown 5 | RSS contains real blog headlines and links but no publication days in usable fields; URL month alone is insufficient for a weekly slot. |
 | Los Angeles Review of Books | culture, literature | [listing](https://lareviewofbooks.org/) | 25 titles/links; 0 bylines; 8 dated (latest 2026-12-27) | unknown 25 | Written editorial links from the publisher homepage; public headline metadata supplies dates for the bounded leading items. No Radio Hour. |
+| SPAM (including Plaza) | culture, literature | [rss](https://www.spamzine.co.uk/blog-feed.xml) | 4 titles/links; 4 bylines; 4 dated (latest 2026-12-21) | unknown 4 | Live-verified Wix RSS: publisher-tagged Essays/Reviews only become Culture (4 dated works); announcement categories/titles excluded and ambiguous grouped pieces remain unclassified. No inferred poetry or item dates. |
 | Jacket2 | culture, literature | [rss](https://jacket2.org/rss.xml) | 9 titles/links; 9 bylines; 9 dated (latest 2026-12-15) | unknown 9 | Dated written articles, interviews, reviews and commentary only; no podcasts. Commentary and poetics stay in Culture, not original poetry. |
 | Datableed | culture, literature | [rss](https://www.datableed.co.uk/malware?format=rss) | 12 titles/links; 12 bylines; 12 dated (latest 2025-08-29) | unknown 12 | Working Malware archive, latest available feed timestamp Aug 2025; archive availability only, not evidence of current publishing cadence. Granular form unavailable. |
 | Poetry Foundation / Poetry magazine | literature | [issue_contents](https://www.poetryfoundation.org/poetrymagazine) | 35 titles/links; 0 bylines; 0 dated | unknown 35 | Numbered current Poetry magazine issue TOC, only actual /poetrymagazine/poems/ works. December 2026 TOC is verified; item detail metadata supplies no exact publication day. Daily reprint feed not used. |
@@ -55,7 +56,7 @@ Generated from the local catalog, source register, live evidence and static data
 | Emergence Magazine | culture, literature | [listing](https://emergencemagazine.org/) | 3 titles/links; 3 bylines; 3 dated (latest 2026-12-17) | unknown 3 | Written /essay/ entries only; bounded public article metadata provides dates. Audio and video routes excluded. |
 | Tolka | culture, literature | [rss](https://tolkajournal.org/category/read-online/feed/) | 3 titles/links; 3 bylines; 3 dated (latest 2026-12-04) | unknown 3 | Approved Read Online feed. Interview headlines establish Culture; broad Featured/Read Online labels are not individual creative nonfiction classification. |
 
-## Attempted, not integrated (22)
+## Attempted, not integrated (21)
 
 | Publication | Permitted sections | Last verified or checked endpoint | Usable snapshot metadata | Access | Limitations / next step |
 | --- | --- | --- | --- | --- | --- |
@@ -66,7 +67,6 @@ Generated from the local catalog, source register, live evidence and static data
 | Frieze | culture | [listing](https://www.frieze.com/magazines/frieze-magazine) | — | — | Editorial magazine listing returned HTTP 403. No access bypass. |
 | Cabinet | culture | [rss](https://cabinetmagazine.org/rss/rss.xml) | — | — | RSS produces one undated magazine article once events are removed. Kiosk is a separate irregular written archive; validate and choose a useful maintained endpoint before enablement. |
 | Draught | culture, literature | [listing](https://draughtjournal.com/) | — | — | Index links individually addressed contributions, but its anchor text mixes titles, credits and prose snippets. Require a verified title-only selector or bounded article-headline extraction before enabling the mixed-format archive. |
-| SPAM (including Plaza) | culture, literature | [rss](https://www.spamzine.co.uk/blog-feed.xml) | — | — | Wix feed parses but mixes events, announcements, excerpts and editorial posts without stable genre labels. Need a narrower Plaza/poetry collection or explicit label rules. |
 | Blackbox Manifold | literature | [listing](https://blackboxmanifold.sites.sheffield.ac.uk/) | — | — | Current issue index identifies authors and Summer 2026; contributor pages can group several untitled or titled poems. Need a stable link per work or a clearly labelled author bundle, not a guessed item date. |
 | Free Trials | literature | [listing](https://pxxtry.com/) | — | — | Index successfully returns contributors/readable links, but anchor labels are authors rather than work titles and date attributes are empty. Need titled individual additions or an explicit pamphlet monitor. |
 | Blush | literature | [listing](https://www.blush-lit.com/) | — | — | Publisher's /journal page was readable but exposed no stable item paths in the index; shop, author and publisher navigation do not count. |

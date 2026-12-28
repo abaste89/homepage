@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from aggregator.core import FetchResult, apply_publication_policy, canonical_url, clean_text, ingest, merge_source, monday_id, monday_start, parse_article_metadata, parse_collection_index, parse_date, parse_feed, parse_issue_index, parse_listing, retrieve_items, select_edition, source_scope_signature, stable_id
+from aggregator.core import FetchResult, apply_publication_policy, canonical_url, clean_text, ingest, merge_source, current_literary_issues, monday_id, monday_start, parse_article_metadata, parse_collection_index, parse_date, parse_feed, parse_issue_index, parse_listing, retrieve_items, select_edition, source_scope_signature, stable_id
 
 UTC = dt.timezone.utc
 
@@ -189,7 +189,7 @@ class CoreTests(unittest.TestCase):
                     items.append({"id": f"{section}-{source}-{n}", "source_id": f"s{source}", "section": section, "published_at": d})
         edition = select_edition(items, {}, now, slots=5)
         self.assertEqual(edition, select_edition(items, {}, now, slots=5))
-        self.assertEqual(edition["selection_version"], "section-week-v3")
+        self.assertEqual(edition["selection_version"], "section-week-v4")
         self.assertEqual(edition["window_start"], "2026-12-20T23:00:00Z")
         self.assertEqual(edition["window_end"], "2026-12-27T23:00:00Z")
         selected = edition["selected_ids"]
@@ -229,6 +229,69 @@ class CoreTests(unittest.TestCase):
         edition = select_edition(items, {}, now, slots=3)
         self.assertEqual(edition["selected_by_section"]["literature"], ["recent", "older-b", "older-c"])
         self.assertEqual(edition["reserves_by_section"]["literature"], [])
+
+    def test_spam_editorial_whitelist_rejects_announcement_and_ambiguous_posts(self):
+        config = json.loads((Path(__file__).parent / "sources.json").read_text(encoding="utf-8"))
+        source = next(row for row in config["sources"] if row["id"] == "spam")
+        rss = b'''<rss><channel>
+          <item><title>Original review</title><link>https://www.spamzine.co.uk/post/review</link><category>Reviews</category><pubDate>Mon, 21 Dec 2026 20:00:00 GMT</pubDate></item>
+          <item><title>(ANNOUNCEMENT) A review reading</title><link>https://www.spamzine.co.uk/post/launch</link><category>Reviews</category></item>
+          <item><title>Grouped pieces</title><link>https://www.spamzine.co.uk/post/group</link><category>Digital Dreamland</category></item>
+          <item><title>Poetry event</title><link>https://www.spamzine.co.uk/post/event</link><category>Announcements</category></item>
+        </channel></rss>'''
+        rows = parse_feed(rss, source)
+        self.assertEqual([(row["title"], row["section"]) for row in rows],
+                         [("Original review", "culture"), ("(ANNOUNCEMENT) A review reading", None),
+                          ("Grouped pieces", None)])
+        self.assertTrue(all(row["section"] != "literature" for row in rows))
+
+    def test_latest_verified_issue_allows_undated_poetry_without_fabricated_date(self):
+        now = dt.datetime(2026, 12, 28, 9, tzinfo=UTC)
+        source = {"id": "poet", "homepage": "https://paper.example/", "enabled": True,
+                  "permitted_sections": ["literature"], "adapter": "issue_contents",
+                  "issue": {"period_regex": r"^/issue/(?P<month>[a-z]+)-(?P<year>\d{4})$"}}
+        issue_url = "https://paper.example/issue/december-2026"
+        state = {"sources": {"poet": {"status": "ok", "followups_checked_at": "2026-12-28T08:00:00Z",
+                 "followups": [{"url": issue_url, "result": "ok", "detail": "issue table of contents"}]}}}
+        issues = current_literary_issues([source], state, now)
+        self.assertEqual(issues["poet"]["period"], "2026-12")
+        rows = [{"id": f"story-{n}", "source_id": s, "section": "literature", "kind": "fiction",
+                 "published_at": "2026-12-18T09:00:00Z"} for n, s in enumerate(("a", "b", "c"))]
+        rows += [{"id": "poem", "source_id": "poet", "section": "literature", "kind": "poetry",
+                  "published_at": None, "issue_url": issue_url},
+                 {"id": "archive", "source_id": "archive", "section": "literature", "kind": "poetry",
+                  "published_at": None, "issue_url": "https://paper.example/issue/january-2020"}]
+        edition = select_edition(rows, {}, now, current_issues=issues)
+        self.assertEqual(len(edition["selected_by_section"]["literature"]), 4)
+        self.assertIn("poem", edition["selected_ids"])
+        self.assertNotIn("archive", edition["selected_ids"])
+        self.assertIsNone(rows[-2]["published_at"])
+        next_week = select_edition(rows, {"last_featured_items": {"poem": "2026-12-28"}},
+                                   now + dt.timedelta(days=7), current_issues=issues)
+        self.assertNotIn("poem", next_week["selected_ids"])
+        self.assertEqual(edition, select_edition(list(reversed(rows)), {}, now, current_issues=issues))
+        more_fiction = {"id": "fourth", "source_id": "d", "section": "literature", "kind": "fiction",
+                        "published_at": "2026-12-17T09:00:00Z"}
+        mixed = select_edition(rows + [more_fiction], {}, now, current_issues=issues)
+        self.assertEqual(len(mixed["selected_by_section"]["literature"]), 4)
+        self.assertIn("poem", mixed["selected_ids"], "Verified issue poetry should diversify an all-fiction slate")
+        old_state = {"sources": {"poet": dict(state["sources"]["poet"], followups_checked_at="2026-10-01T08:00:00Z")}}
+        self.assertEqual(current_literary_issues([source], old_state, now), {})
+        self.assertEqual(current_literary_issues([source], dict(sources={"poet": dict(state["sources"]["poet"], status="error")}), now), {})
+        failed_latest = {"sources": {"poet": dict(state["sources"]["poet"], followups=[
+            {"url": "https://paper.example/issue/january-2027", "result": "error", "detail": "issue table of contents"},
+            {"url": issue_url, "result": "ok", "detail": "issue table of contents"}])}}
+        self.assertEqual(current_literary_issues([source], failed_latest, now), {})
+        summer_url = "https://paper.example/issue/may-2026"
+        summer_state = {"sources": {"poet": dict(state["sources"]["poet"], followups=[
+            {"url": summer_url, "result": "ok", "detail": "issue table of contents"}])}}
+        self.assertEqual(current_literary_issues([source], summer_state, now)["poet"]["period"], "2026-05")
+        issue_only = dict(rows[-2], issue_url=summer_url)
+        self.assertIn("poem", select_edition([issue_only], {}, now,
+                      current_issues=current_literary_issues([source], summer_state, now))["selected_ids"])
+        archive_state = {"sources": {"poet": dict(state["sources"]["poet"], followups=[
+            {"url": "https://paper.example/issue/january-2025", "result": "ok", "detail": "issue table of contents"}])}}
+        self.assertEqual(current_literary_issues([source], archive_state, now), {})
 
     def test_dst_week_uses_paris_civil_mondays(self):
         # DST moved forward on March 29; that completed week was 167 hours.

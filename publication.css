@@ -51,8 +51,13 @@
     content: ""; position: fixed; inset: 0; z-index: -1;
     background: url('archway.jpg') center top / cover no-repeat;
 }
-.reading-desk-header { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 1rem; margin-bottom: .6em; }
-.reading-desk-header > a { color: var(--homepage-green); font-size: .82em; }
+.reading-desk-header { margin-bottom: .6em; }
+.reading-desk-greeting {
+    margin: 0 0 .35em; font-size: 3em; text-transform: lowercase; color: #fff3a6;
+    text-shadow: 2px 2px 4px rgba(255, 90, 95, .9), 4px 4px 8px rgba(255, 90, 95, .65);
+}
+.reading-desk-greeting .greeting-link:any-link { color: inherit; font-size: inherit; text-decoration: none; }
+.reading-desk-greeting .greeting-link:hover { text-decoration: none; }
 .reading-empty { font-size: .75em; }
 
 @media (max-width: 760px) {

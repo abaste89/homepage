@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T12:12:18Z",
+  "checked_at": "2026-12-28T18:56:36Z",
   "selection": "explicit IDs",
   "results": [
     {
@@ -5154,8 +5154,8 @@
       "name": "SPAM (including Plaza)",
       "adapter": "rss",
       "register_state": "planned",
-      "enabled": false,
-      "checked_at": "2026-12-28T11:56:30Z",
+      "enabled": true,
+      "checked_at": "2026-12-28T18:56:36Z",
       "permitted_sections": [
         "culture",
         "literature"
@@ -5169,26 +5169,29 @@
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
           "parse": "ok",
-          "items": 20,
+          "items": 9,
           "latest_date": "2026-12-21T20:48:12Z",
           "metadata": {
-            "titles": 20,
-            "authors": 20,
-            "dated": 20,
-            "classified": 0,
-            "with_publisher_categories": 17,
+            "titles": 9,
+            "authors": 9,
+            "dated": 9,
+            "classified": 4,
+            "with_publisher_categories": 6,
             "publisher_category_counts": {
               "SPAM Cuts": 2,
               "Essays": 4,
               "Reviews": 1,
-              "Announcements": 11,
               "Digital Dreamland": 4,
               "Interviews & Features": 1
             },
-            "section_counts": {},
-            "kind_counts": {},
+            "section_counts": {
+              "culture": 4
+            },
+            "kind_counts": {
+              "essay": 4
+            },
             "access_counts": {
-              "unknown": 20
+              "unknown": 9
             }
           },
           "sample_items": [
@@ -5202,19 +5205,8 @@
                 "Essays",
                 "Reviews"
               ],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "(ANNOUNCEMENT) AFK #13: A SPAM Press Poetry Reading and Book Launch",
-              "url": "https://www.spamzine.co.uk/post/announcement-afk-13-a-spam-press-poetry-reading-and-book-launch",
-              "published_at": "2026-11-08T15:47:31Z",
-              "author": "SPAM",
-              "publisher_categories": [
-                "Announcements"
-              ],
-              "section": null,
-              "kind": null
+              "section": "culture",
+              "kind": "essay"
             },
             {
               "title": "(ANNOUNCEMENT) FUSE BOX: Triple Sonnet Crown by Sam Rodilosso",
@@ -5226,26 +5218,34 @@
               "kind": null
             },
             {
-              "title": "(ANNOUCEMENTS) A California special! AFK#12 this Monday",
-              "url": "https://www.spamzine.co.uk/post/annoucements-a-california-special-afk-12-this-monday",
-              "published_at": "2026-10-21T09:58:14Z",
+              "title": "(ANNOUNCEMENT) SPAM's 10 year bday, Poetry Club, Glasgow, tonight!",
+              "url": "https://www.spamzine.co.uk/post/announcement-spam-s-10-year-bday-poetry-club-glasgow-tonight",
+              "published_at": "2026-07-03T14:44:39Z",
               "author": "SPAM",
-              "publisher_categories": [
-                "Announcements"
-              ],
+              "publisher_categories": [],
               "section": null,
               "kind": null
             },
             {
-              "title": "(ANNOUNCEMENT) SPAM Plaza is open for submissions 5th October - 5th December 2026",
-              "url": "https://www.spamzine.co.uk/post/announcement-spam-plaza-is-open-for-submissions-5th-october-5th-december-2026",
-              "published_at": "2026-10-05T17:56:56Z",
+              "title": "(ANNOUNCEMENT) SPAM turns 10!!",
+              "url": "https://www.spamzine.co.uk/post/announcement-spam-turns-10",
+              "published_at": "2026-04-16T17:49:27Z",
               "author": "SPAM",
-              "publisher_categories": [
-                "Announcements"
-              ],
+              "publisher_categories": [],
               "section": null,
               "kind": null
+            },
+            {
+              "title": "(ESSAY) ‘The Death of the Dreamer(s)’ by eveline",
+              "url": "https://www.spamzine.co.uk/post/essay-the-death-of-the-dreamer-s-by-eve-hill",
+              "published_at": "2026-01-13T19:46:30Z",
+              "author": "SPAM",
+              "publisher_categories": [
+                "Essays",
+                "Digital Dreamland"
+              ],
+              "section": "culture",
+              "kind": "essay"
             }
           ]
         }

@@ -6,7 +6,7 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from aggregator.core import _atomic_json, apply_publication_policy, ingest, monday_id, paris_local, parse_date, select_edition, source_scope_signature
+from aggregator.core import _atomic_json, apply_publication_policy, current_literary_issues, ingest, monday_id, paris_local, parse_date, select_edition, source_scope_signature
 
 ROOT = Path(__file__).parent
 
@@ -17,8 +17,9 @@ def monday_refresh_due(now: dt.datetime) -> bool:
     return local.weekday() != 0 or local.hour >= 6
 
 
-def references_current(edition: dict, by_id: dict) -> bool:
+def references_current(edition: dict, by_id: dict, issues: dict | None = None) -> bool:
     end = edition.get("window_end")
+    issues = issues or {}
     if not end:
         return False
     for key in ("selected_by_section", "reserves_by_section"):
@@ -26,7 +27,9 @@ def references_current(edition: dict, by_id: dict) -> bool:
             for item_id in ids:
                 item = by_id.get(item_id, {})
                 day = parse_date(item.get("published_at"))
-                if item.get("section") != section or not day or day >= end:
+                if item.get("section") != section or (day and day >= end):
+                    return False
+                if not day and (section != "literature" or item.get("issue_url") != issues.get(item.get("source_id"), {}).get("url")):
                     return False
     return True
 
@@ -74,11 +77,27 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
     # regenerates it, so cached/retained items don't keep obsolete sections.
     scope_signature = source_scope_signature(config["sources"])
     by_id = {item["id"]: item for item in items_doc["items"]}
-    if (not edition or edition.get("selection_version") != "section-week-v3"
-            or edition.get("source_scope_signature") != scope_signature or not references_current(edition, by_id)):
+    state_path = data / "ingestion-state.json"
+    state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
+    issues = current_literary_issues(config["sources"], state, now)
+    issue_enriched = False
+    for item in items_doc["items"]:
+        issue = issues.get(item.get("source_id"), {})
+        if item.get("section") == "literature" and item.get("issue_url") == issue.get("url") and item.get("issue_period") != issue.get("period"):
+            item["issue_period"] = issue["period"]
+            issue_enriched = True
+    if issue_enriched:
+        _atomic_json(items_path, items_doc)
+    if (not edition or edition.get("selection_version") != "section-week-v4"
+            or edition.get("source_scope_signature") != scope_signature or not references_current(edition, by_id, issues)):
         # The edition being replaced is not prior exposure for its own rotation.
         previous = rotation_before(history, data, by_id, week)
-        edition = select_edition(by_id.values(), previous, now)
+        edition = select_edition(by_id.values(), previous, now, current_issues=issues)
+        edition["issue_period_by_item"] = {
+            item_id: issues[by_id[item_id]["source_id"]]["period"] for item_id in edition["selected_ids"]
+            if by_id[item_id].get("issue_url") == issues.get(by_id[item_id]["source_id"], {}).get("url")
+            and not by_id[item_id].get("published_at")
+        }
         edition["source_scope_signature"] = scope_signature
         edition_path.parent.mkdir(parents=True, exist_ok=True)
         _atomic_json(edition_path, edition)

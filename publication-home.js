@@ -11,7 +11,11 @@
       const items = new Map(rows.map((item) => [item.id, item]));
       const selected = Object.fromEntries(sections.map((section) => {
         const ids = edition?.selected_by_section?.[section];
-        return [section, Array.isArray(ids) ? [...new Set(ids)].map((id) => items.get(id)) : []];
+        return [section, Array.isArray(ids) ? [...new Set(ids)].map((id) => {
+          const item = items.get(id);
+          const period = edition?.issue_period_by_item?.[id];
+          return item && period ? { ...item, issue_period: period } : item;
+        }) : []];
       }));
       view.columns(host, sections, selected, view.passiveRead(host, rows, edition), { weekly: true });
     } catch {

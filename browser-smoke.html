@@ -64,7 +64,7 @@
         const css = (doc, node) => doc.defaultView.getComputedStyle(node);
         const originalHeading = css(home, home.querySelector("#searchHeading"));
         for (const doc of [home, desk, mediumHome, mediumDesk, narrowHome, narrowDesk]) {
-          for (const heading of doc.querySelectorAll(".reading-title, .reading-column h2, .reading-column h3")) {
+          for (const heading of doc.querySelectorAll(".reading-column h2, .reading-column h3")) {
             const style = css(doc, heading);
             assert(["color", "textShadow", "fontFamily", "fontWeight", "opacity"].every((key) => style[key] === originalHeading[key]), "Reading heading no longer matches original treatment");
             assert(Math.abs(parseFloat(style.letterSpacing) / parseFloat(style.fontSize) - .14) < .001, "Reading heading letter spacing changed");
@@ -96,11 +96,20 @@
         const greeting = home.querySelector("#greeting");
         const greetingLink = greeting.querySelector("a");
         assert(greeting.textContent === "hello :)" && !home.querySelector("#publicationHeading"), "Unexpected homepage heading");
-        assert(greetingLink.pathname.endsWith("/reading.html") && desk.querySelector("header a").pathname.endsWith("/index.html"), "Broken local navigation");
+        assert(greetingLink.pathname.endsWith("/reading.html") && desk.querySelector(".reading-desk-greeting a").pathname.endsWith("/index.html"), "Broken greeting navigation");
+        assert(desk.querySelector(".reading-desk-greeting").textContent === "hello :)" && !desk.querySelector(".reading-title, .reading-desk-header > a"), "Old aggregator title or return link remains");
+        const deskGreeting = css(desk, desk.querySelector(".reading-desk-greeting"));
+        assert(["color", "fontSize", "textShadow", "textTransform"].every((key) => deskGreeting[key] === css(home, greeting)[key]), "Second-page greeting does not match homepage");
         assert(["color", "fontSize", "fontFamily", "fontWeight", "textShadow"].every((key) => css(home, greetingLink)[key] === css(home, greeting)[key]), "Greeting link changed original appearance");
         const displayOrder = ["culture", "literature", "politics"];
         const weeklyIds = displayOrder.flatMap((section) => edition.selected_by_section[section]);
         assert(items(home).map((row) => row.dataset.id).join() === weeklyIds.join(), "Homepage does not show saved weekly selection");
+        assert(edition.selected_by_section.literature.length === 4, "Verified literary issue did not fill fourth weekly slot");
+        for (const [id, period] of Object.entries(edition.issue_period_by_item || {})) {
+          const row = items(home).find((entry) => entry.dataset.id === id);
+          assert(row && !row.querySelector("time") && row.querySelector(".reading-meta").textContent.includes("issue"), "Issue-level date was presented as article date");
+          assert(/^\d{4}-(0[1-9]|1[0-2])$/.test(period), "Issue period is invalid");
+        }
         assert([home, desk].every((doc) => sections(doc).map((col) => col.dataset.section).join() === displayOrder.join()), "Reading column order is incorrect");
         assert(items(desk).length === eligible.length, "Full feeds omit classified items");
         assert(!home.querySelector("#publicationHome button") && !desk.querySelector("button,select"), "Retired controls are visible");

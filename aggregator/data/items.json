@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T12:13:51Z",
+  "generated_at": "2026-12-28T18:57:11Z",
   "items": [
     {
       "id": "897bc92fdcd07e77f3c5",
@@ -1342,6 +1342,24 @@
       "section": "politics",
       "kind": null,
       "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "id": "e4c1b74d75bb779ac8fb",
+      "source_id": "spam",
+      "source": "SPAM (including Plaza)",
+      "title": "SPAM DEEP CUTS 2026",
+      "url": "https://www.spamzine.co.uk/post/spam-deep-cuts-2026",
+      "author": "SPAM",
+      "published_at": "2026-12-21T20:48:12Z",
+      "first_seen_at": "2026-12-28T18:57:11Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "SPAM Cuts",
+        "Essays",
+        "Reviews"
+      ],
       "access": "unknown"
     },
     {
@@ -6266,6 +6284,20 @@
       "access": "unknown"
     },
     {
+      "id": "106f398036ee47c952a8",
+      "source_id": "spam",
+      "source": "SPAM (including Plaza)",
+      "title": "(ANNOUNCEMENT) FUSE BOX: Triple Sonnet Crown by Sam Rodilosso",
+      "url": "https://www.spamzine.co.uk/post/announcement-fuse-box-triple-sonnet-crown-by-sam-rodilosso",
+      "author": "SPAM",
+      "published_at": "2026-10-22T10:46:50Z",
+      "first_seen_at": "2026-12-28T18:57:11Z",
+      "section": null,
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
       "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
       "id": "abed237519a326a57be8",
@@ -7232,6 +7264,20 @@
       "access": "unknown"
     },
     {
+      "id": "773addbefe413676a13a",
+      "source_id": "spam",
+      "source": "SPAM (including Plaza)",
+      "title": "(ANNOUNCEMENT) SPAM's 10 year bday, Poetry Club, Glasgow, tonight!",
+      "url": "https://www.spamzine.co.uk/post/announcement-spam-s-10-year-bday-poetry-club-glasgow-tonight",
+      "author": "SPAM",
+      "published_at": "2026-07-03T14:44:39Z",
+      "first_seen_at": "2026-12-28T18:57:11Z",
+      "section": null,
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
       "id": "db3fd9d01ac5092c8d83",
       "source_id": "wire",
       "source": "The Wire",
@@ -7542,6 +7588,20 @@
       "access": "unknown"
     },
     {
+      "id": "2fdd999e5b7a77db7f9c",
+      "source_id": "spam",
+      "source": "SPAM (including Plaza)",
+      "title": "(ANNOUNCEMENT) SPAM turns 10!!",
+      "url": "https://www.spamzine.co.uk/post/announcement-spam-turns-10",
+      "author": "SPAM",
+      "published_at": "2026-04-16T17:49:27Z",
+      "first_seen_at": "2026-12-28T18:57:11Z",
+      "section": null,
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
       "id": "61a6b8b515b56c3fc54d",
       "source_id": "nplusone",
       "source": "n+1",
@@ -7710,6 +7770,90 @@
         "Essays",
         "American Politics",
         "Art and Architecture"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "aa4fd07173682688c4ae",
+      "source_id": "spam",
+      "source": "SPAM (including Plaza)",
+      "title": "(ESSAY) ‘The Death of the Dreamer(s)’ by eveline",
+      "url": "https://www.spamzine.co.uk/post/essay-the-death-of-the-dreamer-s-by-eve-hill",
+      "author": "SPAM",
+      "published_at": "2026-01-13T19:46:30Z",
+      "first_seen_at": "2026-12-28T18:57:11Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "Essays",
+        "Digital Dreamland"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "10237597711117820043",
+      "source_id": "spam",
+      "source": "SPAM (including Plaza)",
+      "title": "SPAM DEEP CUTS 2025",
+      "url": "https://www.spamzine.co.uk/post/spam-deep-cuts-2025",
+      "author": "SPAM",
+      "published_at": "2025-12-22T16:22:24Z",
+      "first_seen_at": "2026-12-28T18:57:11Z",
+      "section": null,
+      "kind": null,
+      "publisher_categories": [
+        "SPAM Cuts",
+        "Interviews & Features"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "fa481bdce535d9e61359",
+      "source_id": "spam",
+      "source": "SPAM (including Plaza)",
+      "title": "(ESSAY) 'Mark Fisher’s The Weird and the Eerie in the Context of the Internet' by Magdalen Simões-Brown",
+      "url": "https://www.spamzine.co.uk/post/essay-mark-fisher-s-the-weird-and-the-eerie-in-the-context-of-the-internet-by-magdalen-sim%C3%B5es-br",
+      "author": "SPAM",
+      "published_at": "2025-12-15T16:15:43Z",
+      "first_seen_at": "2026-12-28T18:57:11Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "Digital Dreamland",
+        "Essays"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "4bd06ce9ff5b4ab57489",
+      "source_id": "spam",
+      "source": "SPAM (including Plaza)",
+      "title": "(TWO PIECES) by Gustavo Gómez-Mejía",
+      "url": "https://www.spamzine.co.uk/post/two-pieces-by-gustavo-g%C3%B3mez-mej%C3%ADa",
+      "author": "SPAM",
+      "published_at": "2025-11-11T13:06:47Z",
+      "first_seen_at": "2026-12-28T18:57:11Z",
+      "section": null,
+      "kind": null,
+      "publisher_categories": [
+        "Digital Dreamland"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "58cdad6bf88f351bdfc7",
+      "source_id": "spam",
+      "source": "SPAM (including Plaza)",
+      "title": "(ESSAY) 'Shuffle' by Hannah Ledlie",
+      "url": "https://www.spamzine.co.uk/post/essay-shuffle-by-hannah-ledlie",
+      "author": "SPAM",
+      "published_at": "2025-11-04T08:40:13Z",
+      "first_seen_at": "2026-12-28T18:57:11Z",
+      "section": "culture",
+      "kind": "essay",
+      "publisher_categories": [
+        "Essays",
+        "Digital Dreamland"
       ],
       "access": "unknown"
     },
@@ -8099,7 +8243,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "fe8713f32e4624a300af",
@@ -8235,7 +8380,8 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
-      "metadata_checked": "2026-12-28T12:08:14Z"
+      "metadata_checked": "2026-12-28T12:08:14Z",
+      "issue_period": "2026-12"
     },
     {
       "id": "f084ea84b0c498ce02b9",
@@ -8302,7 +8448,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "e93401d455d773856ede",
@@ -8407,7 +8554,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "db46b7f14dd4291c6548",
@@ -8421,7 +8569,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "db0000562c02b0f131a9",
@@ -8463,7 +8612,8 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
-      "metadata_checked": "2026-12-28T12:08:14Z"
+      "metadata_checked": "2026-12-28T12:08:14Z",
+      "issue_period": "2026-12"
     },
     {
       "id": "d752916c06a1fd936cd4",
@@ -8490,7 +8640,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "d5dd9198a0513829d7db",
@@ -8505,7 +8656,8 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
-      "metadata_checked": "2026-12-28T12:08:14Z"
+      "metadata_checked": "2026-12-28T12:08:14Z",
+      "issue_period": "2026-12"
     },
     {
       "id": "d5158a5db2782c94cd43",
@@ -8519,7 +8671,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "d23611ee9187f88feae6",
@@ -8572,7 +8725,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "cc32c75c0feb3da388a1",
@@ -8612,7 +8766,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "c84ca6b11a77a28120d4",
@@ -8773,7 +8928,8 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
-      "metadata_checked": "2026-12-28T12:08:14Z"
+      "metadata_checked": "2026-12-28T12:08:14Z",
+      "issue_period": "2026-12"
     },
     {
       "id": "b6baf9091225b8c1449f",
@@ -8800,7 +8956,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "b4a11a7fd697c79d4fb0",
@@ -8853,7 +9010,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "b1a28279720379c199a8",
@@ -9039,7 +9197,8 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
-      "metadata_checked": "2026-12-28T12:08:14Z"
+      "metadata_checked": "2026-12-28T12:08:14Z",
+      "issue_period": "2026-12"
     },
     {
       "id": "966e34020c9941ead729",
@@ -9211,7 +9370,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "7e5418262af2437d30f5",
@@ -9239,7 +9399,8 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
-      "metadata_checked": "2026-12-28T12:08:14Z"
+      "metadata_checked": "2026-12-28T12:08:14Z",
+      "issue_period": "2026-12"
     },
     {
       "id": "7cca0eb131b18ca6696f",
@@ -9279,7 +9440,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "792333670c3a56a4b506",
@@ -9346,7 +9508,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "72250682e94a2928b354",
@@ -9360,7 +9523,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "71bbb0fa91565b5e1bc7",
@@ -9426,7 +9590,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "689efb7feade82c31fed",
@@ -9584,7 +9749,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "50b975e627aa678df68f",
@@ -9677,7 +9843,8 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
-      "metadata_checked": "2026-12-28T12:08:14Z"
+      "metadata_checked": "2026-12-28T12:08:14Z",
+      "issue_period": "2026-12"
     },
     {
       "id": "4875cac43d419aad2a11",
@@ -9692,7 +9859,8 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
-      "metadata_checked": "2026-12-28T12:08:14Z"
+      "metadata_checked": "2026-12-28T12:08:14Z",
+      "issue_period": "2026-12"
     },
     {
       "id": "4571c308715c708b2302",
@@ -9773,7 +9941,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "3d2a19e02af2a7b1cb1c",
@@ -9839,7 +10008,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "351796758bbf786303d1",
@@ -9932,7 +10102,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "2eaafba58aff660349aa",
@@ -9973,7 +10144,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "27d29b0e7251de1c879e",
@@ -10067,7 +10239,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "1ee9629a24294dc163e5",
@@ -10146,7 +10319,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "1a55d2179ef9de688f3b",
@@ -10200,7 +10374,8 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
-      "metadata_checked": "2026-12-28T12:08:14Z"
+      "metadata_checked": "2026-12-28T12:08:14Z",
+      "issue_period": "2026-12"
     },
     {
       "id": "14f1b1f0d64ed288dbcb",
@@ -10359,7 +10534,8 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
-      "metadata_checked": "2026-12-28T12:08:14Z"
+      "metadata_checked": "2026-12-28T12:08:14Z",
+      "issue_period": "2026-12"
     },
     {
       "id": "07301b4226c971c2a4d0",
@@ -10373,7 +10549,8 @@
       "section": "literature",
       "kind": "poetry",
       "access": "unknown",
-      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026"
+      "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+      "issue_period": "2026-12"
     },
     {
       "id": "04134afdec5be3d6594c",
@@ -10388,7 +10565,8 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
-      "metadata_checked": "2026-12-28T12:08:14Z"
+      "metadata_checked": "2026-12-28T12:08:14Z",
+      "issue_period": "2026-12"
     },
     {
       "id": "03992c4d70b0e44ab312",
@@ -10416,7 +10594,8 @@
       "kind": "poetry",
       "access": "unknown",
       "issue_url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
-      "metadata_checked": "2026-12-28T12:08:14Z"
+      "metadata_checked": "2026-12-28T12:08:14Z",
+      "issue_period": "2026-12"
     },
     {
       "id": "014deeb87434f131d14a",
