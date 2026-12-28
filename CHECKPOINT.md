@@ -1,5 +1,13 @@
 # Publication aggregator — phase 3 checkpoint
 
+## Phase 3 handover
+
+- Finished locally on `feature/publication-aggregator`. Preview: `http://127.0.0.1:8765/`, `/reading.html`, and `/browser-smoke.html`. To restart the preview from this repository, run `python -m http.server 8765 --bind 127.0.0.1`.
+- **38/60 eligible sources contribute classified records** (23 newly integrated in this phase). Of the 65 registered records, 5 are outside the active queue; the 22 eligible non-contributors were all attempted or researched. One still-enabled DIAGRAM issue pointer does not count. The source register was not changed. The [audit](aggregator/SOURCE-AUDIT.md) gives the complete per-source decisions and endpoint details.
+- Confirmed data: 650 total (625 visible; 25 archived/unclassified), 249 Politics / 303 Culture / 73 Literature; 18 / 19 / 5 contributors respectively, with overlaps counted only once overall. Edition `2026-12-28` is 4 / 4 / 3. The 28-day literary rule was not extended.
+- Final headless Chrome passed all seven groups of checks with the expanded data: 1440px and 960px desktop, 390px fallback, independent edition/feed, provenanced links and chronology, cross-page passive state, all 56 directory links and headings, search/editor/flower, and empty/404 snapshots. The final 1440×1050 [homepage screenshot](docs/phase3-preview/homepage.png) and [aggregator screenshot](docs/phase3-preview/aggregator.png) supersede the pre-expansion screenshots. The Python suite passed 30 tests; compileall, JS syntax, three state scenarios, YAML safety, staged live/offline/scheduled-mode checks and whitespace validation passed.
+- No push, merge, schedule activation, credential changes or deployment. Next: your visual review, dedicated mobile/contrast restyling, then explicit approval of authenticated Pages settings and a staged publish/rollback plan. Blocked endpoints, imprecise issue dates and mixed-form source metadata remain documented in the audit; do not bypass access restrictions or manufacture chronology.
+
 ## Phase 3 · publication categorisation
 
 - Started on clean `feature/publication-aggregator` at `314d671`. Read the original handoff in Downloads (`homepage-aggregator-DSH-handoff.md`), the research register, and the actual pre-aggregator Git tree `4b12a41`.
