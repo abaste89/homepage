@@ -1,4 +1,10 @@
-# Publication aggregator — phase 5 checkpoint
+# Publication aggregator — production rollout checkpoint
+
+## Phase 6 · baseline verification (deployment NOT started)
+
+- Local branch `feature/publication-aggregator` at `fbc4f21`, clean before this checkpoint. Fetched `origin/main` on 2026-12-28; it remains `4b12a41` (2026-02-04), an ancestor of the feature branch, with no incoming remote commits. Origin is `https://github.com/abaste89/homepage.git`. The public latest successful `github-pages` deployment is `4b12a41` at `https://abaste89.github.io/homepage/`. The public repository lists no committed workflows; the local preview workflow is manual/inactive.
+- **Access gate:** Git Credential Manager v3.1.0 has no noninteractive stored GitHub credential; `gh` and `GITHUB_TOKEN` / `GH_TOKEN` are unavailable here. Unauthenticated GitHub API returns HTTP 404 for Pages source settings and 401 for main branch protection. Pages source/folder, Actions policies, effective repository write permissions and branch protections remain **unverified**. No push, merge, Pages setting change, deployment or schedule activation has occurred. Owner must authenticate this machine through Git Credential Manager (`git credential-manager github login` in an interactive terminal; select `abaste89`), then baseline API inspection must be repeated before modification.
+- Rollback baseline: retain remote commit `4b12a41` and original Pages source/folder once authenticated; never force-push. For a bad code release, revert new commits on `main` by a normal forward commit and wait for Pages success; for a bad Actions artifact, redeploy the last-good site artifact through a controlled workflow or restore the previous Pages branch source/folder if changed. Verify restored URL before resuming automation. No rollback executed.
 
 ## Phase 5 · issue-aware literature, expanded coverage and diversified feeds
 
