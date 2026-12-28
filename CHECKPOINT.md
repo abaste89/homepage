@@ -14,6 +14,12 @@
 - The directory flows in three columns on desktop (four above 1450px), with named groups kept unbroken and only the untitled first group free to flow. All groups/links remain driven by the editor's unchanged `sites.js`; bare external hostnames are rendered as HTTPS links rather than local paths. Quick and advanced search sit above the directory, and the flower/parallax behaviors and original background remain. At 760px and below, both pages and the directory collapse to single-column scrolling.
 - Replaced the old control-oriented browser harness with snapshot-driven layout, navigation, provenance, opening, directory/feature, and failure/empty-data assertions. Browser validation and saved reference screenshots follow in a separate checkpoint before source expansion.
 
+## Phase 3 · browser validation (before expansion)
+
+- Real headless Chrome verified both pages at 1440, 960 and 390 CSS px: three desktop columns, single-column narrow fallback, no horizontal overflow. The saved 9-item weekly edition is independent of the 218-item full feeds. Checks passed for provenance/AIAC, unique article links, access metadata, descending dates, passive read across pages, linked heading/back navigation, the 56 directory links and headings in original order, quick/advanced search, editor load and preview, flower tap/hold, and missing/empty aggregator data.
+- Visually inspected and saved 1440 × 1050 viewport screenshots in `docs/phase3-preview/` for both pages. The original imagery and green links still occasionally have low contrast, by design; dedicated mobile styling remains deferred. External links were checked for rendered destinations, not mass-clicked in the browser.
+- The `publication-state` Node suite (3 scenarios), JS syntax checks, parser suite (18 tests) and whitespace checks passed. Next: source audit and verified feed batch. The screenshot review flagged Granta's explicitly named `Top Reads` roundups as editorial, not original genre work; exclude them from Literature in the coverage milestone.
+
 ## Historical phase 2 record
 
 ## Baseline and branch
