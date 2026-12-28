@@ -1,0 +1,1294 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "damage",
+      "name": "Damage",
+      "homepage": "https://damagemag.com/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.damagemag.com/feed"
+      ],
+      "listing_url": "https://damagemag.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Reported full-text feed; metadata only by default."
+    },
+    {
+      "id": "nlr-sidecar",
+      "name": "NLR Sidecar",
+      "homepage": "https://newleftreview.org/sidecar",
+      "sections": [
+        "politics"
+      ],
+      "default_section": "politics",
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://newleftreview.org/sidecar/feed"
+      ],
+      "listing_url": "https://newleftreview.org/sidecar",
+      "listing": {},
+      "enabled": true,
+      "register_state": "validated-prototype",
+      "verification": "live-feed-and-robots-verified",
+      "notes": "Sidecar only, not full NLR journal.",
+      "section_rules": {
+        "politics": "politics",
+        "culture": "culture",
+        "economics": "politics"
+      }
+    },
+    {
+      "id": "novara",
+      "name": "Novara Media",
+      "homepage": "https://novaramedia.com/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": "politics",
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://novaramedia.com/category/articles/feed/"
+      ],
+      "listing_url": "https://novaramedia.com/",
+      "listing": {},
+      "enabled": true,
+      "register_state": "validated-prototype",
+      "verification": "live-feed-and-robots-verified",
+      "notes": "Written articles category; exclude podcast/video-only items."
+    },
+    {
+      "id": "dissent",
+      "name": "Dissent",
+      "homepage": "https://www.dissentmagazine.org/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.dissentmagazine.org/feed/"
+      ],
+      "listing_url": "https://www.dissentmagazine.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": ""
+    },
+    {
+      "id": "canary",
+      "name": "The Canary",
+      "homepage": "https://www.thecanary.co/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.thecanary.co/feed/"
+      ],
+      "listing_url": "https://www.thecanary.co/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Filter commercial, sponsored, irrelevant lifestyle items using reliable explicit category/metadata."
+    },
+    {
+      "id": "baffler",
+      "name": "The Baffler",
+      "homepage": "https://thebaffler.com/latest",
+      "sections": [
+        "politics",
+        "culture"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://thebaffler.com/feed"
+      ],
+      "listing_url": "https://thebaffler.com/latest",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Classify individual pieces; do not duplicate across sections."
+    },
+    {
+      "id": "drift",
+      "name": "The Drift",
+      "homepage": "https://www.thedriftmag.com/",
+      "sections": [
+        "politics",
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.thedriftmag.com/feed/"
+      ],
+      "listing_url": "https://www.thedriftmag.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Classify literary works separately from political or cultural essays."
+    },
+    {
+      "id": "red-pepper",
+      "name": "Red Pepper",
+      "homepage": "https://www.redpepper.org.uk/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.redpepper.org.uk/feed/"
+      ],
+      "listing_url": "https://www.redpepper.org.uk/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": ""
+    },
+    {
+      "id": "freedom",
+      "name": "Freedom News",
+      "homepage": "https://freedomnews.org.uk/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://freedompress.org.uk/feed/"
+      ],
+      "listing_url": "https://freedomnews.org.uk/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Verify redirected publisher identity; exclude obvious merchandise/bookshop ads."
+    },
+    {
+      "id": "new-socialist",
+      "name": "New Socialist",
+      "homepage": "https://newsocialist.org.uk/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://newsocialist.org.uk/rss"
+      ],
+      "listing_url": "https://newsocialist.org.uk/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": ""
+    },
+    {
+      "id": "lundimatin",
+      "name": "lundimatin",
+      "homepage": "https://lundi.am/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://lundi.am/spip.php?page=backend"
+      ],
+      "listing_url": "https://lundi.am/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "SPIP feed; French."
+    },
+    {
+      "id": "basta",
+      "name": "Basta!",
+      "homepage": "https://basta.media/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://basta.media/spip.php?page=backend"
+      ],
+      "listing_url": "https://basta.media/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "French; merged with Rapports de force in January 2026, not a separate source."
+    },
+    {
+      "id": "contretemps",
+      "name": "Contretemps",
+      "homepage": "https://www.contretemps.eu/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.contretemps.eu/feed/"
+      ],
+      "listing_url": "https://www.contretemps.eu/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "French."
+    },
+    {
+      "id": "frustration",
+      "name": "Frustration",
+      "homepage": "https://frustrationmagazine.fr/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://frustrationmagazine.fr/feed.xml",
+        "https://www.frustrationmagazine.fr/feed/"
+      ],
+      "listing_url": "https://frustrationmagazine.fr/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "French. Verify current host and freshness, select one endpoint."
+    },
+    {
+      "id": "mia",
+      "name": "Marseille Infos Autonomes",
+      "homepage": "https://mars-infos.org/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://mars-infos.org/spip.php?page=backend"
+      ],
+      "listing_url": "https://mars-infos.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Distinguish local event listings and communiques from editorial material; French."
+    },
+    {
+      "id": "peoples-dispatch",
+      "name": "Peoples Dispatch",
+      "homepage": "https://peoplesdispatch.org/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://peoplesdispatch.org/feed/"
+      ],
+      "listing_url": "https://peoplesdispatch.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Past retrieval issues reported; honor rate limits/denials. Text licensing CC BY-SA 4.0; multimedia separate."
+    },
+    {
+      "id": "aiac",
+      "name": "Africa Is a Country",
+      "homepage": "https://africasacountry.com/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://africasacountry.com/feed/"
+      ],
+      "listing_url": "https://africasacountry.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Site generally CC BY 4.0 unless otherwise specified; verify before reuse."
+    },
+    {
+      "id": "labor-notes",
+      "name": "Labor Notes",
+      "homepage": "https://labornotes.org/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://labornotes.org/feed"
+      ],
+      "listing_url": "https://labornotes.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": ""
+    },
+    {
+      "id": "monde-diplo",
+      "name": "Le Monde diplomatique",
+      "homepage": "https://mondediplo.com/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://mondediplo.com/rss/",
+        "https://www.monde-diplomatique.fr/rss/"
+      ],
+      "listing_url": "https://mondediplo.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "English edition default; French edition optional, do not duplicate translations. Subscription/free access varies."
+    },
+    {
+      "id": "tribune",
+      "name": "Tribune",
+      "homepage": "https://tribunemag.co.uk/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://tribunemag.co.uk/feed/"
+      ],
+      "listing_url": "https://tribunemag.co.uk/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": ""
+    },
+    {
+      "id": "declassified",
+      "name": "Declassified UK",
+      "homepage": "https://www.declassifieduk.org/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.declassifieduk.org/feed/"
+      ],
+      "listing_url": "https://www.declassifieduk.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": ""
+    },
+    {
+      "id": "reporterre",
+      "name": "Reporterre",
+      "homepage": "https://reporterre.net/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://reporterre.net/spip.php?page=backend-simple"
+      ],
+      "listing_url": "https://reporterre.net/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "French."
+    },
+    {
+      "id": "democracy-now",
+      "name": "Democracy Now!",
+      "homepage": "https://www.democracynow.org/",
+      "sections": [
+        "politics"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.democracynow.org/democracynow.rss"
+      ],
+      "listing_url": "https://www.democracynow.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Text daily headlines and features only; no duplicate podcast feed."
+    },
+    {
+      "id": "e-flux",
+      "name": "e-flux Journal",
+      "homepage": "https://www.e-flux.com/journal",
+      "sections": [
+        "culture"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.e-flux.com/feed.xml"
+      ],
+      "listing_url": "https://www.e-flux.com/journal",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "General e-flux feed; retain Journal entries only. If feed scope cannot be reliably filtered, monitor journal listing. No announcements."
+    },
+    {
+      "id": "artforum",
+      "name": "Artforum",
+      "homepage": "https://www.artforum.com/",
+      "sections": [
+        "culture"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.artforum.com/feed/"
+      ],
+      "listing_url": "https://www.artforum.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": ""
+    },
+    {
+      "id": "artreview",
+      "name": "ArtReview",
+      "homepage": "https://artreview.com/",
+      "sections": [
+        "culture"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://artreview.com/rss.xml",
+        "https://artreview.com/feed/"
+      ],
+      "listing_url": "https://artreview.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Test and validate actual content and freshness; listing fallback."
+    },
+    {
+      "id": "spike",
+      "name": "Spike",
+      "homepage": "https://spikeartmagazine.com/",
+      "sections": [
+        "culture"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://spikeartmagazine.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Only editorial articles, not merchandise; current issue separate if available."
+    },
+    {
+      "id": "brooklyn-rail",
+      "name": "The Brooklyn Rail",
+      "homepage": "https://brooklynrail.org/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://brooklynrail.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Current issue pointer and table of contents; individual works classified by the publication's section."
+    },
+    {
+      "id": "frieze",
+      "name": "Frieze",
+      "homepage": "https://www.frieze.com/",
+      "sections": [
+        "culture"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://www.frieze.com/magazines/frieze-magazine",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Discover stable editorial listing; exclude fairs, shop and sponsorship. Metered premium content, some reviews free."
+    },
+    {
+      "id": "tank",
+      "name": "Tank",
+      "homepage": "https://tank.tv/magazine",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://tank.tv/magazine",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Current issue number; capture eligible written content where available, exclude video-only and shop."
+    },
+    {
+      "id": "bomb",
+      "name": "BOMB (painting)",
+      "homepage": "https://bombmagazine.org/discipline/painting",
+      "sections": [
+        "culture"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://bombmagazine.org/discipline/painting",
+      "listing": {},
+      "enabled": false,
+      "register_state": "discovery_required",
+      "verification": "unverified",
+      "notes": "Painting only initially. Research environment could not access listing; check robots/permissions, do not bypass."
+    },
+    {
+      "id": "grey-room",
+      "name": "Grey Room",
+      "homepage": "https://greyroom.org/",
+      "sections": [
+        "culture"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://greyroom.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Monitor issues and contents; subscription access varies."
+    },
+    {
+      "id": "dis",
+      "name": "DIS",
+      "homepage": "https://dis.art/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://dis.art/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "deferred_other_works",
+      "verification": "unverified",
+      "notes": "Primarily audiovisual service. Defer in v1 because user dropped Other works; only revisit if eligible written material is identified."
+    },
+    {
+      "id": "texte-zur-kunst",
+      "name": "Texte zur Kunst",
+      "homepage": "https://www.textezurkunst.de/en/",
+      "sections": [
+        "culture"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://www.textezurkunst.de/en/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "English web archive initially; current issue also available. Avoid duplicate German translations."
+    },
+    {
+      "id": "cabinet",
+      "name": "Cabinet",
+      "homepage": "https://www.cabinetmagazine.org/",
+      "sections": [
+        "culture"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://cabinetmagazine.org/rss/rss.xml"
+      ],
+      "listing_url": "https://www.cabinetmagazine.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Magazine/Kiosk, avoid shop or non-editorial announcements when identifiable."
+    },
+    {
+      "id": "triple-ampersand",
+      "name": "&&&",
+      "homepage": "https://tripleampersand.org/",
+      "sections": [
+        "culture"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://tripleampersand.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "RSS autodiscovery first; listing fallback."
+    },
+    {
+      "id": "granta",
+      "name": "Granta",
+      "homepage": "https://granta.com/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://granta.com/feed/"
+      ],
+      "listing_url": "https://granta.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Separate original fiction, poetry and creative nonfiction from reviews, interviews and essays. Mix of free and subscriber content."
+    },
+    {
+      "id": "nplusone",
+      "name": "n+1",
+      "homepage": "https://nplusonemag.com/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://nplusonemag.com/feed/"
+      ],
+      "listing_url": "https://nplusonemag.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Separate original creative work from criticism/essays; don't duplicate entries."
+    },
+    {
+      "id": "draught",
+      "name": "Draught",
+      "homepage": "https://draughtjournal.com/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://draughtjournal.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Numbered issues and individually indexed contributions."
+    },
+    {
+      "id": "lrb-blog",
+      "name": "LRB Blog",
+      "homepage": "https://www.lrb.co.uk/blog/",
+      "sections": [
+        "culture"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.lrb.co.uk/blog/feed"
+      ],
+      "listing_url": "https://www.lrb.co.uk/blog/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Blog only, not all LRB issues."
+    },
+    {
+      "id": "larb",
+      "name": "Los Angeles Review of Books",
+      "homepage": "https://lareviewofbooks.org/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://lareviewofbooks.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "discovery_required",
+      "verification": "unverified",
+      "notes": "Discover written editorial listing; research environment could not fetch; do not use Radio Hour podcast feed."
+    },
+    {
+      "id": "white-review",
+      "name": "The White Review",
+      "homepage": "https://www.thewhitereview.org/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://www.thewhitereview.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "inactive",
+      "verification": "unverified",
+      "notes": "Announced indefinite publishing hiatus in September 2023. Keep disabled in v1; optionally recheck manually."
+    },
+    {
+      "id": "stinging-fly",
+      "name": "The Stinging Fly",
+      "homepage": "https://stingingfly.org/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://stingingfly.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "discovery_required",
+      "verification": "unverified",
+      "notes": "Discover written content, not podcast feed; original fiction/poetry vs review/essay. Research could not establish listing."
+    },
+    {
+      "id": "spam",
+      "name": "SPAM (including Plaza)",
+      "homepage": "https://www.spamzine.co.uk/plaza",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.spamzine.co.uk/blog-feed.xml"
+      ],
+      "listing_url": "https://www.spamzine.co.uk/plaza",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Test candidate Wix feed; inspect Plaza category listing and main journal for original works, distinguish reviews/essays. Exclude submission/news announcements."
+    },
+    {
+      "id": "jacket2",
+      "name": "Jacket2",
+      "homepage": "https://jacket2.org/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://jacket2.org/rss.xml"
+      ],
+      "listing_url": "https://jacket2.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Validate feed freshness; commentary/poetics primarily culture, classify actual original works separately."
+    },
+    {
+      "id": "blackbox",
+      "name": "Blackbox Manifold",
+      "homepage": "https://blackboxmanifold.sites.sheffield.ac.uk/",
+      "sections": [
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": "poetry",
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://blackboxmanifold.sites.sheffield.ac.uk/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Parse current issue number/season and contents; one issue entry, not flood of individual poems."
+    },
+    {
+      "id": "free-trials",
+      "name": "Free Trials",
+      "homepage": "https://pxxtry.com/",
+      "sections": [
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://pxxtry.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Detect new indexed texts, pamphlets and issues; exclude linkroll/Going Concerns, not a crawler of linked PDF libraries; no full PDF download."
+    },
+    {
+      "id": "blush",
+      "name": "Blush",
+      "homepage": "https://www.blush-lit.com/",
+      "sections": [
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": "poetry",
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://www.blush-lit.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Follow journal pointer, distinguish seasonal issue from shop or stock changes."
+    },
+    {
+      "id": "erotoplasty",
+      "name": "Erotoplasty",
+      "homepage": "https://erotoplasty.tumblr.com/",
+      "sections": [
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": "poetry",
+      "adapter": "rss",
+      "feed_urls": [
+        "https://erotoplasty.tumblr.com/rss"
+      ],
+      "listing_url": "https://erotoplasty.tumblr.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "discovery_required",
+      "verification": "unverified",
+      "notes": "Establish if publication still active. No bypass of controls."
+    },
+    {
+      "id": "slub-press",
+      "name": "Slub Press",
+      "homepage": "https://slubpress.cargo.site/",
+      "sections": [
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://slubpress.cargo.site/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Numbered pamphlets, not stock/price changes; indicate purchase-only if known."
+    },
+    {
+      "id": "tentacular",
+      "name": "Tentacular",
+      "homepage": "https://www.tentacularmag.com/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://www.tentacularmag.com/current-issue",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Issue number, title, contents; reviews vs original poetry where labelled."
+    },
+    {
+      "id": "dirt-children",
+      "name": "Dirt Children",
+      "homepage": "https://dirtchildren.com/journal/",
+      "sections": [
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://dirtchildren.com/journal/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "discovery_required",
+      "verification": "unverified",
+      "notes": "Journal inaccessible in prior research; discovery, no false inactive claim."
+    },
+    {
+      "id": "diagram",
+      "name": "DIAGRAM",
+      "homepage": "https://thediagram.com/",
+      "sections": [
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "issue_index",
+      "feed_urls": [],
+      "listing_url": "https://thediagram.com/",
+      "listing": {
+        "issue_regex": "(?<!\\d)\\d{1,2}[_.]\\d{1,2}(?!\\d)"
+      },
+      "enabled": true,
+      "register_state": "validated-prototype",
+      "verification": "live-index-verified-undated-issue-metadata-only",
+      "notes": "Monitors numbered issue links from archive homepage; issue dates/form are not assumed; items remain unclassified and undated."
+    },
+    {
+      "id": "datableed",
+      "name": "Datableed",
+      "homepage": "https://www.datableed.co.uk/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.datableed.co.uk/malware?format=rss"
+      ],
+      "listing_url": "https://www.datableed.co.uk/malware",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "New domain replaces old datableedzine.com. Monthly showcase described by publisher; verify actual freshness. Dossier editorial content classification separate; do not flood archive."
+    },
+    {
+      "id": "permeable-barrier",
+      "name": "Permeable Barrier",
+      "homepage": "https://www.permeablebarrier.com/",
+      "sections": [
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://www.permeablebarrier.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Monitor magazine issue navigation, NOT old fixed Issue Five /lurking link. Only written/poetry/hybrid works in v1."
+    },
+    {
+      "id": "shitwonder",
+      "name": "Shitwonder",
+      "homepage": "https://wonder-publishing.com/shitwonder",
+      "sections": [
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://wonder-publishing.com/shitwonder",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "If no stable individual URLs, identify title+author combination with normalized collision handling; no claim of date when absent."
+    },
+    {
+      "id": "poetry-foundation",
+      "name": "Poetry Foundation / Poetry magazine",
+      "homepage": "https://www.poetryfoundation.org/poetrymagazine",
+      "sections": [
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": "poetry",
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.poetryfoundation.org/rss/poemoftheday"
+      ],
+      "listing_url": "https://www.poetryfoundation.org/poetrymagazine",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Monitor magazine issues by month and contents. Optional daily poem feed disabled by default because it may republish old works."
+    },
+    {
+      "id": "asymptote",
+      "name": "Asymptote",
+      "homepage": "https://www.asymptotejournal.com/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.asymptotejournal.com/blog/feed/"
+      ],
+      "listing_url": "https://www.asymptotejournal.com/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Blog feed and monitor seasonal journal issue separately where permitted. Do not duplicate items."
+    },
+    {
+      "id": "quietus",
+      "name": "The Quietus",
+      "homepage": "https://thequietus.com/",
+      "sections": [
+        "culture"
+      ],
+      "default_section": "culture",
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://thequietus.com/feed/"
+      ],
+      "listing_url": "https://thequietus.com/",
+      "listing": {},
+      "enabled": true,
+      "register_state": "validated-prototype",
+      "verification": "live-feed-and-robots-verified",
+      "notes": "Editorial music and criticism only."
+    },
+    {
+      "id": "wire",
+      "name": "The Wire",
+      "homepage": "https://www.thewire.co.uk/",
+      "sections": [
+        "culture"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://www.thewire.co.uk/home/rss"
+      ],
+      "listing_url": "https://www.thewire.co.uk/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Website articles; complete magazine archive subscription separately. Exclude shop and audio/video-only."
+    },
+    {
+      "id": "ambient-receiver",
+      "name": "Ambient Receiver",
+      "homepage": "https://www.ambientreceiver.org/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://www.ambientreceiver.org/contents",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Issue listings; inspect current navigation; only text-based or literary-hybrid works."
+    },
+    {
+      "id": "emergence",
+      "name": "Emergence Magazine",
+      "homepage": "https://emergencemagazine.org/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://emergencemagazine.org/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Written features/essays and literary works only; podcast or film section out of scope."
+    },
+    {
+      "id": "future-feed",
+      "name": "Future Feed",
+      "homepage": "https://future-feed.net/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "listing",
+      "feed_urls": [],
+      "listing_url": "https://future-feed.net/",
+      "listing": {},
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "unverified",
+      "notes": "Homepage recent entries with direct links, author and date; classify based on explicit labels."
+    },
+    {
+      "id": "interlude-docs",
+      "name": "Interlude Docs",
+      "homepage": "https://interludedocs.com/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "collection_index",
+      "feed_urls": [],
+      "listing_url": "https://interludedocs.com/home/documents/",
+      "listing": {
+        "collection_regex": "/\\d{4}/\\d{2}/doc-\\d+"
+      },
+      "enabled": false,
+      "register_state": "planned",
+      "verification": "live-index-verified-classification-disabled",
+      "notes": "Archive index works, but entries mix text with visual/time-based media and metadata does not reliably identify eligible written works. Leave live ingestion disabled; collection ID/reorder tested by fixtures.",
+      "prototype_check": true
+    },
+    {
+      "id": "tolka",
+      "name": "Tolka",
+      "homepage": "https://tolkajournal.org/category/read-online/",
+      "sections": [
+        "culture",
+        "literature"
+      ],
+      "default_section": null,
+      "default_kind": null,
+      "adapter": "rss",
+      "feed_urls": [
+        "https://tolkajournal.org/category/read-online/feed/"
+      ],
+      "listing_url": "https://tolkajournal.org/category/read-online/",
+      "listing": {},
+      "enabled": true,
+      "register_state": "validated-prototype",
+      "verification": "live-feed-and-robots-verified",
+      "notes": "Read Online category feed; only explicit interview titles classified as culture; other mixed-form entries remain unclassified pending explicit genre evidence.",
+      "title_rules": [
+        {
+          "pattern": "^An Interview with\\b",
+          "section": "culture"
+        }
+      ]
+    }
+  ]
+}

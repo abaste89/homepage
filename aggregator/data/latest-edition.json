@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-28",
+  "generated_at": "2026-12-28T01:21:47Z",
+  "selected_ids": [
+    "dea3e21eb86145bbeb42",
+    "a070e0fb1de3f0960e2c",
+    "c868b3de428bdfd91fe9"
+  ],
+  "reserve_ids": [
+    "e51ad86e42c310665e1d",
+    "2183cc5a9dd3f3677a92",
+    "5419d8b96e5ae1359c0e",
+    "3fe199f34b9b0ae07045",
+    "6f9799331da021dbf865",
+    "4de5da07d9e915a3fa9f",
+    "6a18ecf3531160dd2f7b",
+    "8061853ebce207427449",
+    "7b79b9c904f1b6c7cfe6",
+    "0793d0aa47acc8ed54f9",
+    "e1bbf6e059aeef690f7b",
+    "8c17347d330b6eded87e",
+    "1fa8182be4174dbf42b8",
+    "fee43572828d68a3550b",
+    "98622855352fc9fabd97",
+    "e1c7e5e39393a26255ff",
+    "5f6ecb88bc7d1a917983",
+    "da2e29583bb386ae02f5",
+    "268f03acb04a2d256c19"
+  ],
+  "selection_version": "diversity-v1",
+  "status": "generated"
+}

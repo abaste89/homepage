@@ -1,0 +1,177 @@
+{
+  "checked_at": "2026-12-28T01:23:25.041688+00:00",
+  "results": [
+    {
+      "id": "nlr-sidecar",
+      "name": "NLR Sidecar",
+      "adapter": "rss",
+      "checks": [
+        {
+          "url": "https://newleftreview.org/sidecar/feed",
+          "final_url": "https://newleftreview.org/sidecar/feed",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 30,
+          "latest_date": "2026-12-24T11:01:16Z",
+          "metadata": {
+            "titles": 30,
+            "authors": 0,
+            "dated": 30,
+            "classified": 30
+          },
+          "sample_titles": [
+            "Brais Fernández: “Exploiting Failure”",
+            "Sophia Goodfriend: “Continuities”",
+            "Wolfgang Streeck: “Bitter End?”"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "novara",
+      "name": "Novara Media",
+      "adapter": "rss",
+      "checks": [
+        {
+          "url": "https://novaramedia.com/category/articles/feed/",
+          "final_url": "https://novaramedia.com/category/articles/feed/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 10,
+          "latest_date": "2026-12-27T08:30:27Z",
+          "metadata": {
+            "titles": 10,
+            "authors": 10,
+            "dated": 10,
+            "classified": 10
+          },
+          "sample_titles": [
+            "How the Left Fought Back in 2026",
+            "Welsh Reform MS ‘Fires His Staff to Replace Them With AI’",
+            "Republican Senator Dresses up 500lb Bomb Like a Christmas Tree"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diagram",
+      "name": "DIAGRAM",
+      "adapter": "issue_index",
+      "checks": [
+        {
+          "url": "https://thediagram.com/",
+          "final_url": "https://thediagram.com/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 1,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 1,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0
+          },
+          "sample_titles": [
+            "DIAGRAM issue 26.3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quietus",
+      "name": "The Quietus",
+      "adapter": "rss",
+      "checks": [
+        {
+          "url": "https://thequietus.com/feed/",
+          "final_url": "https://thequietus.com/feed/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 32,
+          "latest_date": "2026-12-23T09:03:06Z",
+          "metadata": {
+            "titles": 32,
+            "authors": 32,
+            "dated": 32,
+            "classified": 32
+          },
+          "sample_titles": [
+            "Sounds from the Underground: a Shamanic Journey via the Music of Kristin Hayter",
+            "C2C Festival & P5F Unveil Collaboration",
+            "Radical Traditional: Folk Music for Winter, by Patrick Clarke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interlude-docs",
+      "name": "Interlude Docs",
+      "adapter": "collection_index",
+      "checks": [
+        {
+          "url": "https://interludedocs.com/home/documents/",
+          "final_url": "https://interludedocs.com/home/documents/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 177,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 177,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0
+          },
+          "sample_titles": [
+            "Doc 026: Ed Schad",
+            "Doc 089: Olivia Erlanger",
+            "Doc 078: John Tottenham"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tolka",
+      "name": "Tolka",
+      "adapter": "rss",
+      "checks": [
+        {
+          "url": "https://tolkajournal.org/category/read-online/feed/",
+          "final_url": "https://tolkajournal.org/category/read-online/feed/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 10,
+          "latest_date": "2026-12-18T13:15:57Z",
+          "metadata": {
+            "titles": 10,
+            "authors": 10,
+            "dated": 10,
+            "classified": 3
+          },
+          "sample_titles": [
+            "Simulations",
+            "An Interview with Doireann Ní Ghríofa",
+            "A Personal History of Pyromania"
+          ]
+        }
+      ]
+    }
+  ]
+}

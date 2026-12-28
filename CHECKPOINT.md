@@ -1,50 +1,62 @@
 # Aggregator implementation checkpoint
 
 ## Baseline and branch
-- Starting commit: `4b12a413c7743e3241d5223f2b192182fa4c75eb` (origin/main, 2026-02-04 tree snapshot).
+- Starting commit: `4b12a413c7743e3241d5223f2b192182fa4c75eb` (`origin/main`, 2026-02-04 tree snapshot).
 - Development branch: `feature/publication-aggregator`.
-- Current checkpoint commit: pending initial checkpoint commit.
-- Working repository: `C:\Users\Epitech\Documents\Coding\homepage-live` (fresh clone of the authoritative GitHub repository).
+- Current checkpoint commit: pending tested ingestion milestone commit.
+- Working repository: `C:\Users\Epitech\Documents\Coding\homepage-live` (authoritative Git clone).
 - The separate `C:\Users\Epitech\Documents\Coding\homepage` directory is an older, non-Git archive and is not being modified.
 
 ## Current stage
-Stage A (baseline and prototype), before implementation.
+Stage A ingestion foundation and initial data complete; Stage B static reading UI implemented, awaiting final UI/regression review.
 
 ## Completed
-- Read both user-provided handoff and source register completely.
-- Cloned the actual public repository and confirmed a clean `main` baseline before branching.
-- Created a dedicated feature branch.
-- Confirmed the public Pages site responds at `https://abaste89.github.io/homepage/` and repo has Pages enabled in repository metadata. Pages settings endpoint returned 404 to unauthenticated API request; no assumption about deployment source beyond observed evidence.
-- GitHub Actions API reports zero workflows. No automation or deployment has been activated.
-- Inspected current homepage structure and README; existing website is plain static HTML/JS with distinct Comic Sans/Patrick Hand, blue/green, archway background and flower interaction.
+- Read the user-provided handoff and source register; preserved their conservative metadata-only and publication-safety requirements.
+- Confirmed the baseline homepage is static HTML/JS with Comic Sans/Patrick Hand, blue/green colors, archway image, site search/editor behavior and flower interaction. Added only a reading-desk link to the homepage.
+- Implemented standard-library ingestion primitives for RSS/Atom, publisher listing, issue index and collection index adapters; bounded text and response size; stable IDs; host allowlists; robots honoring; ETag/Last-Modified state; source isolation; incremental record merge; and deterministic Europe/Paris Monday edition selection.
+- Live-verified five enabled prototype feeds/indexes. On the latest evidence pass: Novara 10 items (latest `2026-12-27T08:30:27Z`), NLR Sidecar 30 (`2026-12-24T11:01:16Z`), The Quietus 32 (`2026-12-23T09:03:06Z`), Tolka 10 (`2026-12-18T13:15:57Z`), and DIAGRAM 1 latest issue pointer (undated). Metadata counts and sample titles are in `aggregator/evidence.json`.
+- Live-checked Interlude Docs archive index separately: 177 stable undated documents. Kept it disabled because the index does not reliably distinguish eligible written work from primarily visual/time-based work. Fixture tests cover index stability and duplicate “Read More” links.
+- Added deterministic weekly edition generation. A local initial run produced 83 metadata records from the five enabled sources and the Monday `2026-12-28` edition. Selected current items are two politics entries and one culture entry; no eligible literature metadata was evidenced yet. Unknown access is not guessed.
+- Implemented `reading.html` + `reading.js`: weekly edition and full-feed views, section/publication/form/access filters, read/unread persistence, hide-and-replace from reserves, undo and reset. Added a compact homepage link without changing existing search/editor/flower code.
+- Corrected the edition key to use the Europe/Paris Monday calendar date (rather than the preceding UTC date); regression tests cover standard and summer offsets.
 
 ## Files created or modified
-- `CHECKPOINT.md` (this file; initial checkpoint).
+- `aggregator/core.py`, `sources.json`, `source-register.json`, `validate_sources.py`, `evidence.json`, `test_core.py`, `run.py`, `README.md`, `.gitignore`, and generated `aggregator/data/` JSON.
+- `reading.html`, `reading.js`, and a single link in `index.html`.
+- `CHECKPOINT.md` (this file).
 
-## Tests performed
-- Baseline Git status clean (`main...origin/main`) before creating feature branch.
-- Live homepage request returned HTTP 200.
-- Workflow API returned HTTP 200 and `total_count: 0`.
-- No code tests yet.
+## Tests and checks performed
+- `python -m unittest aggregator.test_core -v`: 10 tests pass, including sanitization/stable IDs, RSS/Atom, host rejection, listing dedupe, reviewed classification, issue/collection reorder, failure preservation, merge idempotence, Paris-week keys, edition diversity and repeatability.
+- `python -m compileall -q aggregator`: passed.
+- `node --check reading.js`: passed.
+- `python -m aggregator.validate_sources`: latest live fetch/parse evidence pass succeeded for five enabled sources plus the disabled Interlude Docs prototype index; robots permission, final URLs, parse results, item counts, latest valid dates, metadata counts, access unknown and sample titles recorded.
+- `python -m aggregator.run`: generated the first normalized local data set and corrected Monday edition. Edition selected IDs resolve to records; no dangling selected IDs.
+- Public Pages API had previously returned unauthenticated 404 for settings; repository metadata indicated Pages enabled but deployment details remain unconfirmed. No workflow activated.
 
 ## Publication status
-- Successfully integrated: none yet.
-- Not live-verified: all register candidates, including prototype six (Novara, NLR Sidecar, The Quietus, Tolka, DIAGRAM, Interlude Docs).
-- Dormant/deferred entries must remain disabled per register.
+- Implemented locally on `feature/publication-aggregator` only.
+- No remote push, merge, Pages deployment, or scheduled workflow has been performed.
+- Five sources are enabled for the local prototype; Interlude Docs remains disabled. The other supplied candidates remain disabled/unverified.
+- The existing homepage and project have not been deployed or represented as production-ready.
 
 ## Known limitations and decisions
-- Git was not initially installed; Git for Windows has now been installed on the host and is available by absolute path `C:\Program Files\Git\cmd\git.exe` (not yet on current process PATH).
-- Do not modify legacy local archive or push/deploy until further deployment safety evidence. Feature branch only.
-- The public source register records proposed endpoints only; never report operational until fetched and parsed.
+- NLR Sidecar feed has dates/titles/categories but no parsed author field in the feed items; metadata count is zero authors. This is recorded, not inferred from title text.
+- Tolka has mixed forms and no useful feed genre taxonomy. Only explicit “An Interview with…” titles map to culture; other forms remain unclassified. Current prototype has no literature-classified item and the edition can therefore have no literature section until reliable metadata is found.
+- DIAGRAM currently exposes an issue pointer, not individual dated/classified works; only the newest numbered issue is retained, undated and unclassified.
+- Interlude Docs is not eligible for live ingestion until source metadata supports the written-work boundary.
+- Access is unknown for all current entries; no paywall or free-access claim is made.
+- The UI has passed source/syntax checks but has not yet been exercised in a browser or across screen-reader/browser combinations.
+- No deployment automation. Confirm Pages source, preview approach, workflow permissions and rollback path before any remote publishing.
 
-## Next specific task
-1. Establish local Git author identity for checkpoint commits, commit this initial checkpoint.
-2. Implement a small standard-library Python ingestion core with RSS/Atom and listing/issue/collection adapters, conservative metadata normalization, cache validators, failure-isolated store merging and deterministic edition selection.
-3. Add tests/fixtures before source onboarding; verify six prototype candidates and log evidence.
+## Next specific tasks
+1. Finish review of UI state transitions (replace/undo/reset and local storage) and verify static JSON/API contracts; keep existing homepage behavior intact.
+2. Run the complete test/evidence pass; inspect staged file list, update this checkpoint and make a small tested commit.
+3. Add any additional UI regressions/operational notes, then make a separate small UI commit.
+4. Inspect remote Pages deployment configuration safely. Do not push, merge, activate a workflow, or deploy until safe preview/publishing verification is available.
 
 ## Resume instructions for another coding agent
 1. Work only in `C:\Users\Epitech\Documents\Coding\homepage-live` on `feature/publication-aggregator`.
-2. Read this file, then run `git status --short --branch` and `git log -3 --oneline`; do not reset or overwrite unrelated work.
-3. Preserve the `4b12a413c7743e3241d5223f2b192182fa4c75eb` baseline and do not push to `main`, merge, or deploy.
+2. Read this checkpoint, then run `C:\Program Files\Git\cmd\git.exe status --short --branch` and `... git log -3 --oneline`; do not reset or overwrite unrelated work.
+3. Preserve baseline `4b12a413c7743e3241d5223f2b192182fa4c75eb`; do not push to `main`, merge, deploy or activate automation.
 4. Update this checkpoint after every coherent tested milestone, then make a small commit.
-5. Treat the handoff and source register in `C:\Users\Epitech\Downloads` as requirements/research; live-test every enabled endpoint and clearly separate implemented, tested and speculative behavior.
+5. Treat original handoff/source register as requirements/research; live-test every enabled endpoint and separate implemented, tested and speculative behavior.
