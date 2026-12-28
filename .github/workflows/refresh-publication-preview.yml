@@ -1,0 +1,64 @@
+name: Publication metadata preview (manual only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      refresh_evidence:
+        description: Also run the robots-honoring source evidence pass
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publication-preview-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Refresh and package a reviewable preview
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the selected ref without persistent credentials
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Run parser and browser-state unit tests
+        run: |
+          python -m unittest aggregator.test_core -v
+          python -m compileall -q aggregator
+          node --check publication-state.js
+          node --check publication-home.js
+          node --check reading.js
+          node publication-state.test.js
+
+      - name: Refresh live source evidence (optional)
+        if: ${{ inputs.refresh_evidence }}
+        run: python -m aggregator.validate_sources
+
+      - name: Build the local metadata and edition preview
+        run: python -m aggregator.run
+
+      - name: Upload review artifact (no site deployment)
+        uses: actions/upload-artifact@v4
+        with:
+          name: publication-preview-${{ github.run_number }}
+          path: |
+            aggregator/data/
+            aggregator/evidence.json
+          if-no-files-found: error
+          retention-days: 7

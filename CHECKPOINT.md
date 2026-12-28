@@ -1,63 +1,54 @@
-# Aggregator implementation checkpoint
+# Publication aggregator — phase 2 checkpoint
 
 ## Baseline and branch
-- Starting commit: `4b12a413c7743e3241d5223f2b192182fa4c75eb` (`origin/main`, 2026-02-04 tree snapshot).
-- Development branch: `feature/publication-aggregator`.
-- Current checkpoint commit: `bf34279` (section-aware edition selection; phase-2 checkpoint update follows).
-- Working repository: `C:\Users\Epitech\Documents\Coding\homepage-live` (authoritative Git clone).
-- The separate `C:\Users\Epitech\Documents\Coding\homepage` directory is an older, non-Git archive and is not being modified.
+- Baseline commit: `4b12a413c7743e3241d5223f2b192182fa4c75eb` (`origin/main`, 2026-02-04 tree snapshot).
+- Work branch: `feature/publication-aggregator` in `C:\Users\Epitech\Documents\Coding\homepage-live`.
+- The separate `C:\Users\Epitech\Documents\Coding\homepage` directory is an older non-Git archive and is not being modified.
+- The existing homepage is still static HTML/JS with its site search, editor, flower interaction, visual style, and image. The new reading corner is placed under the heading, before the long site-link list.
 
-## Current stage
-Phase 2 is in progress on `feature/publication-aggregator` at `bf34279`. The 13-test suite, `compileall`, and `node --check reading.js` pass. The source register contains 65 entries: 58 `planned`, 5 `discovery_required`, 1 `inactive`, and 1 `deferred_other_works`; it contains no literal `approved` or `excluded` state and no excluded-source list. Only live-verified planned candidates may be enabled; discovery-required, inactive, and deferred entries stay disabled. No remote changes have been made.
+## Current phase
+Phase 2 is implemented locally on the feature branch. The supplied source register still has 65 records with its original states: 58 `planned`, 5 `discovery_required`, 1 `inactive`, and 1 `deferred_other_works`. The separate operational catalog enables 16 live-verified sources: the five original prototype sources and 11 additional planned candidates. No register state was changed to `approved` or `excluded`.
 
-## Completed
-- Read the user-provided handoff and source register; preserved their conservative metadata-only and publication-safety requirements.
-- Confirmed the baseline homepage is static HTML/JS with Comic Sans/Patrick Hand, blue/green colors, archway image, site search/editor behavior and flower interaction. Added only a reading-desk link to the homepage.
-- Implemented standard-library ingestion primitives for RSS/Atom, publisher listing, issue index and collection index adapters; bounded text and response size; stable IDs; host allowlists; robots honoring; ETag/Last-Modified state; source isolation; incremental record merge; and deterministic Europe/Paris Monday edition selection.
-- Live-verified five enabled prototype feeds/indexes. On the latest evidence pass: Novara 10 items (latest `2026-12-27T08:30:27Z`), NLR Sidecar 30 (`2026-12-24T11:01:16Z`), The Quietus 32 (`2026-12-23T09:03:06Z`), Tolka 10 (`2026-12-18T13:15:57Z`), and DIAGRAM 1 latest issue pointer (undated). Metadata counts and sample titles are in `aggregator/evidence.json`.
-- Live-checked Interlude Docs archive index separately: 177 stable undated documents. Kept it disabled because the index does not reliably distinguish eligible written work from primarily visual/time-based work. Fixture tests cover index stability and duplicate “Read More” links.
-- Added deterministic weekly edition generation. The existing prototype dataset has 83 metadata records from five enabled sources and a Monday `2026-12-28` edition. Its v1 selection contains two politics entries and one culture entry; there is no currently evidenced literature-classified candidate. The selector now uses the completed Monday-to-Monday Europe/Paris week, supports up to five independently per section, keeps per-section reserve pools, and uses older literature (up to 28 days) only as sparse-section fallback. Unknown access is not guessed.
-- Implemented `reading.html` + `reading.js`: weekly edition and full-feed views, section/publication/form/access filters, read/unread persistence, hide-and-replace from reserves, undo and reset. Added a compact homepage link without changing existing search/editor/flower code. Confirmed JavaScript syntax and static JSON/UI data contracts; browser interaction and screen-reader testing remain outstanding.
-- Corrected the edition key to use the Europe/Paris Monday calendar date (rather than the preceding UTC date); regression tests cover standard and summer offsets.
+Generated data currently contains 244 metadata records. Edition `2026-12-28` has 4 Politics items, 4 Culture items, and 2 Literature items. Literature remains underfilled: the primary week has no safely classified literature candidates, and the permitted 28-day fallback yields only Granta and The Baffler. No third item, date, or classification was fabricated.
 
-## Files created or modified
-- `aggregator/core.py`, `sources.json`, `source-register.json`, `validate_sources.py`, `evidence.json`, `test_core.py`, `run.py`, `README.md`, `.gitignore`, and generated `aggregator/data/` JSON.
-- `reading.html`, `reading.js`, and a single link in `index.html`.
-- `CHECKPOINT.md` (this file).
+## Completed in phase 2
+- Added reviewed source/category rules, exact excluded-category handling, and protection against conflicting source/category rules producing a guessed section.
+- Expanded live-verified coverage with Baffler, AIAC, Granta, Artforum, Contretemps, Labor Notes, Declassified, Tribune, Red Pepper, Frustration, and ArtReview. ArtReview is configured at the robots-allowed `https://artreview.com/rss.xml`; `/feed/` returned 404. Evidence is retained in `aggregator/evidence.json`.
+- Kept the source register separate from operational configuration and preserved all original register statuses.
+- Updated section-aware selection to four slots per section with distinct sources within a section and per-section reserves. A stable source-scope signature causes a new edition when enabled sources, fetch endpoints, or reviewed classification scope changes; routine item refreshes do not reshuffle an existing edition.
+- Regenerated the local item and edition data. Current edition selection is Politics 4, Culture 4, Literature 2; literature reserves cannot supply a defensible third item from the current pool.
+- Integrated Politics, Culture, and Literature into the homepage, with semantic list items and a direct link to the full reading desk. Both views share version-2 browser-local state under `adam_publication_aggregator_v1`; read marks, edition-scoped hide/replace, undo, and reset are consistent across pages.
+- Added `browser-smoke.html`, a same-origin browser harness for desktop/mobile rendering and read, hide/replace, undo, cross-page sync, and reset. It clears only the aggregator key for the local preview origin when run.
+- Improved narrow-screen layout for the homepage search field and reading-desk tabs, toolbar controls, and metadata wrapping.
+- Prepared `.github/workflows/refresh-publication-preview.yml` for manual dispatch only. It has read-only repository permissions and uploads an expiring artifact; it has no push, schedule, or deployment trigger. It remains local and unactivated.
 
-## Tests and checks performed
-- `python -m unittest aggregator.test_core -v`: 13 tests pass, including completed-week boundaries, per-section 3–5 selection capacity, distinct-source diversity, literature fallback, reserve disjointness, rotation tie-breaks, and undated-update rejection.
+## Evidence-based limitations
+- The literature gap is a source/classification limitation, not a selector failure. DIAGRAM currently exposes a latest issue pointer without item-level dates/classification. Jacket2 has no current-week items and ambiguous form labels. Tolka's broad categories are not sufficient for classifying its mixed entries. Poetry Foundation's daily feed can republish older works and remains disabled under the supplied register notes.
+- Interlude Docs has a stable archive index but its available metadata does not separate eligible written work from primarily visual/time-based material; it remains disabled in live ingestion.
+- Access remains `unknown` unless item-level publisher metadata verifies a status. No paywall, free-access, or availability claims are inferred from a source-level label.
+- The system stores bounded publisher metadata and links, not full articles or creative works. It does not bypass paywalls, consent gates, anti-bot controls, or robots restrictions.
+
+## Tests and local validation
+- `python -m unittest aggregator.test_core -v`: 15 tests cover selection windows, section/source diversity, literature fallback, category conflicts/exclusions, stable source-scope signatures, reserve disjointness, and date handling.
 - `python -m compileall -q aggregator`: passed.
-- `node --check reading.js`: passed.
-- Static UI/data contract assertions: passed (83 unique records, all publisher URLs are HTTP(S), selected/reserve IDs resolve and are disjoint, correct Paris Monday ID, five enabled sources, Interlude disabled, frontend JSON paths and homepage link present).
-- `python -m aggregator.validate_sources`: latest live fetch/parse evidence pass succeeded for five enabled sources plus the disabled Interlude Docs prototype index; robots permission, final URLs, parse results, item counts, latest valid dates, metadata counts, access unknown and sample titles recorded.
-- `python -m aggregator.run`: generated the first normalized local data set and corrected Monday edition. Edition selected IDs resolve to records; no dangling selected IDs.
-- Public Pages API had previously returned unauthenticated 404 for settings; repository metadata indicated Pages enabled but deployment details remain unconfirmed. Remote `git ls-remote --heads origin` exposed only `main`; no feature branch has been pushed. No `.github` workflow files exist in the local checkout and no workflow was activated.
+- `node --check publication-state.js`, `node --check publication-home.js`, and `node --check reading.js`: passed.
+- `node publication-state.test.js`: browser-state unit tests passed.
+- `browser-smoke.html` in headless Chrome: passed nine checks — 10 homepage edition slots with semantic lists; shared read state; hide/replace and reserve behavior; undo; 244-item full-feed rendering with retained read state; mobile homepage width; mobile control bounds; mobile reading-desk width; and reset.
+- The local edition/data contract was verified: selected IDs resolve, per-section reserves are separate, the edition key is Europe/Paris Monday `2026-12-28`, and 244 item records are present.
+- GitHub Actions YAML parsed successfully with PyYAML; the manual-only trigger, read-only contents permission, artifact-only output, and absence of deployment actions were checked locally. The workflow has not been pushed, manually dispatched, or otherwise activated.
 
-## Publication status
-- Implemented locally on `feature/publication-aggregator` only.
-- No remote push, merge, Pages deployment, or scheduled workflow has been performed.
-- Five sources are enabled for the local prototype; Interlude Docs remains disabled. The other supplied candidates remain disabled/unverified.
-- The existing homepage and project have not been deployed or represented as production-ready.
+## Preview
+From the repository root, run `python -m http.server 8765 --bind 127.0.0.1`, then open:
+- `http://127.0.0.1:8765/` — homepage reading corner.
+- `http://127.0.0.1:8765/reading.html` — full reading desk.
+- `http://127.0.0.1:8765/browser-smoke.html` — local browser smoke test (clears aggregator state for this preview origin).
 
-## Known limitations and decisions
-- NLR Sidecar feed has dates/titles/categories but no parsed author field in the feed items; metadata count is zero authors. This is recorded, not inferred from title text.
-- Tolka's live feed was rechecked with robots-permitted fetch: 10 items, categories only `Featured`/`read-online`, and no current-week item (latest 2026-12-18). Three explicit “An Interview with…” titles are classified as culture, but the seven other mixed-form titles remain unclassified. The feed adapter is working; current-week supply and item-level genre evidence are both gaps.
-- DIAGRAM's latest issue pointer (`26.3`) was fetched via its configured issue adapter. Its issue page showed no `time`/`datetime`/`datePublished` metadata and only a masthead link in the available anchor metadata. It remains one undated, unclassified issue pointer; individual dated works are not supplied by the current adapter.
-- Interlude Docs is not eligible for live ingestion until source metadata supports the written-work boundary.
-- Access is unknown for all current entries; no paywall or free-access claim is made.
-- The UI has passed source/syntax checks but has not yet been exercised in a browser or across screen-reader/browser combinations.
-- No deployment automation. Confirm Pages source, preview approach, workflow permissions and rollback path before any remote publishing.
+## Publication and automation safety
+- No remote push, merge, deployment, or workflow dispatch has been performed.
+- Do not push or merge this branch, enable a schedule, or deploy Pages without a separate review of repository/Pages configuration and the workflow's effects.
+- The manual workflow packages a review artifact only; it does not commit data back to the repository or deploy the site.
 
-## Phase-2 next specific tasks
-1. Add verified `planned` sources in feed/index batches; leave `inactive`, `deferred_other_works`, and unverified `discovery_required` entries disabled. Keep endpoint evidence and explicit item classifications.
-2. Upgrade `reading.js` to per-section slot replacements and shared versioned state; add home sections and mark-on-open behavior without altering existing site interactions.
-3. Recompute local metadata/edition after UI integration and test desktop/mobile, missing/bad/stale data, read/hide/undo/reset and existing homepage controls if browser automation is available.
-4. Prepare and locally validate, but do not activate, a no-deployment GitHub Actions workflow. Verify Pages/remote safety only as far as public access permits.
-
-## Resume instructions for another coding agent
-1. Work only in `C:\Users\Epitech\Documents\Coding\homepage-live` on `feature/publication-aggregator`.
-2. Read this checkpoint, then run `C:\Program Files\Git\cmd\git.exe status --short --branch` and `... git log -3 --oneline`; do not reset or overwrite unrelated work.
-3. Preserve baseline `4b12a413c7743e3241d5223f2b192182fa4c75eb`; do not push to `main`, merge, deploy or activate automation.
-4. Update this checkpoint after every coherent tested milestone, then make a small commit.
-5. Treat original handoff/source register as requirements/research; live-test every enabled endpoint and separate implemented, tested and speculative behavior.
+## Next work
+1. Continue live-checking eligible planned candidates in bounded batches, leaving discovery-required, inactive, and deferred-other-works sources disabled.
+2. Revisit the Literature gap only when a source provides dated, item-level evidence that supports a safe classification; do not fill the slot by inference.
+3. Keep the source evidence, edition/data, homepage, and desk in sync, and update this checkpoint after the next tested milestone.

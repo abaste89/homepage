@@ -1,3 +1,32 @@
+# Homepage and publication preview
+
+## Publication reading feature (phase 2, local branch)
+
+The homepage now includes a compact Politics / Culture / Literature edition above the existing site links. The linked reading desk shares read marks and edition-scoped hide/replace/undo/reset state in this browser. It stores publisher metadata and links only; it does not copy full articles, images, or creative works.
+
+Current local data: 16 enabled source adapters (11 additional live-verified planned candidates plus the five original prototype sources), 244 metadata records, and edition `2026-12-28`. The edition has 4 Politics and 4 Culture entries, but only 2 Literature entries: the permitted 28-day fallback still finds only Granta and The Baffler. No third item is invented. All 65 source-register entries retain their original states (58 planned, 5 discovery-required, 1 inactive, 1 deferred-other-works); the operational configuration is separate from that register.
+
+From the repository root, Python 3.10+ and Node.js are sufficient for the local checks:
+
+```sh
+python -m unittest aggregator.test_core -v
+python -m compileall -q aggregator
+node --check publication-state.js
+node --check publication-home.js
+node --check reading.js
+node publication-state.test.js
+python -m aggregator.run
+python -m http.server 8765 --bind 127.0.0.1
+```
+
+Open `http://127.0.0.1:8765/` for the homepage, `http://127.0.0.1:8765/reading.html` for the desk, and `http://127.0.0.1:8765/browser-smoke.html` for same-origin desktop/mobile and cross-page interaction checks. The smoke page clears this feature's browser-local state for the local preview origin; it does not change repository data. `python -m aggregator.validate_sources` performs live requests to currently enabled/prototype sources; `--all-planned` checks all eligible planned candidates but does not enable any source. Both honor the configured robots rules and use bounded fetches.
+
+`.github/workflows/refresh-publication-preview.yml` is a prepared, manual-dispatch-only workflow. It uses read-only repository permissions and uploads a short-lived review artifact; there are no push/schedule/deploy triggers and no repository writes. The workflow is local to this branch and has not been pushed or activated. Do not push, merge, deploy, or enable it without an explicit safety review.
+
+See [`aggregator/README.md`](aggregator/README.md) for ingestion, source, edition, and safety details. The existing homepage editor notes follow.
+
+---
+
 In order to make edits to the contents of the homepage, the search bar function, and the advanced search function:
 
 1. Ensure the most recent version of sites.js is in this folder (the simplest thing to do is to download the live version of the file from github).
