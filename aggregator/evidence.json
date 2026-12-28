@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T11:56:30Z",
+  "checked_at": "2026-12-28T12:05:37Z",
   "selection": "explicit IDs",
   "results": [
     {
@@ -653,6 +653,42 @@
       ]
     },
     {
+      "id": "bomb",
+      "name": "BOMB (painting)",
+      "adapter": "listing",
+      "register_state": "discovery_required",
+      "enabled": false,
+      "checked_at": "2026-12-28T12:05:37Z",
+      "permitted_sections": [
+        "culture"
+      ],
+      "checks": [
+        {
+          "url": "https://bombmagazine.org/discipline/painting/",
+          "final_url": "https://bombmagazine.org/discipline/painting/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "valid response but no eligible items",
+          "items": 0,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 0,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {},
+            "kind_counts": {},
+            "access_counts": {}
+          },
+          "sample_items": []
+        }
+      ]
+    },
+    {
       "id": "brooklyn-rail",
       "name": "The Brooklyn Rail",
       "adapter": "listing",
@@ -733,7 +769,7 @@
       "adapter": "rss",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T11:56:30Z",
+      "checked_at": "2026-12-28T12:05:37Z",
       "permitted_sections": [
         "culture"
       ],
@@ -746,42 +782,24 @@
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
           "parse": "ok",
-          "items": 3,
+          "items": 1,
           "latest_date": "undated",
           "metadata": {
-            "titles": 3,
+            "titles": 1,
             "authors": 0,
             "dated": 0,
-            "classified": 3,
+            "classified": 1,
             "with_publisher_categories": 0,
             "publisher_category_counts": {},
             "section_counts": {
-              "culture": 3
+              "culture": 1
             },
             "kind_counts": {},
             "access_counts": {
-              "unknown": 3
+              "unknown": 1
             }
           },
           "sample_items": [
-            {
-              "title": "“Book Launch / “On a Wire above the Abyss: Walking the Tightrope through the Rise and Fall of Nazism,” with Yuliya Komska and Michael Lobel”",
-              "url": "http://www.cabinetmagazine.org/events/komska_lobel_on_a_wire_above_the_abyss.php",
-              "published_at": null,
-              "author": null,
-              "publisher_categories": [],
-              "section": "culture",
-              "kind": null
-            },
-            {
-              "title": "“Semi-Participatory Fundraiser / “The Book Handling Agency ❤️ Cabinet!,” with Jeff Dolven, Merve Emre, Hal Foster, Heidi Julavits, and others”",
-              "url": "http://www.cabinetmagazine.org/events/dolven_emre_foster_julavits.php",
-              "published_at": null,
-              "author": null,
-              "publisher_categories": [],
-              "section": "culture",
-              "kind": null
-            },
             {
               "title": "“Falling Out of the World” by George Prochnik",
               "url": "http://www.cabinetmagazine.org/issues/72/prochnik.php",
@@ -2201,44 +2219,133 @@
     {
       "id": "e-flux",
       "name": "e-flux Journal",
-      "adapter": "rss",
+      "adapter": "listing",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T11:56:30Z",
+      "checked_at": "2026-12-28T12:05:37Z",
       "permitted_sections": [
         "culture"
       ],
       "checks": [
         {
-          "url": "https://www.e-flux.com/journal/rss",
-          "final_url": "https://www.e-flux.com/journal/rss",
-          "result": "error",
-          "error": "HTTP 404",
-          "robots": "not confirmed; see error",
-          "access": "unknown"
-        },
-        {
-          "url": "https://www.e-flux.com/feed.xml",
-          "final_url": "https://www.e-flux.com/feed.xml",
+          "url": "https://www.e-flux.com/journal",
+          "final_url": "https://www.e-flux.com/journal",
           "result": "ok",
           "error": null,
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
-          "parse": "valid response but no eligible items",
-          "items": 0,
-          "latest_date": "undated",
+          "followups": [
+            {
+              "url": "https://www.e-flux.com/journal/167/6776965/editorial",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.e-flux.com/journal/167/6776956/after-the-next-token",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.e-flux.com/journal/167/6776963/parallel-acts-part-2-zoe-leonard",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.e-flux.com/journal/167/6776955/organizing-for-revolution",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.e-flux.com/journal/167/6776957/somewhere-between-buffalo-and-big-flame-a-forgotten-conference",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.e-flux.com/journal/167/6776959/the-angelic-agentic-dimension-prolegomena-to-a-twenty-first-century-theory-of-subjectivity",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.e-flux.com/journal/167/6776961/reoriginating-our-unreality",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.e-flux.com/journal/167/6776953/manifesto-for-a-new-humanism-part-2-the-culture-of-projection",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.e-flux.com/journal/167/6776952/the-dead-and-the-commons",
+              "result": "ok",
+              "detail": "article metadata"
+            }
+          ],
+          "parse": "ok",
+          "items": 9,
+          "latest_date": "2026-11-10T00:00:00Z",
           "metadata": {
-            "titles": 0,
-            "authors": 0,
-            "dated": 0,
-            "classified": 0,
+            "titles": 9,
+            "authors": 9,
+            "dated": 9,
+            "classified": 9,
             "with_publisher_categories": 0,
             "publisher_category_counts": {},
-            "section_counts": {},
+            "section_counts": {
+              "culture": 9
+            },
             "kind_counts": {},
-            "access_counts": {}
+            "access_counts": {
+              "free": 9
+            }
           },
-          "sample_items": []
+          "sample_items": [
+            {
+              "title": "Editorial",
+              "url": "https://www.e-flux.com/journal/167/6776965/editorial",
+              "published_at": "2026-11-10T00:00:00Z",
+              "author": "Editors",
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "After the Next Token",
+              "url": "https://www.e-flux.com/journal/167/6776956/after-the-next-token",
+              "published_at": "2026-11-10T00:00:00Z",
+              "author": "Metahaven, Giulia Colletti",
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Parallel Acts, Part 2: Zoe Leonard",
+              "url": "https://www.e-flux.com/journal/167/6776963/parallel-acts-part-2-zoe-leonard",
+              "published_at": "2026-11-10T00:00:00Z",
+              "author": "Stanley Wolukau-Wanambwa",
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Organizing for Revolution",
+              "url": "https://www.e-flux.com/journal/167/6776955/organizing-for-revolution",
+              "published_at": "2026-11-10T00:00:00Z",
+              "author": "Gianni Safri, Franco Caprotti",
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Somewhere Between Buffalo and Big Flame: A Forgotten Conference",
+              "url": "https://www.e-flux.com/journal/167/6776957/somewhere-between-buffalo-and-big-flame-a-forgotten-conference",
+              "published_at": "2026-11-10T00:00:00Z",
+              "author": "Dante Philp",
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            }
+          ]
         }
       ]
     },
@@ -2248,7 +2355,11 @@
       "adapter": "listing",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T12:05:37Z",
+      "permitted_sections": [
+        "culture",
+        "literature"
+      ],
       "checks": [
         {
           "url": "https://emergencemagazine.org/",
@@ -2257,61 +2368,70 @@
           "error": null,
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
+          "followups": [
+            {
+              "url": "https://emergencemagazine.org/essay/grief/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://emergencemagazine.org/essay/serotiny-seeds-and-seasons-of-delay/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://emergencemagazine.org/essay/seeds-and-our-coevolved-psyches/",
+              "result": "ok",
+              "detail": "article metadata"
+            }
+          ],
           "parse": "ok",
-          "items": 18,
-          "latest_date": "undated",
+          "items": 3,
+          "latest_date": "2026-12-17T14:04:20Z",
           "metadata": {
-            "titles": 18,
-            "authors": 0,
-            "dated": 0,
-            "classified": 0,
-            "with_publisher_categories": 0
+            "titles": 3,
+            "authors": 3,
+            "dated": 3,
+            "classified": 3,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {
+              "culture": 3
+            },
+            "kind_counts": {
+              "essay": 3
+            },
+            "access_counts": {
+              "unknown": 3
+            }
           },
           "sample_items": [
             {
-              "title": "Engage",
-              "url": "https://emergencemagazine.org/engage/",
-              "published_at": null,
-              "author": null,
-              "publisher_categories": [],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "Print",
-              "url": "https://emergencemagazine.org/print/",
-              "published_at": null,
-              "author": null,
-              "publisher_categories": [],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "Podcast",
-              "url": "https://emergencemagazine.org/podcast/",
-              "published_at": null,
-              "author": null,
-              "publisher_categories": [],
-              "section": null,
-              "kind": null
-            },
-            {
               "title": "Grief",
               "url": "https://emergencemagazine.org/essay/grief/",
-              "published_at": null,
-              "author": null,
+              "published_at": "2026-12-17T14:04:20Z",
+              "author": "by Bonnie Nadzam",
               "publisher_categories": [],
-              "section": null,
-              "kind": null
+              "section": "culture",
+              "kind": "essay"
             },
             {
               "title": "Serotiny, Seeds, and Seasons of Delay",
               "url": "https://emergencemagazine.org/essay/serotiny-seeds-and-seasons-of-delay/",
-              "published_at": null,
-              "author": null,
+              "published_at": "2026-12-03T14:12:52Z",
+              "author": "by Sophie Strand",
               "publisher_categories": [],
-              "section": null,
-              "kind": null
+              "section": "culture",
+              "kind": "essay"
+            },
+            {
+              "title": "Seeds and Our Coevolved Psyches",
+              "url": "https://emergencemagazine.org/essay/seeds-and-our-coevolved-psyches/",
+              "published_at": "2026-11-05T14:48:58Z",
+              "author": "by Yuvan Aves",
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": "essay"
             }
           ]
         }
@@ -2905,72 +3025,90 @@
     {
       "id": "grey-room",
       "name": "Grey Room",
-      "adapter": "listing",
+      "adapter": "issue_contents",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T12:05:37Z",
+      "permitted_sections": [
+        "culture"
+      ],
       "checks": [
         {
-          "url": "https://greyroom.org/",
-          "final_url": "https://greyroom.org/",
+          "url": "https://greyroom.org/issues/",
+          "final_url": "https://greyroom.org/issues/",
           "result": "ok",
           "error": null,
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
+          "followups": [
+            {
+              "url": "https://greyroom.org/issues/105/",
+              "result": "ok",
+              "detail": "issue table of contents"
+            }
+          ],
           "parse": "ok",
-          "items": 20,
+          "items": 6,
           "latest_date": "undated",
           "metadata": {
-            "titles": 20,
+            "titles": 6,
             "authors": 0,
             "dated": 0,
-            "classified": 0,
-            "with_publisher_categories": 0
+            "classified": 6,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {
+              "culture": 6
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 6
+            }
           },
           "sample_items": [
             {
-              "title": "Architecture",
-              "url": "https://greyroom.org/filed-under/architecture",
+              "title": "Artificial Life and the Living Dead: Pierre Huyghe’s Ecological Aesthetics and the Becoming Environmental of Computation Full Article",
+              "url": "https://greyroom.org/issues/105/291/artificial-life-and-the-living-dead-pierre-huyghes-ecological-aesthetics-and-the-becoming-environmental-of-computation",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "Art",
-              "url": "https://greyroom.org/filed-under/art",
+              "title": "Undoing Art Brut: An Introduction Abstract",
+              "url": "https://greyroom.org/issues/105/292/undoing-art-brut-an-introduction",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "Media",
-              "url": "https://greyroom.org/filed-under/media",
+              "title": "Exhibiting Therapeutic Work: Art, Psychiatry, and the Project of Disalienation Full Article",
+              "url": "https://greyroom.org/issues/105/293/exhibiting-therapeutic-work-art-psychiatry-and-the-project-of-disalienation",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "Politics",
-              "url": "https://greyroom.org/filed-under/politics",
+              "title": "Human Beings Like You Abstract",
+              "url": "https://greyroom.org/issues/105/294/human-beings-like-you",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "Issues",
-              "url": "https://greyroom.org/issues/",
+              "title": "Institutional Psychotherapy and Art Brut: Appropriations, Consent, and Restitutions to Come Abstract",
+              "url": "https://greyroom.org/issues/105/295/institutional-psychotherapy-and-art-brut-appropriations-consent-and-restitutions-to-come",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             }
           ]
@@ -3210,6 +3348,135 @@
               "author": "Alexandra Bradbury, Dan DiMaggio",
               "publisher_categories": [],
               "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "larb",
+      "name": "Los Angeles Review of Books",
+      "adapter": "listing",
+      "register_state": "discovery_required",
+      "enabled": false,
+      "checked_at": "2026-12-28T12:05:37Z",
+      "permitted_sections": [
+        "culture",
+        "literature"
+      ],
+      "checks": [
+        {
+          "url": "https://lareviewofbooks.org/",
+          "final_url": "https://lareviewofbooks.org/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "followups": [
+            {
+              "url": "https://lareviewofbooks.org/article/islamic-futurisms-speculative-fiction-gaza-rohingya-baghdad-uyghur/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://lareviewofbooks.org/article/lucas-museum-narrative-art-cranach-judgment-solomon-painting/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://lareviewofbooks.org/article/lucas-museum-narrative-art-star-wars-qr-codes/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://lareviewofbooks.org/article/thorlak-patron-saint-autism-consecrated-iceland-beiter-shadows/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://lareviewofbooks.org/article/music-against-the-night-yiyun-li-pianists-novel/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://lareviewofbooks.org/article/images-unrest-documentary-film-political-violence-lubecker-rugo/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://lareviewofbooks.org/article/ghassan-kanafani-palestine-mahmoud-darwish-fady-joudah/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://lareviewofbooks.org/article/death-industry-mortuary-programs-women-andie-eisen-quarterly/",
+              "result": "ok",
+              "detail": "article metadata"
+            }
+          ],
+          "parse": "ok",
+          "items": 25,
+          "latest_date": "2026-12-27T13:30:00Z",
+          "metadata": {
+            "titles": 25,
+            "authors": 0,
+            "dated": 8,
+            "classified": 25,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {
+              "culture": 25
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 25
+            }
+          },
+          "sample_items": [
+            {
+              "title": "Islamic Futurisms",
+              "url": "https://lareviewofbooks.org/article/islamic-futurisms-speculative-fiction-gaza-rohingya-baghdad-uyghur/",
+              "published_at": "2026-12-27T13:30:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Narrative and Allegory at the Lucas Museum",
+              "url": "https://lareviewofbooks.org/article/lucas-museum-narrative-art-cranach-judgment-solomon-painting/",
+              "published_at": "2026-12-26T16:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "The Sinking Raft of Understanding",
+              "url": "https://lareviewofbooks.org/article/lucas-museum-narrative-art-star-wars-qr-codes/",
+              "published_at": "2026-12-26T13:30:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Sweeter Are Your Utterances",
+              "url": "https://lareviewofbooks.org/article/thorlak-patron-saint-autism-consecrated-iceland-beiter-shadows/",
+              "published_at": "2026-12-23T13:30:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Near to God and Doomed to Fail",
+              "url": "https://lareviewofbooks.org/article/music-against-the-night-yiyun-li-pianists-novel/",
+              "published_at": "2026-12-22T16:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": "culture",
               "kind": null
             }
           ]
@@ -4006,74 +4273,152 @@
     {
       "id": "poetry-foundation",
       "name": "Poetry Foundation / Poetry magazine",
-      "adapter": "rss",
+      "adapter": "issue_contents",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:26:41Z",
+      "checked_at": "2026-12-28T12:05:37Z",
+      "permitted_sections": [
+        "literature"
+      ],
       "checks": [
         {
-          "url": "https://www.poetryfoundation.org/rss/poemoftheday",
-          "final_url": "https://www.poetryfoundation.org/rss/poemoftheday",
+          "url": "https://www.poetryfoundation.org/poetrymagazine",
+          "final_url": "https://www.poetryfoundation.org/poetrymagazine",
           "result": "ok",
           "error": null,
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
+          "followups": [
+            {
+              "url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+              "result": "ok",
+              "detail": "issue table of contents"
+            },
+            {
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836953/fantasy",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836957/aubade-1",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836963/pear-noir",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836955/the-jazz-at-metropolitan",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836959/aubade-2",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836961/aubade-5",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836967/que-molt",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836971/sempre",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836975/tu",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836969/so-much",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836973/always",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836977/you",
+              "result": "ok",
+              "detail": "article metadata"
+            }
+          ],
           "parse": "ok",
-          "items": 30,
-          "latest_date": "2026-12-28T06:00:00Z",
+          "items": 35,
+          "latest_date": "undated",
           "metadata": {
-            "titles": 30,
+            "titles": 35,
             "authors": 0,
-            "dated": 30,
-            "classified": 0,
+            "dated": 0,
+            "classified": 35,
             "with_publisher_categories": 0,
             "publisher_category_counts": {},
-            "section_counts": {}
+            "section_counts": {
+              "literature": 35
+            },
+            "kind_counts": {
+              "poetry": 35
+            },
+            "access_counts": {
+              "unknown": 35
+            }
           },
           "sample_items": [
             {
-              "title": "[Let Us Gather in a Flourishing Way] by Juan Felipe Herrera",
-              "url": "https://www.poetryfoundation.org/poems/52283/let-us-gather-in-a-flourishing-way",
-              "published_at": "2026-12-28T06:00:00Z",
+              "title": "Fantasy",
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836953/fantasy",
+              "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "literature",
               "kind": "poetry"
             },
             {
-              "title": "Sabbath, Cumloden Deer Park by G.C. Waldrep",
-              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1837019/sabbath-cumloden-deer-park",
-              "published_at": "2026-12-27T06:00:00Z",
+              "title": "Aubade 1",
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836957/aubade-1",
+              "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "literature",
               "kind": "poetry"
             },
             {
-              "title": "Prayer by Jean Toomer",
-              "url": "https://www.poetryfoundation.org/poems/148497/prayer-5bf301676d2e1",
-              "published_at": "2026-12-26T06:00:00Z",
+              "title": "Pear Noir",
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836963/pear-noir",
+              "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "literature",
               "kind": "poetry"
             },
             {
-              "title": "Christmas, 1970 by Sandra M. Castillo",
-              "url": "https://www.poetryfoundation.org/poems/53741/christmas-1970",
-              "published_at": "2026-12-25T06:00:00Z",
+              "title": "The Jazz at Metropolitan",
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836955/the-jazz-at-metropolitan",
+              "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "literature",
               "kind": "poetry"
             },
             {
-              "title": "Advent by Rae Armantrout",
-              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/52593/advent-56d231303d41f",
-              "published_at": "2026-12-24T06:00:00Z",
+              "title": "Aubade 2",
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836959/aubade-2",
+              "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "literature",
               "kind": "poetry"
             }
           ]
@@ -4583,7 +4928,11 @@
       "adapter": "listing",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T12:05:37Z",
+      "permitted_sections": [
+        "culture",
+        "literature"
+      ],
       "checks": [
         {
           "url": "https://tank.tv/magazine",
@@ -4593,59 +4942,67 @@
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
           "parse": "ok",
-          "items": 63,
+          "items": 32,
           "latest_date": "undated",
           "metadata": {
-            "titles": 63,
+            "titles": 32,
             "authors": 0,
             "dated": 0,
-            "classified": 0,
-            "with_publisher_categories": 0
+            "classified": 32,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {
+              "culture": 32
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 32
+            }
           },
           "sample_items": [
             {
-              "title": "LIVE",
-              "url": "https://tank.tv/",
+              "title": "Hogarth's end",
+              "url": "https://tank.tv/magazine/issue-109/eds-letter/editors-letter",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "Live Archive",
-              "url": "https://tank.tv/channel-guide",
+              "title": "Fjord alive",
+              "url": "https://tank.tv/magazine/issue-109/features/norway-nadia-beard",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "Podcast",
-              "url": "https://tank.tv/podcast",
+              "title": "Recipe for disaster",
+              "url": "https://tank.tv/magazine/issue-109/features/ayesha-a-siddiqi-agrimafia",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "NOW SHOWING",
-              "url": "https://tank.tv/now-showing",
+              "title": "Isle of mind",
+              "url": "https://tank.tv/magazine/issue-109/features/isle-of-wight-nell-whittaker",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "Chantal Akerman Season",
-              "url": "https://tank.tv/now-showing/season-16-chantal-akerman-season",
+              "title": "Soul nights in Guantánamo",
+              "url": "https://tank.tv/magazine/issue-109/features/js-tennant-reports-from-cuba",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             }
           ]
@@ -4733,7 +5090,10 @@
       "adapter": "listing",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T12:05:37Z",
+      "permitted_sections": [
+        "culture"
+      ],
       "checks": [
         {
           "url": "https://www.textezurkunst.de/en/",
@@ -4742,60 +5102,105 @@
           "error": null,
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
+          "followups": [
+            {
+              "url": "https://www.textezurkunst.de/en/articles/gunter-reski-walter-dahn-scharade-mit-postmedialen-momenten/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.textezurkunst.de/en/articles/hans-juergen-hafner-immendorff-kunstpalast-duesseldorf/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.textezurkunst.de/en/articles/alex-bennett-gallery-tour-ill-be-your-mirror-2026/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.textezurkunst.de/en/articles/thari-jungen-akademie-der-bildenden-kuenste-wien-universitaet-wien/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.textezurkunst.de/en/articles/rachel-haidu-transcendence-offer-jeremy-shaw-galerie-neu-berlin-2026/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.textezurkunst.de/en/articles/chris-reitz-cologne-aftermarket-david-zwirner/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://www.textezurkunst.de/en/articles/gee-wesley-terms-exclusion-carpenter-center/",
+              "result": "ok",
+              "detail": "article metadata"
+            }
+          ],
           "parse": "ok",
-          "items": 31,
+          "items": 8,
           "latest_date": "undated",
           "metadata": {
-            "titles": 31,
+            "titles": 8,
             "authors": 0,
             "dated": 0,
-            "classified": 0,
-            "with_publisher_categories": 0
+            "classified": 8,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {
+              "culture": 8
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 8
+            }
           },
           "sample_items": [
             {
-              "title": "English",
-              "url": "https://www.textezurkunst.de/i18n/setlang/?language=en",
+              "title": "SCHARADE MIT POSTMEDIALEN MOMENTEN",
+              "url": "https://www.textezurkunst.de/en/articles/gunter-reski-walter-dahn-scharade-mit-postmedialen-momenten/",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "Deutsch",
-              "url": "https://www.textezurkunst.de/i18n/setlang/?language=de",
+              "title": "AUF PROVINZGRÖSSE GESCHRUMPFT",
+              "url": "https://www.textezurkunst.de/en/articles/hans-juergen-hafner-immendorff-kunstpalast-duesseldorf/",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "Issues",
-              "url": "https://www.textezurkunst.de/en/issues/",
+              "title": "I’LL BE YOUR MIRROR",
+              "url": "https://www.textezurkunst.de/en/articles/alex-bennett-gallery-tour-ill-be-your-mirror-2026/",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "Web Archive",
-              "url": "https://www.textezurkunst.de/en/articles/",
+              "title": "GLOBALISMEN (ANTI-)FASCHISTISCHER KUNST UND KULTURPOLITIK",
+              "url": "https://www.textezurkunst.de/en/articles/thari-jungen-akademie-der-bildenden-kuenste-wien-universitaet-wien/",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
-              "title": "All Artists' Editions …",
-              "url": "https://www.textezurkunst.de/en/artist-editions/",
+              "title": "TRANSCENDENCE ON OFFER",
+              "url": "https://www.textezurkunst.de/en/articles/rachel-haidu-transcendence-offer-jeremy-shaw-galerie-neu-berlin-2026/",
               "published_at": null,
               "author": null,
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             }
           ]
@@ -4972,7 +5377,10 @@
       "adapter": "listing",
       "register_state": "planned",
       "enabled": false,
-      "checked_at": "2026-12-28T10:14:31Z",
+      "checked_at": "2026-12-28T12:05:37Z",
+      "permitted_sections": [
+        "culture"
+      ],
       "checks": [
         {
           "url": "https://tripleampersand.org/",
@@ -4981,60 +5389,100 @@
           "error": null,
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
+          "followups": [
+            {
+              "url": "https://tripleampersand.org/i-am-i-for-a-bastard-rhetoric/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://tripleampersand.org/poetic-agent-foreign-land/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://tripleampersand.org/data-oriented-football/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://tripleampersand.org/my-acid-trip-was-someone-elses-war-on-drugs/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://tripleampersand.org/minor-mathematics-let-them-have-their-riemann/",
+              "result": "ok",
+              "detail": "article metadata"
+            },
+            {
+              "url": "https://tripleampersand.org/why-iranians-moved-from-woman-life-freedom-to-long-live-the-king/",
+              "result": "ok",
+              "detail": "article metadata"
+            }
+          ],
           "parse": "ok",
-          "items": 169,
-          "latest_date": "undated",
+          "items": 25,
+          "latest_date": "2026-12-25T17:19:04Z",
           "metadata": {
-            "titles": 169,
-            "authors": 0,
-            "dated": 0,
-            "classified": 0,
-            "with_publisher_categories": 0
+            "titles": 25,
+            "authors": 6,
+            "dated": 6,
+            "classified": 25,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {
+              "culture": 25
+            },
+            "kind_counts": {},
+            "access_counts": {
+              "unknown": 25
+            }
           },
           "sample_items": [
             {
-              "title": "Books",
-              "url": "https://tripleampersand.org/books",
-              "published_at": null,
-              "author": null,
-              "publisher_categories": [],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "About",
-              "url": "https://tripleampersand.org/about/",
-              "published_at": null,
-              "author": null,
-              "publisher_categories": [],
-              "section": null,
-              "kind": null
-            },
-            {
               "title": "“I am I” for a Bastard Rhetoric",
               "url": "https://tripleampersand.org/i-am-i-for-a-bastard-rhetoric/",
-              "published_at": null,
-              "author": null,
+              "published_at": "2026-12-25T17:19:04Z",
+              "author": "admin",
               "publisher_categories": [],
-              "section": null,
-              "kind": null
-            },
-            {
-              "title": "Michael Templeton",
-              "url": "https://tripleampersand.org/contributers/michael-templeton/",
-              "published_at": null,
-              "author": null,
-              "publisher_categories": [],
-              "section": null,
+              "section": "culture",
               "kind": null
             },
             {
               "title": "A Poetic Agent in a Foreign Land",
               "url": "https://tripleampersand.org/poetic-agent-foreign-land/",
-              "published_at": null,
-              "author": null,
+              "published_at": "2026-12-17T08:07:55Z",
+              "author": "admin",
               "publisher_categories": [],
-              "section": null,
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Data-Oriented Football",
+              "url": "https://tripleampersand.org/data-oriented-football/",
+              "published_at": "2026-12-12T19:00:47Z",
+              "author": "admin",
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "My Acid Trip Was Someone Else’s War on Drugs",
+              "url": "https://tripleampersand.org/my-acid-trip-was-someone-elses-war-on-drugs/",
+              "published_at": "2026-12-05T08:26:48Z",
+              "author": "admin",
+              "publisher_categories": [],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Minor Mathematics: Let them have their Riemann",
+              "url": "https://tripleampersand.org/minor-mathematics-let-them-have-their-riemann/",
+              "published_at": "2026-11-27T14:52:26Z",
+              "author": "admin",
+              "publisher_categories": [],
+              "section": "culture",
               "kind": null
             }
           ]

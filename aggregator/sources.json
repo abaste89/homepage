@@ -634,16 +634,20 @@
       "homepage": "https://www.e-flux.com/journal",
       "default_section": "culture",
       "default_kind": null,
-      "adapter": "rss",
+      "adapter": "listing",
       "feed_urls": [
         "https://www.e-flux.com/journal/rss",
         "https://www.e-flux.com/feed.xml"
       ],
       "listing_url": "https://www.e-flux.com/journal",
-      "listing": {},
-      "enabled": false,
+      "listing": {
+        "include_regex": "^/journal/\\d+/\\d+/[^/ ]+ ",
+        "title_selector": ".current-issue__content-article-title",
+        "max_items": 20
+      },
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-index-and-robots-verified",
       "notes": "General e-flux feed; retain Journal entries only. If feed scope cannot be reliably filtered, monitor journal listing. No announcements.",
       "permitted_sections": [
         "culture"
@@ -652,7 +656,11 @@
         "original_homepage_id": "eflux",
         "politics_register": false
       },
-      "entry_url_include": "^/journal/\\d+/\\d+/"
+      "entry_url_include": "^/journal/\\d+/\\d+/",
+      "article_metadata": {
+        "max_new_items": 12,
+        "use_access": true
+      }
     },
     {
       "id": "artforum",
@@ -773,15 +781,20 @@
       "id": "tank",
       "name": "Tank",
       "homepage": "https://tank.tv/magazine",
-      "default_section": null,
+      "default_section": "culture",
       "default_kind": null,
       "adapter": "listing",
       "feed_urls": [],
       "listing_url": "https://tank.tv/magazine",
-      "listing": {},
-      "enabled": false,
+      "listing": {
+        "include_regex": "^/magazine/issue-\\d+/(?!front/|film/|audio/|video/|sponsors?/)[^ ]+ ",
+        "title_selector": ".link__title",
+        "anchor_selector": ".ResponsiveArticle",
+        "max_items": 32
+      },
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-index-and-robots-verified",
       "notes": "Current issue number; capture eligible written content where available, exclude video-only and shop.",
       "permitted_sections": [
         "culture",
@@ -796,12 +809,16 @@
       "id": "bomb",
       "name": "BOMB (painting)",
       "homepage": "https://bombmagazine.org/discipline/painting",
-      "default_section": null,
+      "default_section": "culture",
       "default_kind": null,
       "adapter": "listing",
       "feed_urls": [],
-      "listing_url": "https://bombmagazine.org/discipline/painting",
-      "listing": {},
+      "listing_url": "https://bombmagazine.org/discipline/painting/",
+      "listing": {
+        "include_regex": "^/articles/\\d{4}/\\d{2}/\\d{2}/[^/ ]+/? ",
+        "scope_selector": "main",
+        "max_items": 20
+      },
       "enabled": false,
       "register_state": "discovery_required",
       "verification": "unverified",
@@ -812,21 +829,30 @@
       "provenance": {
         "original_homepage_id": "bomb-painting",
         "politics_register": false
+      },
+      "article_metadata": {
+        "max_new_items": 5,
+        "use_access": false
       }
     },
     {
       "id": "grey-room",
       "name": "Grey Room",
       "homepage": "https://greyroom.org/",
-      "default_section": null,
+      "default_section": "culture",
       "default_kind": null,
-      "adapter": "listing",
+      "adapter": "issue_contents",
       "feed_urls": [],
-      "listing_url": "https://greyroom.org/",
-      "listing": {},
-      "enabled": false,
+      "listing_url": "https://greyroom.org/issues/",
+      "listing": {
+        "include_regex": "^/issues/\\d+/\\d+/[^/ ]+/? ",
+        "title_selector": ".title",
+        "max_items": 24,
+        "skip_title_selector": ".type"
+      },
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-index-and-robots-verified",
       "notes": "Monitor issues and contents; subscription access varies.",
       "permitted_sections": [
         "culture"
@@ -834,6 +860,9 @@
       "provenance": {
         "original_homepage_id": "grey-room",
         "politics_register": false
+      },
+      "issue": {
+        "path_regex": "/issues/(\\d+)/?"
       }
     },
     {
@@ -863,15 +892,19 @@
       "id": "texte-zur-kunst",
       "name": "Texte zur Kunst",
       "homepage": "https://www.textezurkunst.de/en/",
-      "default_section": null,
+      "default_section": "culture",
       "default_kind": null,
       "adapter": "listing",
       "feed_urls": [],
       "listing_url": "https://www.textezurkunst.de/en/",
-      "listing": {},
-      "enabled": false,
+      "listing": {
+        "include_regex": "^/en/articles/[^/ ]+/? ",
+        "skip_title_selector": ".subtitle",
+        "max_items": 22
+      },
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-index-and-robots-verified",
       "notes": "English web archive initially; current issue also available. Avoid duplicate German translations.",
       "permitted_sections": [
         "culture"
@@ -879,6 +912,10 @@
       "provenance": {
         "original_homepage_id": "texte-zur-kunst",
         "politics_register": false
+      },
+      "article_metadata": {
+        "max_new_items": 7,
+        "use_access": false
       }
     },
     {
@@ -906,21 +943,26 @@
       },
       "allowed_hosts": [
         "https://cabinetmagazine.org/"
-      ]
+      ],
+      "entry_url_include": "^/(?:issues/\\d+/|kiosk/)[^/]+\\.php$"
     },
     {
       "id": "triple-ampersand",
       "name": "&&&",
       "homepage": "https://tripleampersand.org/",
-      "default_section": null,
+      "default_section": "culture",
       "default_kind": null,
       "adapter": "listing",
       "feed_urls": [],
       "listing_url": "https://tripleampersand.org/",
-      "listing": {},
-      "enabled": false,
+      "listing": {
+        "include_regex": "^/(?!about[ /]|books[ /]|contributers[ /]|category[ /]|tag[ /]|page[ /]|contact[ /]|donate[ /]|subscribe[ /]|shop[ /]|privacy-policy[ /])[^/ ]+/? ",
+        "scope_selector": "h2",
+        "max_items": 25
+      },
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-index-and-robots-verified",
       "notes": "RSS autodiscovery first; listing fallback.",
       "permitted_sections": [
         "culture"
@@ -928,6 +970,10 @@
       "provenance": {
         "original_homepage_id": "tripleampersand",
         "politics_register": false
+      },
+      "article_metadata": {
+        "max_new_items": 6,
+        "use_access": false
       }
     },
     {
@@ -1047,15 +1093,18 @@
       "id": "larb",
       "name": "Los Angeles Review of Books",
       "homepage": "https://lareviewofbooks.org/",
-      "default_section": null,
+      "default_section": "culture",
       "default_kind": null,
       "adapter": "listing",
       "feed_urls": [],
       "listing_url": "https://lareviewofbooks.org/",
-      "listing": {},
-      "enabled": false,
+      "listing": {
+        "include_regex": "^/article/[^/ ]+/? ",
+        "max_items": 25
+      },
+      "enabled": true,
       "register_state": "discovery_required",
-      "verification": "unverified",
+      "verification": "live-index-and-robots-verified",
       "notes": "Discover written editorial listing; research environment could not fetch; do not use Radio Hour podcast feed.",
       "permitted_sections": [
         "culture",
@@ -1064,6 +1113,10 @@
       "provenance": {
         "original_homepage_id": "lareviewofbooks",
         "politics_register": false
+      },
+      "article_metadata": {
+        "max_new_items": 8,
+        "use_access": false
       }
     },
     {
@@ -1412,17 +1465,20 @@
       "id": "poetry-foundation",
       "name": "Poetry Foundation / Poetry magazine",
       "homepage": "https://www.poetryfoundation.org/poetrymagazine",
-      "default_section": null,
+      "default_section": "literature",
       "default_kind": "poetry",
-      "adapter": "rss",
+      "adapter": "issue_contents",
       "feed_urls": [
         "https://www.poetryfoundation.org/rss/poemoftheday"
       ],
       "listing_url": "https://www.poetryfoundation.org/poetrymagazine",
-      "listing": {},
-      "enabled": false,
+      "listing": {
+        "include_regex": "^/poetrymagazine/poems/\\d+/[^/ ]+/? ",
+        "max_items": 35
+      },
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-index-and-robots-verified",
       "notes": "Monitor magazine issues by month and contents. Optional daily poem feed disabled by default because it may republish old works.",
       "permitted_sections": [
         "literature"
@@ -1430,6 +1486,13 @@
       "provenance": {
         "original_homepage_id": "poetry-foundation",
         "politics_register": false
+      },
+      "issue": {
+        "path_regex": "/poetrymagazine/issue/(\\d+)/[^/]+/?"
+      },
+      "article_metadata": {
+        "max_new_items": 12,
+        "use_access": false
       }
     },
     {
@@ -1533,15 +1596,18 @@
       "id": "emergence",
       "name": "Emergence Magazine",
       "homepage": "https://emergencemagazine.org/",
-      "default_section": null,
-      "default_kind": null,
+      "default_section": "culture",
+      "default_kind": "essay",
       "adapter": "listing",
       "feed_urls": [],
       "listing_url": "https://emergencemagazine.org/",
-      "listing": {},
-      "enabled": false,
+      "listing": {
+        "include_regex": "^/essay/[^/ ]+/? ",
+        "max_items": 16
+      },
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
+      "verification": "live-index-and-robots-verified",
       "notes": "Written features/essays and literary works only; podcast or film section out of scope.",
       "permitted_sections": [
         "culture",
@@ -1550,6 +1616,10 @@
       "provenance": {
         "original_homepage_id": "emergence",
         "politics_register": false
+      },
+      "article_metadata": {
+        "max_new_items": 8,
+        "use_access": true
       }
     },
     {

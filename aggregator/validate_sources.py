@@ -8,7 +8,7 @@ from collections import Counter
 import time
 from pathlib import Path
 
-from aggregator.core import _atomic_json, fetch, parse_collection_index, parse_feed, parse_issue_index, parse_listing
+from aggregator.core import _atomic_json, fetch, retrieve_items
 
 root = Path(__file__).parent
 config = json.loads((root / "sources.json").read_text(encoding="utf-8"))
@@ -61,15 +61,9 @@ for source in targets:
         }
         if result.body is not None:
             try:
-                adapter = source.get("adapter")
-                if adapter == "rss":
-                    parsed = parse_feed(result.body, source)
-                elif adapter == "issue_index":
-                    parsed = parse_issue_index(result.body, source)
-                elif adapter == "collection_index":
-                    parsed = parse_collection_index(result.body, source)
-                else:
-                    parsed = parse_listing(result.body, source)
+                parsed, followups = retrieve_items(result, source, checked_at)
+                if followups:
+                    check["followups"] = followups
                 dates = [item.get("published_at") for item in parsed if item.get("published_at")]
                 samples = [{
                     "title": item["title"], "url": item["url"],

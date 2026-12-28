@@ -212,24 +212,61 @@ def allowed_host(url: str, source: dict[str, Any]) -> bool:
     return host in allowed
 
 
+_VOID_TAGS = set("area base br col embed hr img input link meta param source track wbr".split())
+
+
+def _matches_selector(tag: str, attrs: dict[str, str | None], selector: str) -> bool:
+    """Match a tag, .class, #id, or tag.class. Not an arbitrary CSS engine."""
+    if selector.startswith("#"):
+        return attrs.get("id") == selector[1:]
+    name, _, cl = selector.partition(".")
+    return (not name or tag == name) and (not cl or cl in (attrs.get("class") or "").split())
+
+
 class _Links(HTMLParser):
-    def __init__(self) -> None:
+    def __init__(self, rules: dict[str, Any] | None = None) -> None:
         super().__init__(convert_charrefs=True)
+        rules = rules or {}
         self.links: list[tuple[str, str]] = []
         self._href: str | None = None
         self._text: list[str] = []
+        self._stack: list[tuple[str, dict[str, str | None]]] = []
+        self._title = rules.get("title_selector")
+        self._scope = rules.get("scope_selector")
+        self._anchor = rules.get("anchor_selector")
+        self._skip_title = rules.get("skip_title_selector")
+        self._title_depth: int | None = None
+
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
-        if tag.lower() == "a":
-            self._href = dict(attrs).get("href")
+        attrs_map = dict(attrs)
+        if tag not in _VOID_TAGS:
+            self._stack.append((tag, attrs_map))
+        if tag == "a":
+            scoped = not self._scope or any(_matches_selector(t, a, self._scope) for t, a in self._stack)
+            anchor = not self._anchor or _matches_selector(tag, attrs_map, self._anchor)
+            self._href = attrs_map.get("href") if scoped and anchor else None
             self._text = []
+            self._title_depth = None
+        if (self._href is not None and tag not in _VOID_TAGS and self._title and
+                self._title_depth is None and not self._text and _matches_selector(tag, attrs_map, self._title)):
+            self._title_depth = len(self._stack)
+
     def handle_data(self, data: str) -> None:
-        if self._href is not None:
+        if (self._href is not None and (not self._title or self._title_depth is not None) and
+                not (self._skip_title and any(_matches_selector(t, a, self._skip_title) for t, a in self._stack))):
             self._text.append(data)
+
     def handle_endtag(self, tag: str) -> None:
-        if tag.lower() == "a" and self._href is not None:
+        if tag == "a" and self._href is not None:
             self.links.append((self._href, clean_text(" ".join(self._text), 300)))
             self._href = None
-            self._text = []
+            self._title_depth = None
+        for idx in range(len(self._stack) - 1, -1, -1):
+            if self._stack[idx][0] == tag:
+                del self._stack[idx:]
+                if self._title_depth is not None and self._title_depth > len(self._stack):
+                    self._title_depth = None
+                break
 
 
 def _record(source: dict[str, Any], title: str, url: str, fetched_at: str | None, section: str | None = None, kind: str | None = None) -> dict[str, Any]:
@@ -273,18 +310,18 @@ def parse_collection_index(payload: bytes, source: dict[str, Any], fetched_at: s
     return sorted({row["id"]: row for row in rows}.values(), key=lambda row: row["id"])
 
 
-def parse_listing(payload: bytes, source: dict[str, Any], fetched_at: str | None = None) -> list[dict[str, Any]]:
-    """Generic anchor listing adapter, controlled by configured path prefixes."""
-    parser = _Links()
-    parser.feed(payload.decode("utf-8", errors="replace"))
+def parse_listing(payload: bytes, source: dict[str, Any], fetched_at: str | None = None, *, page_url: str | None = None) -> list[dict[str, Any]]:
+    """Generic publisher-owned listing with reviewed title and path selectors."""
     rules = source.get("listing", {})
+    parser = _Links(rules)
+    parser.feed(payload.decode("utf-8", errors="replace"))
     prefix = rules.get("path_prefix", "")
     exclude = tuple(rules.get("exclude_prefixes", []))
     records = []
     for href, title in parser.links:
-        url = canonical_url(urllib.parse.urljoin(source["homepage"], href))
+        url = canonical_url(urllib.parse.urljoin(page_url or source["homepage"], href))
         parts = urllib.parse.urlsplit(url)
-        if not title or title.casefold().strip(" »›→") in {"read more", "continue reading", "learn more", "click here"} or not url or not allowed_host(url, source):
+        if not title or title.casefold().strip(" »›→.") in {"read more", "read on", "continue reading", "learn more", "click here"} or not url or not allowed_host(url, source):
             continue
         if prefix and not parts.path.startswith(prefix):
             continue
@@ -296,9 +333,83 @@ def parse_listing(payload: bytes, source: dict[str, Any], fetched_at: str | None
             continue
         if any(parts.path.startswith(p) for p in exclude) or url == canonical_url(source["homepage"]):
             continue
-        records.append(_record(source, title, url, fetched_at, source.get("default_section")))
-    unique: dict[str, dict[str, Any]] = {r["id"]: r for r in records}
-    return list(unique.values())
+        section, kind = source.get("default_section"), source.get("default_kind")
+        for rule in rules.get("path_rules", []):
+            if re.search(rule["pattern"], parts.path, re.I):
+                section, kind = rule.get("section"), rule.get("kind")
+                break
+        records.append(_record(source, title, url, fetched_at, section, kind))
+    # Preserve publisher order for bounded detail requests and prefer the
+    # first matching headline over later repeated/utility anchors.
+    unique: dict[str, dict[str, Any]] = {}
+    for row in records:
+        unique.setdefault(row["id"], row)
+    limit = max(1, min(int(rules.get("max_items", 200)), 250))
+    return list(unique.values())[:limit]
+
+
+class _ArticleMetadata(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.meta: dict[str, str] = {}
+        self.documents: list[Any] = []
+        self._json: list[str] | None = None
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        a = dict(attrs)
+        if tag == "meta" and (key := a.get("property") or a.get("name") or a.get("itemprop")) and a.get("content"):
+            self.meta.setdefault(key.casefold(), a["content"])
+        if tag == "time" and a.get("itemprop") == "datePublished" and a.get("datetime"):
+            self.meta.setdefault("datepublished", a["datetime"])
+        if tag == "script" and a.get("type") == "application/ld+json":
+            self._json = []
+
+    def handle_data(self, data: str) -> None:
+        if self._json is not None:
+            self._json.append(data)
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "script" and self._json is not None:
+            try:
+                self.documents.append(json.loads("".join(self._json)))
+            except (ValueError, RecursionError):
+                pass
+            self._json = None
+
+
+def parse_article_metadata(payload: bytes) -> dict[str, Any]:
+    """Read only explicit publication metadata (never modified or first-seen dates)."""
+    p = _ArticleMetadata()
+    p.feed(payload.decode("utf-8", errors="replace"))
+    stack = list(p.documents)
+    primary: dict[str, Any] = {}
+    while stack:
+        candidate = stack.pop(0)
+        if isinstance(candidate, list):
+            stack.extend(candidate)
+        if isinstance(candidate, dict):
+            if graph := candidate.get("@graph"):
+                stack.append(graph)
+            types = candidate.get("@type", "")
+            if isinstance(types, str):
+                types = [types]
+            if isinstance(types, list) and any(t in ("Article", "BlogPosting", "NewsArticle", "ScholarlyArticle", "Report", "Review", "Poem") for t in types):
+                primary = candidate
+                break
+    raw_date = p.meta.get("article:published_time") or primary.get("datePublished") or p.meta.get("datepublished") or p.meta.get("citation_publication_date")
+    author = primary.get("author") or p.meta.get("author")
+    if isinstance(author, list):
+        author = ", ".join(clean_text(a.get("name"), 80) for a in author if isinstance(a, dict) and a.get("name"))
+    elif isinstance(author, dict):
+        author = author.get("name")
+    accessible = primary.get("isAccessibleForFree")
+    if isinstance(accessible, str):
+        accessible = {"true": True, "false": False}.get(accessible.lower())
+    return {
+        "published_at": parse_date(raw_date), "author": clean_text(author, 160) or None,
+        "access": "free" if accessible is True else ("restricted" if accessible is False else "unknown"),
+        "headline": clean_text(primary.get("headline") or p.meta.get("citation_title") or p.meta.get("og:title"), 300),
+    }
 
 
 @dataclass
@@ -380,6 +491,64 @@ def fetch(url: str, source: dict[str, Any], cache: dict[str, Any]) -> FetchResul
         return FetchResult("error", url, None, None, None, f"{type(exc).__name__}: {exc}")
 
 
+def retrieve_items(result: FetchResult, source: dict[str, Any], observed: str | None = None,
+                   cached_items: Iterable[dict[str, Any]] = ()) -> tuple[list[dict[str, Any]], list[dict[str, str]]]:
+    """Parse a verified endpoint and perform bounded, robots-honoring follow-ups."""
+    payload = result.body
+    if payload is None:
+        return [], []
+    adapter = source.get("adapter", "rss")
+    followups = []
+    if adapter == "rss":
+        return parse_feed(payload, source, observed), followups
+    if adapter == "issue_index":
+        return parse_issue_index(payload, source, observed), followups
+    if adapter == "collection_index":
+        return parse_collection_index(payload, source, observed), followups
+    if adapter == "issue_contents":
+        parser = _Links()
+        parser.feed(payload.decode("utf-8", errors="replace"))
+        config = source["issue"]
+        candidates = {}
+        for href, _ in parser.links:
+            url = canonical_url(urllib.parse.urljoin(result.final_url, href))
+            match = re.fullmatch(config["path_regex"], urllib.parse.urlsplit(url).path)
+            if match and allowed_host(url, source):
+                candidates[url] = tuple(int(part) for part in match.groups())
+        rows = []
+        for url in sorted(candidates, key=lambda u: (candidates[u], u), reverse=True)[:max(1, min(config.get("count", 1), 2))]:
+            issue = fetch(url, source, {})
+            followups.append({"url": url, "result": issue.status, "detail": issue.error or "issue table of contents"})
+            if issue.body is not None:
+                contents = parse_listing(issue.body, source, observed, page_url=issue.final_url)
+                for row in contents:
+                    row["issue_url"] = issue.final_url
+                rows.extend(contents)
+    else:
+        rows = parse_listing(payload, source, observed, page_url=result.final_url)
+    detail = source.get("article_metadata", {})
+    limit = max(0, min(detail.get("max_new_items", 0), 16))
+    cached = {r["id"]: r for r in cached_items if r.get("source_id") == source["id"] and r.get("metadata_checked")}
+    for row in rows:
+        if old := cached.get(row["id"]):
+            for field in ("published_at", "author", "access", "metadata_checked"):
+                row[field] = old.get(field)
+            if detail.get("use_headline"):
+                row["title"] = old["title"]
+        elif limit:
+            limit -= 1
+            page = fetch(row["url"], source, {})
+            followups.append({"url": row["url"], "result": page.status, "detail": page.error or "article metadata"})
+            if page.body is not None:
+                fields = parse_article_metadata(page.body)
+                if detail.get("use_headline") and fields["headline"]:
+                    row["title"] = fields["headline"]
+                if detail.get("use_access"):
+                    row["access"] = fields["access"]
+                row.update(published_at=fields["published_at"], author=fields["author"], metadata_checked=observed or True)
+    return rows, followups
+
+
 def merge_source(old: list[dict[str, Any]], fresh: list[dict[str, Any]], source_id: str) -> list[dict[str, Any]]:
     by_id = {r["id"]: r for r in old}
     for row in fresh:
@@ -411,6 +580,7 @@ def ingest(config: dict[str, Any], data_dir: Path, now: dt.datetime | None = Non
         source_rows: list[dict[str, Any]] = []
         success: FetchResult | None = None
         errors = []
+        followups = None
         for url in urls:
             if not url:
                 continue
@@ -426,15 +596,7 @@ def ingest(config: dict[str, Any], data_dir: Path, now: dt.datetime | None = Non
                 errors.append(result.error or result.status)
                 continue
             try:
-                adapter = source.get("adapter", "rss")
-                if adapter == "rss":
-                    parsed = parse_feed(result.body, source, observed)
-                elif adapter == "issue_index":
-                    parsed = parse_issue_index(result.body, source, observed)
-                elif adapter == "collection_index":
-                    parsed = parse_collection_index(result.body, source, observed)
-                else:
-                    parsed = parse_listing(result.body, source, observed)
+                parsed, followups = retrieve_items(result, source, observed, existing)
                 if not parsed:
                     errors.append("valid response but no eligible items")
                     continue
@@ -448,6 +610,8 @@ def ingest(config: dict[str, Any], data_dir: Path, now: dt.datetime | None = Non
         if success:
             existing = merge_source(existing, source_rows, source_id)
             statuses[source_id].update({"status": "ok", "checked_at": observed, "error": None, "items": len(source_rows), "verified_url": success.final_url})
+            if followups is not None:
+                statuses[source_id]["followups"] = followups
         else:
             statuses[source_id] = {**statuses.get(source_id, {}), "status": "error", "checked_at": observed, "error": "; ".join(errors) or "no endpoint configured", "items": sum(1 for r in existing if r.get("source_id") == source_id)}
     existing = apply_publication_policy(existing, config.get("sources", []))
@@ -492,7 +656,7 @@ def monday_id(now: dt.datetime) -> str:
 
 def source_scope_signature(sources: Iterable[dict[str, Any]]) -> str:
     """Stable fingerprint for fetch and classification config affecting edition candidates."""
-    fields = ("id", "enabled", "adapter", "feed_urls", "homepage", "listing_url", "listing", "permitted_sections", "default_section", "section_rules", "title_rules", "kind_rules", "exclude_categories", "entry_url_include", "entry_url_exclude")
+    fields = ("id", "enabled", "adapter", "feed_urls", "homepage", "listing_url", "listing", "permitted_sections", "default_section", "section_rules", "title_rules", "kind_rules", "exclude_categories", "entry_url_include", "entry_url_exclude", "issue", "article_metadata")
     normalized = [{field: source.get(field) for field in fields} for source in sources]
     normalized.sort(key=lambda source: str(source.get("id", "")))
     payload = json.dumps(normalized, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")

@@ -389,6 +389,376 @@
       "error": null,
       "items": 26,
       "verified_url": "https://www.thewire.co.uk/home/rss"
+    },
+    "e-flux": {
+      "cache": {
+        "https://www.e-flux.com/journal": {
+          "etag": "\"8n0jcw5b9u7sun\"",
+          "last_modified": null,
+          "checked_at": "2026-12-28T12:08:14Z",
+          "final_url": "https://www.e-flux.com/journal"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T12:08:14Z",
+      "error": null,
+      "items": 9,
+      "verified_url": "https://www.e-flux.com/journal",
+      "followups": [
+        {
+          "url": "https://www.e-flux.com/journal/167/6776965/editorial",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.e-flux.com/journal/167/6776956/after-the-next-token",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.e-flux.com/journal/167/6776963/parallel-acts-part-2-zoe-leonard",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.e-flux.com/journal/167/6776955/organizing-for-revolution",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.e-flux.com/journal/167/6776957/somewhere-between-buffalo-and-big-flame-a-forgotten-conference",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.e-flux.com/journal/167/6776959/the-angelic-agentic-dimension-prolegomena-to-a-twenty-first-century-theory-of-subjectivity",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.e-flux.com/journal/167/6776961/reoriginating-our-unreality",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.e-flux.com/journal/167/6776953/manifesto-for-a-new-humanism-part-2-the-culture-of-projection",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.e-flux.com/journal/167/6776952/the-dead-and-the-commons",
+          "result": "ok",
+          "detail": "article metadata"
+        }
+      ]
+    },
+    "tank": {
+      "cache": {
+        "https://tank.tv/magazine": {
+          "etag": null,
+          "last_modified": null,
+          "checked_at": "2026-12-28T12:08:14Z",
+          "final_url": "https://tank.tv/magazine"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T12:08:14Z",
+      "error": null,
+      "items": 32,
+      "verified_url": "https://tank.tv/magazine",
+      "followups": []
+    },
+    "grey-room": {
+      "cache": {
+        "https://greyroom.org/issues/": {
+          "etag": null,
+          "last_modified": null,
+          "checked_at": "2026-12-28T12:08:14Z",
+          "final_url": "https://greyroom.org/issues/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T12:08:14Z",
+      "error": null,
+      "items": 6,
+      "verified_url": "https://greyroom.org/issues/",
+      "followups": [
+        {
+          "url": "https://greyroom.org/issues/105/",
+          "result": "ok",
+          "detail": "issue table of contents"
+        }
+      ]
+    },
+    "texte-zur-kunst": {
+      "cache": {
+        "https://www.textezurkunst.de/en/": {
+          "etag": null,
+          "last_modified": null,
+          "checked_at": "2026-12-28T12:08:14Z",
+          "final_url": "https://www.textezurkunst.de/en/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T12:08:14Z",
+      "error": null,
+      "items": 8,
+      "verified_url": "https://www.textezurkunst.de/en/",
+      "followups": [
+        {
+          "url": "https://www.textezurkunst.de/en/articles/gunter-reski-walter-dahn-scharade-mit-postmedialen-momenten/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.textezurkunst.de/en/articles/hans-juergen-hafner-immendorff-kunstpalast-duesseldorf/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.textezurkunst.de/en/articles/alex-bennett-gallery-tour-ill-be-your-mirror-2026/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.textezurkunst.de/en/articles/thari-jungen-akademie-der-bildenden-kuenste-wien-universitaet-wien/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.textezurkunst.de/en/articles/rachel-haidu-transcendence-offer-jeremy-shaw-galerie-neu-berlin-2026/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.textezurkunst.de/en/articles/chris-reitz-cologne-aftermarket-david-zwirner/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.textezurkunst.de/en/articles/gee-wesley-terms-exclusion-carpenter-center/",
+          "result": "ok",
+          "detail": "article metadata"
+        }
+      ]
+    },
+    "triple-ampersand": {
+      "cache": {
+        "https://tripleampersand.org/": {
+          "etag": null,
+          "last_modified": null,
+          "checked_at": "2026-12-28T12:08:14Z",
+          "final_url": "https://tripleampersand.org/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T12:08:14Z",
+      "error": null,
+      "items": 25,
+      "verified_url": "https://tripleampersand.org/",
+      "followups": [
+        {
+          "url": "https://tripleampersand.org/i-am-i-for-a-bastard-rhetoric/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://tripleampersand.org/poetic-agent-foreign-land/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://tripleampersand.org/data-oriented-football/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://tripleampersand.org/my-acid-trip-was-someone-elses-war-on-drugs/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://tripleampersand.org/minor-mathematics-let-them-have-their-riemann/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://tripleampersand.org/why-iranians-moved-from-woman-life-freedom-to-long-live-the-king/",
+          "result": "ok",
+          "detail": "article metadata"
+        }
+      ]
+    },
+    "larb": {
+      "cache": {
+        "https://lareviewofbooks.org/": {
+          "etag": null,
+          "last_modified": null,
+          "checked_at": "2026-12-28T12:08:14Z",
+          "final_url": "https://lareviewofbooks.org/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T12:08:14Z",
+      "error": null,
+      "items": 25,
+      "verified_url": "https://lareviewofbooks.org/",
+      "followups": [
+        {
+          "url": "https://lareviewofbooks.org/article/islamic-futurisms-speculative-fiction-gaza-rohingya-baghdad-uyghur/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://lareviewofbooks.org/article/lucas-museum-narrative-art-cranach-judgment-solomon-painting/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://lareviewofbooks.org/article/lucas-museum-narrative-art-star-wars-qr-codes/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://lareviewofbooks.org/article/thorlak-patron-saint-autism-consecrated-iceland-beiter-shadows/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://lareviewofbooks.org/article/music-against-the-night-yiyun-li-pianists-novel/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://lareviewofbooks.org/article/images-unrest-documentary-film-political-violence-lubecker-rugo/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://lareviewofbooks.org/article/ghassan-kanafani-palestine-mahmoud-darwish-fady-joudah/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://lareviewofbooks.org/article/death-industry-mortuary-programs-women-andie-eisen-quarterly/",
+          "result": "ok",
+          "detail": "article metadata"
+        }
+      ]
+    },
+    "poetry-foundation": {
+      "cache": {
+        "https://www.poetryfoundation.org/poetrymagazine": {
+          "etag": null,
+          "last_modified": "Mon, 28 Dec 2026 12:01:01 GMT",
+          "checked_at": "2026-12-28T12:08:14Z",
+          "final_url": "https://www.poetryfoundation.org/poetrymagazine"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T12:08:14Z",
+      "error": null,
+      "items": 35,
+      "verified_url": "https://www.poetryfoundation.org/poetrymagazine",
+      "followups": [
+        {
+          "url": "https://www.poetryfoundation.org/poetrymagazine/issue/1836943/december-2026",
+          "result": "ok",
+          "detail": "issue table of contents"
+        },
+        {
+          "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836953/fantasy",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836957/aubade-1",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836963/pear-noir",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836955/the-jazz-at-metropolitan",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836959/aubade-2",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836961/aubade-5",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836967/que-molt",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836971/sempre",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836975/tu",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836969/so-much",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836973/always",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1836977/you",
+          "result": "ok",
+          "detail": "article metadata"
+        }
+      ]
+    },
+    "emergence": {
+      "cache": {
+        "https://emergencemagazine.org/": {
+          "etag": null,
+          "last_modified": "Mon, 28 Dec 2026 11:49:08 GMT",
+          "checked_at": "2026-12-28T12:08:14Z",
+          "final_url": "https://emergencemagazine.org/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T12:08:14Z",
+      "error": null,
+      "items": 3,
+      "verified_url": "https://emergencemagazine.org/",
+      "followups": [
+        {
+          "url": "https://emergencemagazine.org/essay/grief/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://emergencemagazine.org/essay/serotiny-seeds-and-seasons-of-delay/",
+          "result": "ok",
+          "detail": "article metadata"
+        },
+        {
+          "url": "https://emergencemagazine.org/essay/seeds-and-our-coevolved-psyches/",
+          "result": "ok",
+          "detail": "article metadata"
+        }
+      ]
     }
   }
 }

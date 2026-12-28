@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from aggregator.core import FetchResult, apply_publication_policy, canonical_url, clean_text, ingest, merge_source, monday_id, monday_start, parse_collection_index, parse_date, parse_feed, parse_issue_index, parse_listing, select_edition, source_scope_signature, stable_id
+from aggregator.core import FetchResult, apply_publication_policy, canonical_url, clean_text, ingest, merge_source, monday_id, monday_start, parse_article_metadata, parse_collection_index, parse_date, parse_feed, parse_issue_index, parse_listing, retrieve_items, select_edition, source_scope_signature, stable_id
 
 UTC = dt.timezone.utc
 
@@ -125,6 +125,30 @@ class CoreTests(unittest.TestCase):
         c1 = b'<a href="/2026/03/doc-167-x/">Doc 167</a><a href="/2026/03/doc-167-x/">Read More</a><a href="/2026/02/doc-166-y/">Doc 166</a>'
         c2 = b'<a href="/2026/02/doc-166-y/">Doc 166</a><a href="/2026/03/doc-167-x/">Doc 167</a>'
         self.assertEqual([x["id"] for x in parse_collection_index(c1, collection_src)], [x["id"] for x in parse_collection_index(c2, collection_src)])
+
+    def test_listing_title_selector_strips_decks_and_uses_final_page(self):
+        src = {**self.source, "listing": {"scope_selector": "main", "title_selector": "span.head", "path_prefix": "/archive/"}}
+        payload = b'<a href="/archive/other"><span class="head">Navigation</span></a><main><a href="work"><span class="head">A <em>real</em> title</span><p>Do not copy this deck</p></a></main>'
+        rows = parse_listing(payload, src, page_url="https://paper.example/archive/page")
+        self.assertEqual([(r["title"], r["url"]) for r in rows], [("A real title", "https://paper.example/archive/work")])
+
+    def test_metadata_uses_publication_date_and_explicit_access_only(self):
+        no_date = b'<script type="application/ld+json">{"@type":"Article","dateModified":"2026-12-03"}</script>'
+        self.assertIsNone(parse_article_metadata(no_date)["published_at"])
+        structured = b'<script type="application/ld+json">{"@graph":[{"@type":"WebPage","datePublished":"2021-01-01"},{"@type":"Article","datePublished":"2026-12-18","isAccessibleForFree":false,"author":{"name":"A Writer"}}]}</script>'
+        fields = parse_article_metadata(structured)
+        self.assertEqual((fields["published_at"], fields["access"], fields["author"]), ("2026-12-18T00:00:00Z", "restricted", "A Writer"))
+
+    def test_issue_toc_uses_latest_issue_and_classified_individual_works(self):
+        src = {**self.source, "adapter": "issue_contents", "issue": {"path_regex": r"/issue/(\d+)/?"},
+               "listing": {"include_regex": r"^/poem/", "path_rules": [{"pattern": r"^/poem/", "section": "literature", "kind": "poetry"}]}}
+        site = FetchResult("ok", "https://paper.example/archive", b'<a href="/issue/9">9</a><a href="/issue/10">10</a><a href="https://different.example/issue/11">11</a>', None, None)
+        issue = FetchResult("ok", "https://paper.example/issue/10", b'<a href="/poem/one">One</a><a href="/news/two">Two</a>', None, None)
+        with patch("aggregator.core.fetch", return_value=issue) as get:
+            rows, secondary = retrieve_items(site, src)
+        get.assert_called_once_with("https://paper.example/issue/10", src, {})
+        self.assertEqual(len(secondary), 1)
+        self.assertEqual([(r["title"], r["kind"], r["published_at"]) for r in rows], [("One", "poetry", None)])
 
     def test_failed_source_preserves_previous_records(self):
         previous = [{"id": "old", "source_id": "demo", "title": "Keep me", "published_at": "2026-12-01T00:00:00Z"}]
