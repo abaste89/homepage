@@ -9,7 +9,7 @@
       const data = await view.json("items");
       const rows = Array.isArray(data?.items) ? data.items.filter(Boolean) : [];
       const groups = Object.fromEntries(sections.map((section) => [section,
-        rows.filter((item) => item.section === section).sort(view.newest)]));
+        window.PublicationOrder.order(rows.filter((item) => item.section === section), section)]));
       view.columns(host, sections, groups, view.passiveRead(host, rows));
     } catch {
       view.columns(host, sections, {}, { repaint() {} });

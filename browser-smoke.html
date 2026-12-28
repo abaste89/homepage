@@ -82,8 +82,8 @@
             const title = item.querySelector("a");
             const meta = item.querySelector(".reading-meta");
             const box = item.getBoundingClientRect();
-            assert(bullet.content.includes("✿") && bullet.color === "rgb(255, 243, 166)" && bullet.fontSize === "15px", "Decorative flower glyph differs from mockup");
-            assert(Math.abs(title.getBoundingClientRect().left - meta.getBoundingClientRect().left) < 1, "Hanging metadata indent is incorrect");
+            assert(["none", "normal"].includes(bullet.content) && parseFloat(css(doc, item).paddingLeft) === 0, "Article bullet or reserved indent remains");
+            assert(Math.abs(title.getBoundingClientRect().left - meta.getBoundingClientRect().left) < 1, "Metadata is not aligned with title");
             assert(title.getBoundingClientRect().right <= box.right + 1, "Long title overlaps a neighbouring column");
           }
         }
@@ -92,7 +92,7 @@
           assert(search.getBoundingClientRect().top >= doc.querySelector("#homeLinks").getBoundingClientRect().bottom, "Search must follow the directory");
           assert(["#searchHeading", "#quickTerm", "#quickGo", ".advanced-search", "#randomFlower"].every((selector) => search.contains(doc.querySelector(selector))), "Search and flower must stay together");
         }
-        checks.push("Outlined headings, translucent blue columns, aligned flower glyphs, wrapping and bottom search verified");
+        checks.push("Outlined headings, translucent blue columns, no article bullets, wrapping and bottom search verified");
         const greeting = home.querySelector("#greeting");
         const greetingLink = greeting.querySelector("a");
         assert(greeting.textContent === "hello :)" && !home.querySelector("#publicationHeading"), "Unexpected homepage heading");
@@ -107,7 +107,9 @@
         checks.push(`Weekly and full views are independent, with working navigation and ${eligible.length} full-feed entries`);
         const urls = new Set();
         for (const col of sections(desk)) {
-          let last = Infinity;
+          let last = "9999";
+          const expectedOrder = desk.defaultView.PublicationOrder.order(eligible.filter((item) => item.section === col.dataset.section), col.dataset.section).map((item) => item.id);
+          assert([...col.querySelectorAll(".reading-item")].map((item) => item.dataset.id).join() === expectedOrder.join(), "Feed order differs from source-diversified time bands");
           for (const row of col.querySelectorAll(".reading-item")) {
             const item = byId.get(row.dataset.id);
             assert(allowed.get(item.source_id).includes(col.dataset.section), "Article violates publication provenance");
@@ -115,13 +117,13 @@
             assert(link.href === new URL(item.url).href && !urls.has(link.href) && link.target === "_blank", "Broken or duplicate article link");
             assert(Boolean(row.querySelector(".reading-lock")) === (item.access === "restricted"), "Incorrect access indicator");
             urls.add(link.href);
-            const time = row.dataset.published ? Date.parse(row.dataset.published) : -Infinity;
-            assert(time <= last, "Chronology is out of order");
-            last = time;
+            const period = desk.defaultView.PublicationOrder.band(item, col.dataset.section);
+            assert(period <= last, "Chronological periods are out of order");
+            last = period;
           }
         }
         assert(!desk.querySelector('.reading-column:not([data-section="politics"]) [data-source="aiac"]'), "AIAC escaped Politics");
-        checks.push("Provenance, deduplication, link destinations, access indicators, and descending dates verified");
+        checks.push("Provenance, deduplication, links, access and diversified chronological periods verified");
         const entry = items(home)[0];
         const anchor = entry.querySelector("a");
         anchor.addEventListener("click", (event) => event.preventDefault());

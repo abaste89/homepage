@@ -1,4 +1,12 @@
-# Publication aggregator — phase 4 checkpoint
+# Publication aggregator — phase 5 checkpoint
+
+## Phase 5 · diversified feeds and visual adjustment (in progress)
+
+- Started from clean `bbca238` on `feature/publication-aggregator`. Removed only the decorative floral article bullets and their reserved indentation; blue backing, heading treatment, greeting link, and other styling stay unchanged.
+- Full feeds now use deterministic round-robin by publication **within** Europe/Paris weekly time bands for Culture/Politics and calendar-month bands for Literature; bands remain newest first and undated records last. Each source queue is newest-first, with stable ID tie-breaking; every record remains accessible. Weekly homepage selection is independent of this ordering. `node publication-order.test.js` passes synthetic, date-boundary, determinism and full-snapshot coverage checks.
+- Next: investigate trustworthy latest issue identifiers/date precision and implement rotation-aware literature selection without fabricating dates. Then validate newly enabled sources if evidence supports them, browser-test, update audit/checkpoint, and commit. No push/merge/deploy.
+
+## Historical phase 4 checkpoint
 
 ## Final desktop refinement
 

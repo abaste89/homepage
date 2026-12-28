@@ -38,13 +38,8 @@
 .reading-column h2, .reading-column h3 { margin: 0 0 .25em; font-size: .9em; }
 .reading-items { list-style: none; padding: 0; margin: 0; }
 .reading-item {
-    position: relative; margin: 0; padding: .22em 0 .28em 1.25em; line-height: 1.16;
+    margin: 0; padding: .22em 0 .28em; line-height: 1.16;
     color: var(--homepage-green); overflow-wrap: anywhere;
-}
-.reading-item::before {
-    content: "\273F\FE0E"; position: absolute; left: 0; top: .32em;
-    color: #fff3a6; font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", sans-serif;
-    font-size: 15px; line-height: 1; font-variant-emoji: text;
 }
 .reading-item a:any-link { color: inherit; font-size: .92em; }
 .reading-meta { display: block; margin-top: .1em; font-size: .72em; line-height: 1.2; }
