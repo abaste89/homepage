@@ -189,7 +189,7 @@ class CoreTests(unittest.TestCase):
                     items.append({"id": f"{section}-{source}-{n}", "source_id": f"s{source}", "section": section, "published_at": d})
         edition = select_edition(items, {}, now, slots=5)
         self.assertEqual(edition, select_edition(items, {}, now, slots=5))
-        self.assertEqual(edition["selection_version"], "section-week-v2")
+        self.assertEqual(edition["selection_version"], "section-week-v3")
         self.assertEqual(edition["window_start"], "2026-12-20T23:00:00Z")
         self.assertEqual(edition["window_end"], "2026-12-27T23:00:00Z")
         selected = edition["selected_ids"]
@@ -229,6 +229,27 @@ class CoreTests(unittest.TestCase):
         edition = select_edition(items, {}, now, slots=3)
         self.assertEqual(edition["selected_by_section"]["literature"], ["recent", "older-b", "older-c"])
         self.assertEqual(edition["reserves_by_section"]["literature"], [])
+
+    def test_dst_week_uses_paris_civil_mondays(self):
+        # DST moved forward on March 29; that completed week was 167 hours.
+        now = dt.datetime(2026, 3, 30, 9, tzinfo=UTC)
+        rows = [{"id": "too-old", "source_id": "s", "section": "politics", "published_at": "2026-03-22T22:30:00Z"}]
+        edition = select_edition(rows, {}, now)
+        self.assertEqual(edition["window_start"], "2026-03-22T23:00:00Z")
+        self.assertEqual(edition["window_end"], "2026-03-29T22:00:00Z")
+        self.assertNotIn("too-old", edition["selected_ids"])
+
+    def test_free_tiebreak_and_no_repeat_literature_fallback(self):
+        now = dt.datetime(2026, 12, 28, 9, tzinfo=UTC)
+        rows = [{"id": "locked", "source_id": "p1", "section": "politics", "access": "restricted", "published_at": "2026-12-26T16:00:00Z"},
+                {"id": "free", "source_id": "p2", "section": "politics", "access": "free", "published_at": "2026-12-26T08:00:00Z"},
+                {"id": "recent-poem", "source_id": "p3", "section": "literature", "published_at": "2026-12-24T08:00:00Z"},
+                {"id": "used", "source_id": "p4", "section": "literature", "published_at": "2026-12-15T08:00:00Z"},
+                {"id": "unseen", "source_id": "p5", "section": "literature", "published_at": "2026-12-11T08:00:00Z"}]
+        edition = select_edition(rows, {"last_featured_items": {"used": "2026-12-21"}}, now)
+        self.assertEqual(edition["selected_by_section"]["politics"], ["free", "locked"])
+        self.assertEqual(edition["selected_by_section"]["literature"], ["recent-poem", "unseen"])
+        self.assertNotIn("used", edition["reserve_ids"])
 
     def test_rotation_breaks_equal_history_by_newer_publication(self):
         now = dt.datetime(2026, 12, 28, 9, tzinfo=UTC)

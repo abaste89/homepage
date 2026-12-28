@@ -1,0 +1,63 @@
+# INERT DRAFT. This file is outside .github/workflows and is not recognized by Actions.
+# Do not copy/rename or set the repository variable without explicit approval.
+name: Scheduled publication candidate (draft, no deploy)
+
+on:
+  schedule:
+    - cron: '17 0,6,12,18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: scheduled-publication-candidate-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: ${{ github.ref_name == github.event.repository.default_branch && vars.PUBLICATION_SCHEDULE_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s aggregator -v
+      - name: Restore last validated dataset and conditional request state
+        uses: actions/cache/restore@v4
+        with:
+          path: publication-state
+          key: publication-v3-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: publication-v3-${{ github.ref_name }}-
+      - name: Build and validate a new candidate separately
+        shell: bash
+        run: |
+          set -euo pipefail
+          seed=aggregator/data
+          if [[ -f publication-state/items.json ]]; then
+            seed=publication-state
+          fi
+          python -m aggregator.snapshot --scheduled --from "$seed" --output publication-next
+          # Cache restore/save use exactly the same path (cache-version key).
+          # Keep the previous validated directory until the job exits.
+          test ! -e publication-previous
+          if [[ -d publication-state ]]; then
+            mv -T -- publication-state publication-previous
+          fi
+          mv -T -- publication-next publication-state
+      - name: Save last validated candidate as the next build's seed
+        uses: actions/cache/save@v4
+        with:
+          path: publication-state
+          key: publication-v3-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Archive validated metadata for review (no deployment)
+        uses: actions/upload-artifact@v4
+        with:
+          name: publication-candidate-${{ github.run_id }}
+          path: publication-state/
+          if-no-files-found: error
+          retention-days: 7

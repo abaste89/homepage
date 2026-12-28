@@ -563,7 +563,18 @@ def merge_source(old: list[dict[str, Any]], fresh: list[dict[str, Any]], source_
     return sorted(by_id.values(), key=lambda r: (r.get("published_at") or "", r.get("id", "")), reverse=True)
 
 
-def ingest(config: dict[str, Any], data_dir: Path, now: dt.datetime | None = None, *, only_sources: set[str] | None = None) -> dict[str, Any]:
+def due_for_refresh(source: dict[str, Any], previous: dict[str, Any], now: dt.datetime) -> bool:
+    checked = parse_date(previous.get("checked_at"))
+    if not checked:
+        return True
+    hours = max(6, int(source.get("poll_hours", 24)))
+    if previous.get("status") == "error":
+        hours = min(hours, 12)
+    return now >= _date_dt(checked) + dt.timedelta(hours=hours)
+
+
+def ingest(config: dict[str, Any], data_dir: Path, now: dt.datetime | None = None, *,
+           only_sources: set[str] | None = None, due_only: bool = False) -> dict[str, Any]:
     data_dir.mkdir(parents=True, exist_ok=True)
     data_path, state_path = data_dir / "items.json", data_dir / "ingestion-state.json"
     old_data = json.loads(data_path.read_text(encoding="utf-8")) if data_path.exists() else {"schema_version": 1, "items": []}
@@ -571,11 +582,16 @@ def ingest(config: dict[str, Any], data_dir: Path, now: dt.datetime | None = Non
     existing = old_data.get("items", [])
     statuses = state.setdefault("sources", {})
     instant = now or dt.datetime.now(UTC)
+    instant = instant.replace(tzinfo=UTC) if instant.tzinfo is None else instant.astimezone(UTC)
     observed = instant.replace(microsecond=0).isoformat().replace("+00:00", "Z")
+    attempted = []
     for source in config.get("sources", []):
         source_id = source["id"]
         if not source.get("enabled") or (only_sources is not None and source_id not in only_sources):
             continue
+        if due_only and not due_for_refresh(source, statuses.get(source_id, {}), instant):
+            continue
+        attempted.append(source_id)
         urls = source.get("feed_urls", []) if source.get("adapter", "rss") == "rss" else [source.get("listing_url", "")]
         source_rows: list[dict[str, Any]] = []
         success: FetchResult | None = None
@@ -612,13 +628,14 @@ def ingest(config: dict[str, Any], data_dir: Path, now: dt.datetime | None = Non
             statuses[source_id].update({"status": "ok", "checked_at": observed, "error": None, "items": len(source_rows), "verified_url": success.final_url})
             if followups is not None:
                 statuses[source_id]["followups"] = followups
+                statuses[source_id]["followups_checked_at"] = observed
         else:
             statuses[source_id] = {**statuses.get(source_id, {}), "status": "error", "checked_at": observed, "error": "; ".join(errors) or "no endpoint configured", "items": sum(1 for r in existing if r.get("source_id") == source_id)}
     existing = apply_publication_policy(existing, config.get("sources", []))
     doc = {"schema_version": 1, "generated_at": observed, "items": existing}
     _atomic_json(data_path, doc)
     _atomic_json(state_path, state)
-    return {"items": len(existing), "sources": statuses}
+    return {"items": len(existing), "sources": statuses, "attempted": attempted}
 
 
 def _atomic_json(path: Path, value: Any) -> None:
@@ -639,25 +656,36 @@ def _paris_offset(instant_utc: dt.datetime) -> dt.timedelta:
     return dt.timedelta(hours=2 if summer_from <= instant_utc < summer_until else 1)
 
 
+def paris_local(now: dt.datetime) -> dt.datetime:
+    instant = now.replace(tzinfo=UTC) if now.tzinfo is None else now.astimezone(UTC)
+    return instant.astimezone(dt.timezone(_paris_offset(instant)))
+
+
+def paris_monday(now: dt.datetime) -> dt.date:
+    day = paris_local(now).date()
+    return day - dt.timedelta(days=day.weekday())
+
+
+def _monday_midnight(day: dt.date) -> dt.datetime:
+    # At Monday 00:00 Paris the Sunday's clock transition has already happened.
+    midnight = dt.datetime.combine(day, dt.time.min, tzinfo=UTC)
+    return midnight - _paris_offset(midnight)
+
+
 def monday_start(now: dt.datetime) -> dt.datetime:
     """Current Monday 00:00 Europe/Paris as the equivalent UTC instant."""
-    instant = now.replace(tzinfo=UTC) if now.tzinfo is None else now.astimezone(UTC)
-    offset = _paris_offset(instant)
-    local = (instant + offset).replace(tzinfo=None)
-    monday_local = local.replace(hour=0, minute=0, second=0, microsecond=0) - dt.timedelta(days=local.weekday())
-    return (monday_local - offset).replace(tzinfo=UTC)
+    return _monday_midnight(paris_monday(now))
 
 
 def monday_id(now: dt.datetime) -> str:
     """Local Europe/Paris calendar date for the Monday edition key."""
-    start = monday_start(now)
-    return (start + _paris_offset(start)).strftime("%Y-%m-%d")
+    return paris_monday(now).isoformat()
 
 
 def source_scope_signature(sources: Iterable[dict[str, Any]]) -> str:
     """Stable fingerprint for fetch and classification config affecting edition candidates."""
     fields = ("id", "enabled", "adapter", "feed_urls", "homepage", "listing_url", "listing", "permitted_sections", "default_section", "section_rules", "title_rules", "kind_rules", "exclude_categories", "entry_url_include", "entry_url_exclude", "issue", "article_metadata")
-    normalized = [{field: source.get(field) for field in fields} for source in sources]
+    normalized = [{field: source.get(field) for field in fields} for source in sources if source.get("enabled")]
     normalized.sort(key=lambda source: str(source.get("id", "")))
     payload = json.dumps(normalized, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     return hashlib.sha256(payload).hexdigest()
@@ -668,28 +696,31 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
     if not 3 <= slots <= 5:
         raise ValueError("slots must be between 3 and 5")
     instant = now.replace(tzinfo=UTC) if now.tzinfo is None else now.astimezone(UTC)
-    week_start = monday_start(instant)
-    primary_start = week_start - dt.timedelta(days=7)
-    literature_start = week_start - dt.timedelta(days=28)
-    edition_id = monday_id(instant)
+    monday = paris_monday(instant)
+    week_start = _monday_midnight(monday)
+    primary_start = _monday_midnight(monday - dt.timedelta(days=7))
+    literature_start = _monday_midnight(monday - dt.timedelta(days=28))
+    edition_id = monday.isoformat()
     # A source may expose the same canonical item through more than one path.
     by_id = {item["id"]: item for item in items if item.get("id")}
     last = history.get("last_featured", {})
+    featured_items = history.get("last_featured_items", {})
     selected_by_section: dict[str, list[str]] = {}
     reserves_by_section: dict[str, list[str]] = {}
     used_ids: set[str] = set()
     sections = ("politics", "culture", "literature")
 
-    def recent_key(item: dict[str, Any]) -> tuple[float, str]:
-        return (-_date_dt(item["published_at"]).timestamp(), item["id"])
+    def recent_key(item: dict[str, Any]) -> tuple[int, int, float, str]:
+        published = _date_dt(item["published_at"])
+        access = {"free": 0, "restricted": 2}.get(item.get("access"), 1)
+        return (-paris_local(published).date().toordinal(), access, -published.timestamp(), item["id"])
 
-    def rotation_key(section: str, item: dict[str, Any]) -> tuple[str, float, str]:
-        source_id = item.get("source_id", "")
-        return (last.get(section, {}).get(source_id, "0000-00-00"), -_date_dt(item["published_at"]).timestamp(), item["id"])
+    def rotation_key(section: str, item: dict[str, Any]) -> tuple[str, int, int, float, str]:
+        return (last.get(section, {}).get(item.get("source_id", ""), "0000-00-00"), *recent_key(item))
 
     for section in sections:
         dated = [item for item in by_id.values()
-                 if item.get("section") == section and item.get("published_at")
+                 if item.get("section") == section and parse_date(item.get("published_at"))
                  and _date_dt(item["published_at"]) < week_start]
         primary = [item for item in dated if _date_dt(item["published_at"]) >= primary_start]
         primary.sort(key=recent_key)
@@ -717,7 +748,8 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
         older_literature: list[dict[str, Any]] = []
         if section == "literature" and len(selected) < slots:
             older_literature = [item for item in dated
-                                if literature_start <= _date_dt(item["published_at"]) < primary_start]
+                                if literature_start <= _date_dt(item["published_at"]) < primary_start
+                                and item["id"] not in featured_items]
             for item in sorted(older_literature, key=lambda row: rotation_key(section, row)):
                 source_id = item.get("source_id", "")
                 if len(selected) >= slots:
@@ -732,7 +764,8 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
         used_ids.update(selected_ids)
         reserve_pool = [item for item in dated
                         if item["id"] not in used_ids and
-                        (section != "literature" or _date_dt(item["published_at"]) >= literature_start)]
+                        (section != "literature" or _date_dt(item["published_at"]) >= primary_start
+                         or (_date_dt(item["published_at"]) >= literature_start and item["id"] not in featured_items))]
         reserves_by_section[section] = [item["id"] for item in sorted(reserve_pool, key=lambda row: rotation_key(section, row))]
 
     selected_flat = [item_id for section in sections for item_id in selected_by_section[section]]
@@ -748,7 +781,7 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
         "reserves_by_section": reserves_by_section,
         "selected_ids": selected_flat,
         "reserve_ids": reserve_flat,
-        "selection_version": "section-week-v2",
+        "selection_version": "section-week-v3",
         "missing_sections": [section for section in sections if not selected_by_section[section]],
         "status": "generated" if selected_flat else "not_generated",
     }

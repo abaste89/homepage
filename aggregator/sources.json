@@ -26,7 +26,8 @@
       },
       "allowed_hosts": [
         "https://www.damagemag.com/"
-      ]
+      ],
+      "poll_hours": 12
     },
     {
       "id": "nlr-sidecar",
@@ -54,7 +55,8 @@
       "provenance": {
         "original_homepage_id": "nlr-sidecar",
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "novara",
@@ -78,7 +80,8 @@
       "provenance": {
         "original_homepage_id": "novara",
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "dissent",
@@ -111,7 +114,8 @@
         "Events",
         "Announcements"
       ],
-      "entry_url_include": "^/(?:article|online_articles)/"
+      "entry_url_include": "^/(?:article|online_articles)/",
+      "poll_hours": 12
     },
     {
       "id": "canary",
@@ -144,7 +148,8 @@
         "Sports",
         "Sponsored",
         "Commercial"
-      ]
+      ],
+      "poll_hours": 12
     },
     {
       "id": "baffler",
@@ -183,7 +188,8 @@
         "fiction": "fiction",
         "book review": "criticism",
         "criticism": "criticism"
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "drift",
@@ -207,7 +213,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "red-pepper",
@@ -244,7 +251,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "freedom",
@@ -271,7 +279,8 @@
       },
       "allowed_hosts": [
         "https://freedompress.org.uk/"
-      ]
+      ],
+      "poll_hours": 12
     },
     {
       "id": "new-socialist",
@@ -295,7 +304,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "lundimatin",
@@ -319,7 +329,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "basta",
@@ -343,7 +354,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "contretemps",
@@ -367,7 +379,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "frustration",
@@ -405,7 +418,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "mia",
@@ -429,7 +443,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "peoples-dispatch",
@@ -453,7 +468,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "aiac",
@@ -480,7 +496,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "labor-notes",
@@ -504,7 +521,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "monde-diplo",
@@ -528,7 +546,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 72
     },
     {
       "id": "tribune",
@@ -552,7 +571,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "declassified",
@@ -576,7 +596,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "reporterre",
@@ -600,7 +621,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": true
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "democracy-now",
@@ -632,7 +654,8 @@
       "entry_url_include": "^/\\d{4}/\\d{1,2}/\\d{1,2}/headlines/[^/]+",
       "article_metadata": {
         "max_new_items": 10
-      }
+      },
+      "poll_hours": 12
     },
     {
       "id": "e-flux",
@@ -666,7 +689,8 @@
       "article_metadata": {
         "max_new_items": 12,
         "use_access": true
-      }
+      },
+      "poll_hours": 72
     },
     {
       "id": "artforum",
@@ -690,7 +714,8 @@
       "provenance": {
         "original_homepage_id": "artforum",
         "politics_register": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "artreview",
@@ -714,7 +739,8 @@
       "provenance": {
         "original_homepage_id": "artreview",
         "politics_register": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "spike",
@@ -736,7 +762,8 @@
       "provenance": {
         "original_homepage_id": "spike",
         "politics_register": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "brooklyn-rail",
@@ -776,9 +803,7 @@
         "original_homepage_id": "brooklyn-rail",
         "politics_register": false
       },
-      "article_metadata": {
-        "max_new_items": 8
-      }
+      "poll_hours": 24
     },
     {
       "id": "frieze",
@@ -800,7 +825,8 @@
       "provenance": {
         "original_homepage_id": "frieze",
         "politics_register": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "tank",
@@ -828,7 +854,8 @@
       "provenance": {
         "original_homepage_id": "tank",
         "politics_register": false
-      }
+      },
+      "poll_hours": 72
     },
     {
       "id": "bomb",
@@ -858,7 +885,8 @@
       "article_metadata": {
         "max_new_items": 5,
         "use_access": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "grey-room",
@@ -888,7 +916,8 @@
       },
       "issue": {
         "path_regex": "/issues/(\\d+)/?"
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "dis",
@@ -911,7 +940,8 @@
       "provenance": {
         "original_homepage_id": "dis-art",
         "politics_register": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "texte-zur-kunst",
@@ -941,7 +971,8 @@
       "article_metadata": {
         "max_new_items": 7,
         "use_access": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "cabinet",
@@ -969,7 +1000,8 @@
       "allowed_hosts": [
         "https://cabinetmagazine.org/"
       ],
-      "entry_url_include": "^/(?:issues/\\d+/|kiosk/)[^/]+\\.php$"
+      "entry_url_include": "^/(?:issues/\\d+/|kiosk/)[^/]+\\.php$",
+      "poll_hours": 24
     },
     {
       "id": "triple-ampersand",
@@ -999,7 +1031,8 @@
       "article_metadata": {
         "max_new_items": 6,
         "use_access": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "granta",
@@ -1049,7 +1082,8 @@
           "section": "culture",
           "kind": "roundup"
         }
-      ]
+      ],
+      "poll_hours": 24
     },
     {
       "id": "nplusone",
@@ -1089,7 +1123,8 @@
         "fiction and drama": "fiction / drama",
         "essays": "essay",
         "reviews": "criticism"
-      }
+      },
+      "poll_hours": 72
     },
     {
       "id": "draught",
@@ -1112,7 +1147,8 @@
       "provenance": {
         "original_homepage_id": "draught",
         "politics_register": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "lrb-blog",
@@ -1137,7 +1173,8 @@
         "original_homepage_id": "lrb-blog",
         "politics_register": false
       },
-      "entry_url_include": "^/blog/\\d{4}/[^/]+/[^/]+/?$"
+      "entry_url_include": "^/blog/\\d{4}/[^/]+/[^/]+/?$",
+      "poll_hours": 24
     },
     {
       "id": "larb",
@@ -1167,7 +1204,8 @@
       "article_metadata": {
         "max_new_items": 8,
         "use_access": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "white-review",
@@ -1187,7 +1225,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": false
-      }
+      },
+      "poll_hours": 720
     },
     {
       "id": "stinging-fly",
@@ -1207,7 +1246,8 @@
       "provenance": {
         "original_homepage_id": null,
         "politics_register": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "spam",
@@ -1232,7 +1272,8 @@
       "provenance": {
         "original_homepage_id": "spam-plaza",
         "politics_register": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "jacket2",
@@ -1258,7 +1299,8 @@
         "original_homepage_id": "jacket2",
         "politics_register": false
       },
-      "entry_url_include": "^/(?:article|interviews|commentary|reviews)/[^/]+"
+      "entry_url_include": "^/(?:article|interviews|commentary|reviews)/[^/]+",
+      "poll_hours": 24
     },
     {
       "id": "blackbox",
@@ -1280,7 +1322,8 @@
       "provenance": {
         "original_homepage_id": "blackbox-manifold",
         "politics_register": false
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "free-trials",
@@ -1302,7 +1345,8 @@
       "provenance": {
         "original_homepage_id": "free-trials",
         "politics_register": false
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "blush",
@@ -1324,7 +1368,8 @@
       "provenance": {
         "original_homepage_id": "blush",
         "politics_register": false
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "erotoplasty",
@@ -1348,7 +1393,8 @@
       "provenance": {
         "original_homepage_id": "erotoplasty",
         "politics_register": false
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "slub-press",
@@ -1370,7 +1416,8 @@
       "provenance": {
         "original_homepage_id": "slub-press",
         "politics_register": false
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "tentacular",
@@ -1393,7 +1440,8 @@
       "provenance": {
         "original_homepage_id": "tentacular-mag",
         "politics_register": false
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "dirt-children",
@@ -1415,7 +1463,8 @@
       "provenance": {
         "original_homepage_id": "dirt-children",
         "politics_register": false
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "diagram",
@@ -1439,7 +1488,8 @@
       "provenance": {
         "original_homepage_id": "diagram",
         "politics_register": false
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "datableed",
@@ -1465,7 +1515,8 @@
         "original_homepage_id": "datableed",
         "politics_register": false
       },
-      "entry_url_include": "^/malware/[^/]+/?$"
+      "entry_url_include": "^/malware/[^/]+/?$",
+      "poll_hours": 168
     },
     {
       "id": "permeable-barrier",
@@ -1487,7 +1538,8 @@
       "provenance": {
         "original_homepage_id": "permeable-barrier",
         "politics_register": false
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "shitwonder",
@@ -1509,7 +1561,8 @@
       "provenance": {
         "original_homepage_id": "shitwonder",
         "politics_register": false
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "poetry-foundation",
@@ -1543,7 +1596,8 @@
       "article_metadata": {
         "max_new_items": 12,
         "use_access": false
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "asymptote",
@@ -1568,7 +1622,8 @@
       "provenance": {
         "original_homepage_id": "asymptote",
         "politics_register": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "quietus",
@@ -1592,7 +1647,8 @@
       "provenance": {
         "original_homepage_id": "the-quietus",
         "politics_register": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "wire",
@@ -1617,7 +1673,8 @@
         "original_homepage_id": "the-wire",
         "politics_register": false
       },
-      "entry_url_include": "^/in-writing/(?:essays|interviews|articles|reviews|columns|features|the-portal|book-reviews)/"
+      "entry_url_include": "^/in-writing/(?:essays|interviews|articles|reviews|columns|features|the-portal|book-reviews)/",
+      "poll_hours": 24
     },
     {
       "id": "ambient-receiver",
@@ -1640,7 +1697,8 @@
       "provenance": {
         "original_homepage_id": "ambient-receiver",
         "politics_register": false
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "emergence",
@@ -1670,7 +1728,8 @@
       "article_metadata": {
         "max_new_items": 8,
         "use_access": true
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "future-feed",
@@ -1693,7 +1752,8 @@
       "provenance": {
         "original_homepage_id": "future-feed",
         "politics_register": false
-      }
+      },
+      "poll_hours": 24
     },
     {
       "id": "interlude-docs",
@@ -1719,7 +1779,8 @@
       "provenance": {
         "original_homepage_id": "interlude-docs",
         "politics_register": false
-      }
+      },
+      "poll_hours": 168
     },
     {
       "id": "tolka",
@@ -1751,7 +1812,8 @@
         "original_homepage_id": null,
         "politics_register": false,
         "addition": "explicit user approval (phase 3)"
-      }
+      },
+      "poll_hours": 24
     }
   ]
 }

@@ -6,12 +6,53 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from aggregator.core import _atomic_json, apply_publication_policy, ingest, monday_id, select_edition, source_scope_signature
+from aggregator.core import _atomic_json, apply_publication_policy, ingest, monday_id, paris_local, parse_date, select_edition, source_scope_signature
 
 ROOT = Path(__file__).parent
 
 
-def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False, only_sources: set[str] | None = None) -> dict:
+def monday_refresh_due(now: dt.datetime) -> bool:
+    """Hold the prior edition before 06:00 on Monday in Paris; allow catch-up."""
+    local = paris_local(now)
+    return local.weekday() != 0 or local.hour >= 6
+
+
+def references_current(edition: dict, by_id: dict) -> bool:
+    end = edition.get("window_end")
+    if not end:
+        return False
+    for key in ("selected_by_section", "reserves_by_section"):
+        for section, ids in edition.get(key, {}).items():
+            for item_id in ids:
+                item = by_id.get(item_id, {})
+                day = parse_date(item.get("published_at"))
+                if item.get("section") != section or not day or day >= end:
+                    return False
+    return True
+
+
+def rotation_before(history: dict, data: Path, by_id: dict, week: str) -> dict:
+    cutoff = (dt.date.fromisoformat(week) - dt.timedelta(weeks=8)).isoformat()
+    previous = {
+        "last_featured": {section: {source: day for source, day in featured.items() if day < week}
+                          for section, featured in history.get("last_featured", {}).items()},
+        "last_featured_items": {key: day for key, day in history.get("last_featured_items", {}).items() if cutoff <= day < week},
+    }
+    for path in sorted((data / "editions").glob("????-??-??.json")):
+        if not cutoff <= path.stem < week:
+            continue
+        archive = json.loads(path.read_text(encoding="utf-8"))
+        for item_id in archive.get("selected_ids", []):
+            previous["last_featured_items"][item_id] = max(path.stem, previous["last_featured_items"].get(item_id, ""))
+            item = by_id.get(item_id, {})
+            if item.get("section") and item.get("source_id"):
+                features = previous["last_featured"].setdefault(item["section"], {})
+                features[item["source_id"]] = max(path.stem, features.get(item["source_id"], ""))
+    return previous
+
+
+def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False,
+            only_sources: set[str] | None = None, scheduled: bool = False) -> dict:
     items_path = data / "items.json"
     if offline:
         items_doc = json.loads(items_path.read_text(encoding="utf-8"))
@@ -19,8 +60,11 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
         _atomic_json(items_path, items_doc)
         summary = {"items": len(items_doc["items"]), "offline": True}
     else:
-        summary = ingest(config, data, now, only_sources=only_sources)
+        summary = ingest(config, data, now, only_sources=only_sources, due_only=scheduled)
         items_doc = json.loads(items_path.read_text(encoding="utf-8"))
+    latest_path = data / "latest-edition.json"
+    if scheduled and not monday_refresh_due(now):
+        return {"ingest": summary, "edition": json.loads(latest_path.read_text(encoding="utf-8")), "edition_deferred": True}
     history_path = data / "selection-history.json"
     history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {"last_featured": {}}
     week = monday_id(now)
@@ -29,21 +73,21 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
     # Ordinary ingestion does not reshuffle an edition. A change in eligibility
     # regenerates it, so cached/retained items don't keep obsolete sections.
     scope_signature = source_scope_signature(config["sources"])
-    if (not edition or edition.get("selection_version") != "section-week-v2"
-            or edition.get("source_scope_signature") != scope_signature):
+    by_id = {item["id"]: item for item in items_doc["items"]}
+    if (not edition or edition.get("selection_version") != "section-week-v3"
+            or edition.get("source_scope_signature") != scope_signature or not references_current(edition, by_id)):
         # The edition being replaced is not prior exposure for its own rotation.
-        previous = {"last_featured": {section: {source: day for source, day in featured.items() if day < week}
-                    for section, featured in history.get("last_featured", {}).items()}}
-        edition = select_edition(items_doc["items"], previous, now)
+        previous = rotation_before(history, data, by_id, week)
+        edition = select_edition(by_id.values(), previous, now)
         edition["source_scope_signature"] = scope_signature
         edition_path.parent.mkdir(parents=True, exist_ok=True)
         _atomic_json(edition_path, edition)
-        by_id = {item["id"]: item for item in items_doc["items"]}
         for item_id in edition["selected_ids"]:
             item = by_id[item_id]
             previous["last_featured"].setdefault(item["section"], {})[item["source_id"]] = week
+            previous["last_featured_items"][item_id] = week
         _atomic_json(history_path, previous)
-    _atomic_json(data / "latest-edition.json", edition)
+    _atomic_json(latest_path, edition)
     return {"ingest": summary, "edition": edition}
 
 

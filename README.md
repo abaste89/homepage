@@ -7,13 +7,14 @@ The homepage shows a compact weekly Politics / Culture / Literature edition abov
 From the repository root, Python 3.10+ and Node.js are sufficient for the local checks:
 
 ```sh
-python -m unittest aggregator.test_core -v
+python -m unittest discover -s aggregator -v
 python -m compileall -q aggregator
 node --check publication-state.js
+node --check publication-view.js
 node --check publication-home.js
 node --check reading.js
 node publication-state.test.js
-python -m aggregator.run
+python -m aggregator.snapshot --offline --output local-candidate
 python -m http.server 8765 --bind 127.0.0.1
 ```
 
@@ -21,7 +22,7 @@ Open `http://127.0.0.1:8765/` for the homepage, `http://127.0.0.1:8765/reading.h
 
 `.github/workflows/refresh-publication-preview.yml` is a prepared, manual-dispatch-only workflow. It uses read-only repository permissions and uploads a short-lived review artifact; there are no push/schedule/deploy triggers and no repository writes. The workflow is local to this branch and has not been pushed or activated. Do not push, merge, deploy, or enable it without an explicit safety review.
 
-See [`aggregator/README.md`](aggregator/README.md) for ingestion, source, edition, and safety details. The existing homepage editor notes follow.
+See the [aggregator guide](aggregator/README.md), [source audit](aggregator/SOURCE-AUDIT.md), and [inactive update/Pages plan](ops/PUBLICATION-UPDATES.md). The historical homepage editor notes below are not authorization to publish this branch.
 
 ---
 

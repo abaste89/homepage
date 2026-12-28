@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "edition_id": "2026-12-28",
-  "generated_at": "2026-12-28T12:13:51Z",
+  "generated_at": "2026-12-28T12:25:47Z",
   "window_start": "2026-12-20T23:00:00Z",
   "window_end": "2026-12-27T23:00:00Z",
   "selected_by_section": {
@@ -852,8 +852,8 @@
     "69389cfaf2719c316484",
     "4f663c11cf28bebcaee3"
   ],
-  "selection_version": "section-week-v2",
+  "selection_version": "section-week-v3",
   "missing_sections": [],
   "status": "generated",
-  "source_scope_signature": "a16beeba3e3ef632dcf253e0da29ea3861b4edfa3087139ecfdab2886c1d49c1"
+  "source_scope_signature": "025fa623db00992b02f986432002b635c5c1b42b2f6234198284cab6c39176e3"
 }
