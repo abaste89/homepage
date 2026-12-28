@@ -3,12 +3,12 @@
 ## Baseline and branch
 - Starting commit: `4b12a413c7743e3241d5223f2b192182fa4c75eb` (`origin/main`, 2026-02-04 tree snapshot).
 - Development branch: `feature/publication-aggregator`.
-- Current checkpoint commit: `c8871e7` (UI integration; ingestion milestone `c3a4456`).
+- Current checkpoint commit: phase-2 baseline `e4ede0b` (previous implementation; this checkpoint update is pending).
 - Working repository: `C:\Users\Epitech\Documents\Coding\homepage-live` (authoritative Git clone).
 - The separate `C:\Users\Epitech\Documents\Coding\homepage` directory is an older, non-Git archive and is not being modified.
 
 ## Current stage
-Stage A ingestion foundation and initial data complete; Stage B static reading UI integrated and syntax/data-contract checked. Local prototype complete; browser interaction and safe deployment verification remain prerequisites for any publication.
+Phase 2 started from clean local branch `feature/publication-aggregator` at `e4ede0b`. Existing 10 unit tests, `compileall`, and `node --check` pass. Source register has 65 entries: 58 planned, 5 discovery-required, 1 inactive and 1 deferred-other-works; five prototype sources are enabled. No remote changes have been made.
 
 ## Completed
 - Read the user-provided handoff and source register; preserved their conservative metadata-only and publication-safety requirements.
@@ -49,10 +49,11 @@ Stage A ingestion foundation and initial data complete; Stage B static reading U
 - The UI has passed source/syntax checks but has not yet been exercised in a browser or across screen-reader/browser combinations.
 - No deployment automation. Confirm Pages source, preview approach, workflow permissions and rollback path before any remote publishing.
 
-## Next specific tasks
-1. Run an interactive browser test of read/unread, replacement, undo, reset, full-feed filters and mobile layout; keep existing homepage behavior intact.
-2. Inspect the repository's remote Pages deployment configuration safely. Do not push, merge, activate a workflow or deploy until a safe preview/publishing method and rollback are verified.
-3. If deployment remains unverified, finish with a no-deploy handover and preserve the local feature branch; do not push speculatively.
+## Phase-2 next specific tasks
+1. Fix and test per-section edition reserves and source/date rotation semantics, plus link-open read-state and malformed local-state handling.
+2. Add approved `planned` sources in verified feed/index batches; leave `inactive`, `deferred_other_works`, and unverified `discovery_required` sources disabled. Keep evidence per endpoint.
+3. Add three compact homepage sections with a non-blocking fallback and shared local state; then browser-test at desktop/mobile sizes if the available local browser can be automated.
+4. Prepare and locally validate, but do not activate, a no-deployment GitHub Actions workflow. Verify Pages/remote safety only as far as public access permits.
 
 ## Resume instructions for another coding agent
 1. Work only in `C:\Users\Epitech\Documents\Coding\homepage-live` on `feature/publication-aggregator`.
