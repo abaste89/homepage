@@ -122,9 +122,14 @@ def parse_feed(payload: bytes, source: dict[str, Any], fetched_at: str | None = 
         author = clean_text(first("creator", "author", "name"), 160)
         publisher_categories = [clean_text(value, 100) for value in fields.get("category", []) if clean_text(value, 100)]
         categories = [value.casefold() for value in publisher_categories]
-        # Only reviewed per-source exact rules assign a primary section.
+        excluded_categories = {str(value).casefold() for value in source.get("exclude_categories", [])}
+        if any(category in excluded_categories for category in categories):
+            continue
+        # Only reviewed per-source exact rules assign a primary section. If
+        # publisher labels map to different sections, keep the item unclassified.
         section_rules = source.get("section_rules", {})
-        section = next((section_rules[c] for c in categories if c in section_rules), source.get("default_section"))
+        matched_sections = {section_rules[category] for category in categories if category in section_rules}
+        section = next(iter(matched_sections)) if len(matched_sections) == 1 else (None if matched_sections else source.get("default_section"))
         for rule in source.get("title_rules", []):
             if re.search(rule.get("pattern", r"(?!)"), title, re.I):
                 section = rule.get("section")
@@ -410,6 +415,15 @@ def monday_id(now: dt.datetime) -> str:
     """Local Europe/Paris calendar date for the Monday edition key."""
     start = monday_start(now)
     return (start + _paris_offset(start)).strftime("%Y-%m-%d")
+
+
+def source_scope_signature(sources: Iterable[dict[str, Any]]) -> str:
+    """Stable fingerprint for fetch and classification config affecting edition candidates."""
+    fields = ("id", "enabled", "adapter", "feed_urls", "homepage", "listing_url", "listing", "sections", "default_section", "section_rules", "title_rules", "exclude_categories")
+    normalized = [{field: source.get(field) for field in fields} for source in sources]
+    normalized.sort(key=lambda source: str(source.get("id", "")))
+    payload = json.dumps(normalized, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    return hashlib.sha256(payload).hexdigest()
 
 
 def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now: dt.datetime, slots: int = 4) -> dict[str, Any]:

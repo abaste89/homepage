@@ -2,10 +2,22 @@
   "last_featured": {
     "politics": {
       "novara": "2026-12-28",
-      "nlr-sidecar": "2026-12-28"
+      "nlr-sidecar": "2026-12-28",
+      "contretemps": "2026-12-28",
+      "declassified": "2026-12-28",
+      "labor-notes": "2026-12-28",
+      "baffler": "2026-12-28",
+      "tribune": "2026-12-28"
     },
     "culture": {
-      "quietus": "2026-12-28"
+      "quietus": "2026-12-28",
+      "aiac": "2026-12-28",
+      "artforum": "2026-12-28",
+      "artreview": "2026-12-28"
+    },
+    "literature": {
+      "granta": "2026-12-28",
+      "baffler": "2026-12-28"
     }
   }
 }

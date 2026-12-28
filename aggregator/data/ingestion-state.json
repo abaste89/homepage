@@ -5,12 +5,12 @@
         "https://newleftreview.org/sidecar/feed": {
           "etag": "W/\"9f441c35875f7c6a48f5f38836898386\"",
           "last_modified": null,
-          "checked_at": "2026-12-28T01:16:37Z",
+          "checked_at": "2026-12-28T11:17:40Z",
           "final_url": "https://newleftreview.org/sidecar/feed"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T01:21:47Z",
+      "checked_at": "2026-12-28T11:17:40Z",
       "error": null,
       "items": 30,
       "verified_url": "https://newleftreview.org/sidecar/feed"
@@ -18,14 +18,14 @@
     "novara": {
       "cache": {
         "https://novaramedia.com/category/articles/feed/": {
-          "etag": "W/\"3097bec8d4c3087f449f8a4d3edfaae1\"",
-          "last_modified": "Sun, 27 Dec 2026 15:00:09 GMT",
-          "checked_at": "2026-12-28T01:16:37Z",
+          "etag": "W/\"6ddf4af0230ec5ad7b3c048bf4b4a1e2\"",
+          "last_modified": "Mon, 28 Dec 2026 11:07:29 GMT",
+          "checked_at": "2026-12-28T11:17:40Z",
           "final_url": "https://novaramedia.com/category/articles/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T01:21:47Z",
+      "checked_at": "2026-12-28T11:17:40Z",
       "error": null,
       "items": 10,
       "verified_url": "https://novaramedia.com/category/articles/feed/"
@@ -35,12 +35,12 @@
         "https://thediagram.com/": {
           "etag": "\"2eb3-65cc84c2e80f4\"",
           "last_modified": "Thu, 01 Oct 2026 14:33:21 GMT",
-          "checked_at": "2026-12-28T01:16:37Z",
+          "checked_at": "2026-12-28T11:17:40Z",
           "final_url": "https://thediagram.com/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T01:21:47Z",
+      "checked_at": "2026-12-28T11:17:40Z",
       "error": null,
       "items": 1,
       "verified_url": "https://thediagram.com/"
@@ -48,14 +48,14 @@
     "quietus": {
       "cache": {
         "https://thequietus.com/feed/": {
-          "etag": "W/\"72330b0ca39c2dd122e89e8a8606e8b4\"",
-          "last_modified": "Thu, 24 Dec 2026 11:50:29 GMT",
-          "checked_at": "2026-12-28T01:21:47Z",
+          "etag": "W/\"cfcfc34ba12c52865ec4657651a6a15f\"",
+          "last_modified": "Mon, 28 Dec 2026 09:00:00 GMT",
+          "checked_at": "2026-12-28T11:17:40Z",
           "final_url": "https://thequietus.com/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T01:21:47Z",
+      "checked_at": "2026-12-28T11:17:40Z",
       "error": null,
       "items": 32,
       "verified_url": "https://thequietus.com/feed/"
@@ -65,15 +65,180 @@
         "https://tolkajournal.org/category/read-online/feed/": {
           "etag": "W/\"4dad304ea723393efdbf4b69a6a051fa\"",
           "last_modified": "Wed, 23 Dec 2026 13:08:02 GMT",
-          "checked_at": "2026-12-28T01:16:37Z",
+          "checked_at": "2026-12-28T11:17:40Z",
           "final_url": "https://tolkajournal.org/category/read-online/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T01:21:47Z",
+      "checked_at": "2026-12-28T11:17:40Z",
       "error": null,
       "items": 10,
       "verified_url": "https://tolkajournal.org/category/read-online/feed/"
+    },
+    "baffler": {
+      "cache": {
+        "https://thebaffler.com/feed": {
+          "etag": "W/\"d91ac11a6b6b18a112af4b1f57dd7251\"",
+          "last_modified": "Fri, 25 Dec 2026 16:14:12 GMT",
+          "checked_at": "2026-12-28T11:17:40Z",
+          "final_url": "https://thebaffler.com/feed"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:17:40Z",
+      "error": null,
+      "items": 18,
+      "verified_url": "https://thebaffler.com/feed"
+    },
+    "red-pepper": {
+      "cache": {
+        "https://www.redpepper.org.uk/feed/": {
+          "etag": "\"f24c0d83411cafa72909c9cc005d0c90\"",
+          "last_modified": "Mon, 21 Dec 2026 18:34:09 GMT",
+          "checked_at": "2026-12-28T11:17:40Z",
+          "final_url": "https://www.redpepper.org.uk/feed/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:17:40Z",
+      "error": null,
+      "items": 10,
+      "verified_url": "https://www.redpepper.org.uk/feed/"
+    },
+    "contretemps": {
+      "cache": {
+        "https://www.contretemps.eu/feed/": {
+          "etag": null,
+          "last_modified": "Mon, 28 Dec 2026 11:10:56 GMT",
+          "checked_at": "2026-12-28T11:17:40Z",
+          "final_url": "https://www.contretemps.eu/feed/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:17:40Z",
+      "error": null,
+      "items": 10,
+      "verified_url": "https://www.contretemps.eu/feed/"
+    },
+    "frustration": {
+      "cache": {
+        "https://frustrationmagazine.fr/feed.xml": {
+          "etag": null,
+          "last_modified": null,
+          "checked_at": "2026-12-28T11:17:40Z",
+          "final_url": "https://frustrationmagazine.fr/feed.xml"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:17:40Z",
+      "error": null,
+      "items": 19,
+      "verified_url": "https://frustrationmagazine.fr/feed.xml"
+    },
+    "aiac": {
+      "cache": {
+        "https://africasacountry.com/feed/": {
+          "etag": null,
+          "last_modified": null,
+          "checked_at": "2026-12-28T11:17:40Z",
+          "final_url": "https://africasacountry.com/feed/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:17:40Z",
+      "error": null,
+      "items": 20,
+      "verified_url": "https://africasacountry.com/feed/"
+    },
+    "labor-notes": {
+      "cache": {
+        "https://labornotes.org/feed": {
+          "etag": "\"1798455614-0\"",
+          "last_modified": "Mon, 28 Dec 2026 11:00:14 GMT",
+          "checked_at": "2026-12-28T11:17:40Z",
+          "final_url": "https://labornotes.org/feed"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:17:40Z",
+      "error": null,
+      "items": 10,
+      "verified_url": "https://labornotes.org/feed"
+    },
+    "tribune": {
+      "cache": {
+        "https://tribunemag.co.uk/feed/": {
+          "etag": null,
+          "last_modified": null,
+          "checked_at": "2026-12-28T11:17:40Z",
+          "final_url": "https://tribunemag.co.uk/feed/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:17:40Z",
+      "error": null,
+      "items": 20,
+      "verified_url": "https://tribunemag.co.uk/feed/"
+    },
+    "declassified": {
+      "cache": {
+        "https://www.declassifieduk.org/feed/": {
+          "etag": "\"cfcfc34ba12c52865ec4657651a6a15f\"",
+          "last_modified": "Mon, 28 Dec 2026 09:00:00 GMT",
+          "checked_at": "2026-12-28T11:17:40Z",
+          "final_url": "https://www.declassifieduk.org/feed/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:17:40Z",
+      "error": null,
+      "items": 10,
+      "verified_url": "https://www.declassifieduk.org/feed/"
+    },
+    "artforum": {
+      "cache": {
+        "https://www.artforum.com/feed/": {
+          "etag": "\"dce5d47854fe7695007b5126f586d4ec\"",
+          "last_modified": "Mon, 28 Dec 2026 10:43:36 GMT",
+          "checked_at": "2026-12-28T11:17:40Z",
+          "final_url": "https://www.artforum.com/feed/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:17:40Z",
+      "error": null,
+      "items": 12,
+      "verified_url": "https://www.artforum.com/feed/"
+    },
+    "granta": {
+      "cache": {
+        "https://granta.com/feed/": {
+          "etag": "\"a0ab1c1a46e18ff9f8d1b3eafdb4639e\"",
+          "last_modified": "Mon, 28 Dec 2026 02:00:59 GMT",
+          "checked_at": "2026-12-28T11:17:40Z",
+          "final_url": "https://granta.com/feed/"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:17:40Z",
+      "error": null,
+      "items": 10,
+      "verified_url": "https://granta.com/feed/"
+    },
+    "artreview": {
+      "cache": {
+        "https://artreview.com/rss.xml": {
+          "etag": "\"c355be0120314c026639e7334e62925a-ssl\"",
+          "last_modified": null,
+          "checked_at": "2026-12-28T11:17:40Z",
+          "final_url": "https://artreview.com/rss.xml"
+        }
+      },
+      "status": "ok",
+      "checked_at": "2026-12-28T11:17:40Z",
+      "error": null,
+      "items": 20,
+      "verified_url": "https://artreview.com/rss.xml"
     }
   }
 }

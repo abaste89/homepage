@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from aggregator.core import FetchResult, canonical_url, clean_text, ingest, merge_source, monday_id, monday_start, parse_collection_index, parse_date, parse_feed, parse_issue_index, parse_listing, select_edition, stable_id
+from aggregator.core import FetchResult, canonical_url, clean_text, ingest, merge_source, monday_id, monday_start, parse_collection_index, parse_date, parse_feed, parse_issue_index, parse_listing, select_edition, source_scope_signature, stable_id
 
 UTC = dt.timezone.utc
 
@@ -54,6 +54,19 @@ class CoreTests(unittest.TestCase):
         feed = b'<rss><channel><item><title>Untyped item</title><link>https://paper.example/a</link><pubDate>2026-12-01</pubDate><category>Culture</category></item><item><title>An Interview with X</title><link>https://paper.example/b</link><pubDate>2026-12-01</pubDate></item></channel></rss>'
         rows = parse_feed(feed, src)
         self.assertEqual([x["section"] for x in rows], ["culture", "culture"])
+
+    def test_conflicting_publisher_sections_stay_unclassified_and_exclusions_apply(self):
+        src = {**self.source, "default_section": None, "section_rules": {"culture": "culture", "politics": "politics"}, "exclude_categories": ["Video"]}
+        feed = (
+            b'<rss><channel>'
+            b'<item><title>Mixed labels</title><link>https://paper.example/mixed</link><pubDate>2026-12-01</pubDate><category>Politics</category><category>Culture</category></item>'
+            b'<item><title>Culture only</title><link>https://paper.example/culture</link><pubDate>2026-12-01</pubDate><category>Culture</category></item>'
+            b'<item><title>Video-only item</title><link>https://paper.example/video</link><pubDate>2026-12-01</pubDate><category>Video</category></item>'
+            b'</channel></rss>'
+        )
+        rows = parse_feed(feed, src)
+        self.assertEqual([row["title"] for row in rows], ["Mixed labels", "Culture only"])
+        self.assertEqual([row["section"] for row in rows], [None, "culture"])
 
     def test_issue_and_collection_reorder_are_idempotent(self):
         src = {**self.source, "default_section": None, "listing": {"issue_regex": r"(?<!\d)\d{1,2}[_.]\d{1,2}(?!\d)"}}
@@ -160,6 +173,18 @@ class CoreTests(unittest.TestCase):
         # s0 and s1 are the two recency picks. Among equally rotated sources,
         # the newer remaining publication wins the final slot.
         self.assertEqual(edition["selected_by_section"]["culture"], ["i0", "i1", "i2"])
+
+    def test_source_scope_signature_is_stable_and_tracks_eligibility_rules(self):
+        sources = [
+            {"id": "b", "enabled": True, "sections": ["culture"], "default_section": "culture", "section_rules": {}, "title_rules": [], "exclude_categories": []},
+            {"id": "a", "enabled": False, "sections": ["literature"], "default_section": None, "section_rules": {}, "title_rules": [], "exclude_categories": []},
+        ]
+        reordered = list(reversed(sources))
+        self.assertEqual(source_scope_signature(sources), source_scope_signature(reordered))
+        changed = [dict(sources[0], default_section="literature"), sources[1]]
+        self.assertNotEqual(source_scope_signature(sources), source_scope_signature(changed))
+        endpoint_changed = [dict(sources[0], feed_urls=["https://new.example.test/feed"]), sources[1]]
+        self.assertNotEqual(source_scope_signature(sources), source_scope_signature(endpoint_changed))
 
 
 if __name__ == "__main__":

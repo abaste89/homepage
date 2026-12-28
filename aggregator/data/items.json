@@ -1,7 +1,94 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T01:21:47Z",
+  "generated_at": "2026-12-28T11:17:40Z",
   "items": [
+    {
+      "id": "897bc92fdcd07e77f3c5",
+      "source_id": "novara",
+      "source": "Novara Media",
+      "title": "US Launches Illegal Attack Against Cuba",
+      "url": "https://novaramedia.com/2026/12/28/us-launches-illegal-attack-against-cuba/",
+      "author": "Ben Smoke",
+      "published_at": "2026-12-28T10:35:48Z",
+      "first_seen_at": "2026-12-28T11:17:40Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Articles",
+        "News",
+        "cuba",
+        "donald trump",
+        "international law",
+        "United States"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "fdc31d55cf6f76ace09e",
+      "source_id": "quietus",
+      "source": "The Quietus",
+      "title": "Juan Atkins on the Birth of Techno & the Cycle of Motor City Music",
+      "url": "https://thequietus.com/interviews/juan-atkins-interview/",
+      "author": "John Doran",
+      "published_at": "2026-12-28T09:00:00Z",
+      "section": "culture",
+      "publisher_categories": [
+        "A Quietus Interview"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "563e242da78b0b355979",
+      "source_id": "declassified",
+      "source": "Declassified UK",
+      "title": "British universities paid £14 million by Ministry of Defence",
+      "url": "https://www.declassifieduk.org/british-universities-paid-14-million-by-ministry-of-defence/",
+      "author": "Martin Williams",
+      "published_at": "2026-12-28T09:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Archive",
+        "Arms Trade",
+        "Europe"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "ddb9583f7d683e9c9479",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "D’où l’on vient : esquisse d’une généalogie de la conjoncture politique",
+      "url": "https://www.contretemps.eu/dou-lon-vient-esquisse-dune-genealogie-de-la-conjoncture-politique/",
+      "author": "Laurent Lévy",
+      "published_at": "2026-12-28T05:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Histoire",
+        "Stratégie",
+        "Une secondaire gauche",
+        "Extrême-droite",
+        "France",
+        "gauche",
+        "gauche radicale",
+        "histoire",
+        "Hollande",
+        "Jospin",
+        "Le Pen",
+        "LFI",
+        "Macron",
+        "Mélenchon",
+        "NPA",
+        "PS",
+        "Sarkozy"
+      ],
+      "access": "unknown"
+    },
     {
       "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
@@ -13,6 +100,108 @@
       "author": "Clare Hymer",
       "published_at": "2026-12-27T08:30:27Z",
       "section": "politics",
+      "publisher_categories": [
+        "Analysis",
+        "Articles",
+        "2026",
+        "Abdul El-Sayed",
+        "andy burnham",
+        "brazil",
+        "claudia sheinbaum",
+        "cockroach movement",
+        "die linke",
+        "Elif Eralp",
+        "far-right",
+        "gen z",
+        "gen z protests",
+        "green party",
+        "Hannah Spencer",
+        "ice",
+        "india",
+        "keir starmer",
+        "lula",
+        "mexico",
+        "palestine action",
+        "US midterms",
+        "zack polanski",
+        "zohran mamdani"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "ff3e9f5dbcb23b27ef25",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "Le keynésianisme est-il mort ?",
+      "url": "https://www.contretemps.eu/le-keynesianisme-est-il-mort/",
+      "author": "Michael Roberts",
+      "published_at": "2026-12-27T05:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Conjoncture",
+        "Théorie",
+        "capitalisme",
+        "économie",
+        "Keynes",
+        "keynésianisme",
+        "néolibéralisme"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "86322014a2383c827335",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "Avec Cuba ! Contre l’impérialisme !",
+      "url": "https://www.contretemps.eu/avec-cuba-contre-imperialisme/",
+      "author": "Collectif",
+      "published_at": "2026-12-26T17:22:47Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Conjoncture",
+        "Une du site",
+        "Une principale",
+        "anti-impérialisme",
+        "Cuba",
+        "Etats-unis",
+        "impérialisme",
+        "internationalisme",
+        "révolution cubaine"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "b9b9234c9a1e38ea1e3a",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "On Safari",
+      "url": "https://africasacountry.com/2026/12/on-safari-1",
+      "author": "William Shoki",
+      "published_at": "2026-12-24T20:49:17Z",
+      "publisher_categories": [
+        "Updates"
+      ],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "0c2667cd80bd5ae1899c",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "Nilima Sheikh: Fractured Skies over Kashmir",
+      "url": "https://artreview.com/nilima-sheikh-fractured-skies-moma-new-york-review-jenny-wu/",
+      "published_at": "2026-12-24T12:40:17Z",
+      "section": "culture",
+      "publisher_categories": [],
       "access": "unknown"
     },
     {
@@ -30,6 +219,100 @@
     },
     {
       "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "4df83e0ac71aae890c4c",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "Who are we writing for?",
+      "url": "https://africasacountry.com/2026/12/who-are-we-writing-for",
+      "author": "Shamira Ibrahim",
+      "published_at": "2026-12-23T21:31:27Z",
+      "section": "culture",
+      "publisher_categories": [
+        "Culture"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "e260dd546800418f9d97",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Manhattan District Attorney Returns Looted Artifacts to Six Countries",
+      "url": "https://www.artforum.com/news/manhattan-district-attorney-looted-artifacts-six-countries-1234766642/",
+      "author": "News Desk",
+      "published_at": "2026-12-23T18:23:35Z",
+      "section": "culture",
+      "publisher_categories": [
+        "News",
+        "Metropolitan Museum of Art",
+        "repatriation"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "d9aca4d5cecea186e5ca",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "In Nice, Mamac Reopens Amid Renovation Delays",
+      "url": "https://www.artforum.com/news/nice-mamac-reopens-amid-renovation-delays-1234766609/",
+      "author": "News Desk",
+      "published_at": "2026-12-23T17:51:10Z",
+      "section": "culture",
+      "publisher_categories": [
+        "News",
+        "Éric Ciotti",
+        "João Luís Carrilho da Graça",
+        "mamac",
+        "Musée d'Art Moderne et d'Art Contemporain",
+        "nice"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "667b3547ff4895a1c1b9",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "80 Vancouver Artists Forced from Studios Amid Redevelopment of Historic Hotel",
+      "url": "https://www.artforum.com/news/80-vancouver-artists-forced-from-studios-at-hotel-1234766579/",
+      "author": "News Desk",
+      "published_at": "2026-12-23T17:24:24Z",
+      "section": "culture",
+      "publisher_categories": [
+        "News",
+        "City Centre Motor Hotel",
+        "Real Estate",
+        "Vancouver"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "446c17969817842defc3",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Reina Sofía Values Picasso’s Guernica at €0",
+      "url": "https://www.artforum.com/news/reina-sofia-values-picassos-guernica-at-nothing-1234766560/",
+      "author": "News Desk",
+      "published_at": "2026-12-23T17:13:36Z",
+      "section": "culture",
+      "publisher_categories": [
+        "News",
+        "Guernica",
+        "market",
+        "Museo Nacional Centro de Arte Reina Sofía",
+        "Pablo Picasso"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
       "id": "0793d0aa47acc8ed54f9",
       "source_id": "novara",
@@ -39,6 +322,13 @@
       "author": "Harriet Williamson",
       "published_at": "2026-12-23T17:00:57Z",
       "section": "politics",
+      "publisher_categories": [
+        "Articles",
+        "News",
+        "AI",
+        "reform uk",
+        "wales"
+      ],
       "access": "unknown"
     },
     {
@@ -52,6 +342,13 @@
       "author": "Harriet Williamson",
       "published_at": "2026-12-23T16:00:03Z",
       "section": "politics",
+      "publisher_categories": [
+        "Articles",
+        "News",
+        "israel",
+        "palestine",
+        "republican party"
+      ],
       "access": "unknown"
     },
     {
@@ -65,6 +362,56 @@
       "author": "Harriet Williamson",
       "published_at": "2026-12-23T15:00:10Z",
       "section": "politics",
+      "publisher_categories": [
+        "Articles",
+        "News",
+        "green party",
+        "hackney",
+        "israel",
+        "palestine"
+      ],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "0b1e6fd5339c3af15f32",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "What Did an ‘Exhibition’ Mean in 2026?",
+      "url": "https://artreview.com/year-in-review-what-did-an-exhibition-mean-in-2026-antonia-majaca/",
+      "published_at": "2026-12-23T12:01:12Z",
+      "section": "culture",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "4c9c3259b66008acd666",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "What Did ‘Architecture’ Mean in 2026?",
+      "url": "https://artreview.com/year-in-review-what-did-architecture-mean-in-2026-sam-jacob/",
+      "published_at": "2026-12-23T11:56:41Z",
+      "section": "culture",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "9e02e95e73c2ad1b8c03",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "Taryn Simon: The Absurdity of Intelligence",
+      "url": "https://artreview.com/taryn-simon-father-country-i-do-love-you-the-guggenheim-new-york-review-marcus-civin/",
+      "published_at": "2026-12-23T11:48:08Z",
+      "section": "culture",
+      "publisher_categories": [],
       "access": "unknown"
     },
     {
@@ -78,6 +425,13 @@
       "author": "Harriet Williamson",
       "published_at": "2026-12-23T11:27:10Z",
       "section": "politics",
+      "publisher_categories": [
+        "Articles",
+        "News",
+        "gaza",
+        "israel",
+        "palestine"
+      ],
       "access": "unknown"
     },
     {
@@ -91,6 +445,127 @@
       "author": "John Doran",
       "published_at": "2026-12-23T09:03:06Z",
       "section": "culture",
+      "publisher_categories": [
+        "Books"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "d5973847460c8c58298e",
+      "source_id": "declassified",
+      "source": "Declassified UK",
+      "title": "Our favourite stories from 2026",
+      "url": "https://www.declassifieduk.org/our-favourite-stories-from-2026/",
+      "author": "DECLASSIFIED STAFF",
+      "published_at": "2026-12-23T09:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Archive",
+        "Arms Trade",
+        "Corporations",
+        "Europe",
+        "Intelligence",
+        "Media",
+        "Middle East",
+        "Military",
+        "Secrecy",
+        "Top Stories",
+        "Andy Burnham",
+        "Charity Commission",
+        "Donald Trump",
+        "Israel",
+        "Keir Starmer",
+        "Met Police",
+        "Palestine",
+        "Shivat Zion",
+        "Ukraine"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "98019f2ecfeb656cfbb2",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Printed Matter Cancels 2027 LA Art Book Fair",
+      "url": "https://www.artforum.com/news/printed-matter-cancels-2027-los-angeles-art-book-fair-1234766501/",
+      "author": "News Desk",
+      "published_at": "2026-12-22T22:53:17Z",
+      "section": "culture",
+      "publisher_categories": [
+        "News",
+        "Cancellations",
+        "fairs",
+        "Printed Matter"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "fce3798f30739f6fdb9f",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Creeping White Grime on Sistine Chapel Walls Threatens Michelangelo Frescoes",
+      "url": "https://www.artforum.com/news/grime-sistine-chapel-walls-threatens-michelangelo-frescoes-1234766495/",
+      "author": "News Desk",
+      "published_at": "2026-12-22T19:56:10Z",
+      "section": "culture",
+      "publisher_categories": [
+        "News",
+        "Michelangelo",
+        "Restoration",
+        "sistine chapel"
+      ],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "ef5383a5f8562054a8c3",
+      "source_id": "labor-notes",
+      "source": "Labor Notes",
+      "title": "Toledo Strikers Upgrade the Burn Barrel: 'It's a Legit Stove'",
+      "url": "https://labornotes.org/blogs/2026/12/toledo-strikers-upgrade-burn-barrel-its-legit-stove",
+      "published_at": "2026-12-22T19:01:50Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "f80d8112b0ad3388a5e0",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Pre-Raphaelite Painting Thought to Be Copy Is an Original Rossetti",
+      "url": "https://www.artforum.com/news/pre-raphaelite-painting-thought-to-be-copy-is-an-original-1234766487/",
+      "author": "News Desk",
+      "published_at": "2026-12-22T18:29:37Z",
+      "section": "culture",
+      "publisher_categories": [
+        "News",
+        "Charles Fairfax Murray",
+        "Fitzwilliam Museum"
+      ],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "c44d8a46eb89feb1c5bc",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "What Did ‘Authority’ Mean in 2026?",
+      "url": "https://artreview.com/year-in-review-what-did-authority-mean-in-2026-alex-hochuli/",
+      "published_at": "2026-12-22T17:45:40Z",
+      "section": "culture",
+      "publisher_categories": [],
       "access": "unknown"
     },
     {
@@ -104,6 +579,32 @@
       "author": "Clare Hymer",
       "published_at": "2026-12-22T17:08:40Z",
       "section": "politics",
+      "publisher_categories": [
+        "Articles",
+        "News",
+        "israel",
+        "palestine",
+        "Police",
+        "police scotland"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "fa565ffb9ee3176cc936",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Billionaire Roman Abramovich Accused of Helping Russia Skirt Sanctions",
+      "url": "https://www.artforum.com/news/billionaire-roman-abramovich-russia-skirt-sanctions-1234766460/",
+      "author": "News Desk",
+      "published_at": "2026-12-22T17:07:37Z",
+      "section": "culture",
+      "publisher_categories": [
+        "News",
+        "collections",
+        "crime"
+      ],
       "access": "unknown"
     },
     {
@@ -117,6 +618,14 @@
       "author": "Charlotte England",
       "published_at": "2026-12-22T17:00:14Z",
       "section": "politics",
+      "publisher_categories": [
+        "Articles",
+        "News",
+        "CWU",
+        "postal service",
+        "postal workers",
+        "royal mail"
+      ],
       "access": "unknown"
     },
     {
@@ -134,6 +643,20 @@
     },
     {
       "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "94324e7cc5db61a76be0",
+      "source_id": "labor-notes",
+      "source": "Labor Notes",
+      "title": "2026 in Review: Workers Took On ICE, Walked Off the Job, and Fought for Their Unions' Future",
+      "url": "https://labornotes.org/2026/12/2026-review-workers-took-ice-walked-job-and-fought-their-unions-future",
+      "author": "Sindhu Sundar",
+      "published_at": "2026-12-22T14:15:58Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
       "id": "268f03acb04a2d256c19",
       "source_id": "quietus",
@@ -143,6 +666,26 @@
       "author": "Luke Turner",
       "published_at": "2026-12-22T14:03:59Z",
       "section": "culture",
+      "publisher_categories": [
+        "News"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "c6c13cbc5582e6d03318",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "Our Year of The Baffler, 2026",
+      "url": "https://thebaffler.com/latest/our-year-of-the-baffler-2026-webb",
+      "author": "Zachariah Webb",
+      "published_at": "2026-12-22T12:59:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics",
+        "round-up"
+      ],
       "access": "unknown"
     },
     {
@@ -156,6 +699,41 @@
       "author": "Clare Hymer",
       "published_at": "2026-12-22T12:28:54Z",
       "section": "politics",
+      "publisher_categories": [
+        "Articles",
+        "News",
+        "israel",
+        "palestine",
+        "palestine action"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "1b955672e534d66ed3af",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Remembering Ian Bone",
+      "url": "https://tribunemag.co.uk/2026/12/remembering-ian-bone",
+      "author": "Bryony Beynon",
+      "published_at": "2026-12-22T12:00:18Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "40e678df26e3c091435e",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Can Andy Burnham End Rough Sleeping?",
+      "url": "https://tribunemag.co.uk/2026/12/can-andy-burnham-end-rough-sleeping",
+      "author": "Isaac Rose",
+      "published_at": "2026-12-22T11:45:30Z",
+      "section": "politics",
+      "publisher_categories": [],
       "access": "unknown"
     },
     {
@@ -169,6 +747,36 @@
       "author": "Juliet Jacques",
       "published_at": "2026-12-22T11:29:43Z",
       "section": "politics",
+      "publisher_categories": [
+        "Feature",
+        "andy burnham",
+        "BBC",
+        "british tv",
+        "channel 4",
+        "culture",
+        "itv",
+        "job losses",
+        "Juliet Jacques",
+        "keir starmer",
+        "lisa nandy",
+        "redundancies",
+        "soft power",
+        "television"
+      ],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "e54bcd4746f6a60e5aba",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "Kaihō: Fighting for a Voice",
+      "url": "https://artreview.com/kaiho-japanese-women-artists-after-1945-mudam-luxembourg-review-tom-denman/",
+      "published_at": "2026-12-22T10:39:49Z",
+      "section": "culture",
+      "publisher_categories": [],
       "access": "unknown"
     },
     {
@@ -182,6 +790,9 @@
       "author": "Patrick Clarke",
       "published_at": "2026-12-22T07:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Folk"
+      ],
       "access": "unknown"
     },
     {
@@ -195,6 +806,85 @@
       "author": "Robert Barry",
       "published_at": "2026-12-22T06:07:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Reviews"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "7335ac84f2d87fd5cfa9",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Venice Biennale 2028 Roundup: Six Countries Name Participating Artists",
+      "url": "https://www.artforum.com/news/venice-biennale-2028-roundup-six-countries-1234766306/",
+      "author": "News Desk",
+      "published_at": "2026-12-21T23:27:16Z",
+      "section": "culture",
+      "publisher_categories": [
+        "News",
+        "Clément Cogitore",
+        "Ingólfur Arnarsson",
+        "Joseph Dabernig",
+        "Lida Jonsson",
+        "Orla Barry",
+        "Ssi Saarinen",
+        "VENICE BIENNALE",
+        "Zhang Xu Zhan"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "f211ec060cc1f80702be",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Bird Intrusion Forces Saint Louis Art Museum to Close Impressionism Show",
+      "url": "https://www.artforum.com/news/bird-intrusion-forces-saint-louis-art-museum-to-close-show-1234766289/",
+      "author": "News Desk",
+      "published_at": "2026-12-21T22:28:42Z",
+      "section": "culture",
+      "publisher_categories": [
+        "News",
+        "Birds",
+        "closures",
+        "Impressionism",
+        "Saint Louis Art Museum"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "78f7c8cf5ad6a7173958",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Manhattan Borough President Earmarks $102 Million for Arts and Culture",
+      "url": "https://www.artforum.com/news/manhattan-borough-president-millions-for-arts-and-culture-1234766290/",
+      "author": "News Desk",
+      "published_at": "2026-12-21T18:43:21Z",
+      "section": "culture",
+      "publisher_categories": [
+        "News",
+        "grants",
+        "New York City"
+      ],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "d8dd0009d2e110ad786c",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "‘Minotaur’ Review: Sex and Love in Choleric Times",
+      "url": "https://artreview.com/minotaur-andrey-zvyagintsev-sex-and-love-in-choleric-times-review-beatrice-loayza/",
+      "published_at": "2026-12-21T17:37:38Z",
+      "section": "culture",
+      "publisher_categories": [],
       "access": "unknown"
     },
     {
@@ -221,6 +911,117 @@
       "author": "Luke Turner",
       "published_at": "2026-12-21T17:00:09Z",
       "section": "culture",
+      "publisher_categories": [
+        "News"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "c38c373e751edf7d120e",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Model Collapse",
+      "url": "https://www.artforum.com/columns/from-the-archive-model-collapse-1234766261/",
+      "author": "Sam Marion Wilken",
+      "published_at": "2026-12-21T16:08:52Z",
+      "section": "culture",
+      "publisher_categories": [
+        "Columns",
+        "From the Archive",
+        "PHOTOGRAPHY"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "3e73045b403e9605f719",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "During Genocide, Neutrality Equals Complicity",
+      "url": "https://tribunemag.co.uk/2026/12/during-genocide-neutrality-equals-complicity",
+      "author": "Katie Tobin",
+      "published_at": "2026-12-21T15:32:45Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "643b3ccbe2bd84051794",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "Is candombe left wing?",
+      "url": "https://africasacountry.com/2026/12/is-candombe-left-wing",
+      "author": "Mariana Giacobbe",
+      "published_at": "2026-12-21T15:18:53Z",
+      "section": "culture",
+      "publisher_categories": [
+        "Culture"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "8c57f2dafbe1e99124df",
+      "source_id": "labor-notes",
+      "source": "Labor Notes",
+      "title": "Pittsburgh Wins Countywide Paid Parental Leave Law After Push by Unions and Community Groups",
+      "url": "https://labornotes.org/2026/12/pittsburgh-wins-countywide-paid-parental-leave-law-after-push-unions-and-community-groups",
+      "author": "Kari Thompson",
+      "published_at": "2026-12-21T15:15:32Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "7e231e4ff226b22acd37",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "Du fioul dans les artères et le problème du cinéma social",
+      "url": "https://frustrationmagazine.fr/articles/du-fioul-dans-les-arteres-et-le-probleme-du-cinema-social",
+      "author": "Nicolas Framont",
+      "published_at": "2026-12-21T14:43:15Z",
+      "publisher_categories": [
+        "Queer",
+        "On a vu, lu, joué",
+        "Travail"
+      ],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "e8c6ae1994ee0f87a232",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "Teresa Margolles: Signals of Violence",
+      "url": "https://artreview.com/teresa-margolles-en-el-lugar-de-los-hechos-at-the-scene-moma-ps1-new-york-review-alissa-roach/",
+      "published_at": "2026-12-21T14:40:23Z",
+      "section": "culture",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "5ec0d3878aea65477287",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Royal Mail’s Privatisation Was A National Disaster",
+      "url": "https://tribunemag.co.uk/2026/12/royal-mails-privatisation-was-a-national-disaster",
+      "author": "Dave Ward",
+      "published_at": "2026-12-21T14:36:13Z",
+      "section": "politics",
+      "publisher_categories": [],
       "access": "unknown"
     },
     {
@@ -234,6 +1035,23 @@
       "author": "John Doran",
       "published_at": "2026-12-21T11:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "News"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "8929b417789a63c2074a",
+      "source_id": "labor-notes",
+      "source": "Labor Notes",
+      "title": "Elves and Reindeer Fight A.I. at Santa’s North Pole Complex",
+      "url": "https://labornotes.org/blogs/2026/12/fighting-ai-santas-north-pole-complex",
+      "author": "Alexandra Bradbury",
+      "published_at": "2026-12-21T09:09:48Z",
+      "section": "politics",
+      "publisher_categories": [],
       "access": "unknown"
     },
     {
@@ -247,6 +1065,9 @@
       "author": "Patrick Clarke",
       "published_at": "2026-12-21T09:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Tracks of the Year"
+      ],
       "access": "unknown"
     },
     {
@@ -260,6 +1081,9 @@
       "author": "Robert Barry",
       "published_at": "2026-12-21T09:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Reviews"
+      ],
       "access": "unknown"
     },
     {
@@ -273,6 +1097,9 @@
       "author": "Robert Barry",
       "published_at": "2026-12-21T06:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Reviews"
+      ],
       "access": "unknown"
     },
     {
@@ -286,6 +1113,81 @@
       "author": "Luke Turner",
       "published_at": "2026-12-21T05:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Low Culture Essay"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "469661c3de3381ef84fb",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "La militarisation de l’Europe : l’européanisation de l’OTAN et la rivalité franco-allemande",
+      "url": "https://www.contretemps.eu/la-militarisation-de-leurope-leuropeanisation-de-lotan-et-la-rivalite-franco-allemande/",
+      "author": "Jörg Kronauer",
+      "published_at": "2026-12-21T05:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Stratégie",
+        "Allemagne",
+        "défense",
+        "Etats-unis",
+        "impérialisme",
+        "OTAN",
+        "Union européenne"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "e79f8dc107a8a3681bef",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "Democratic Socialists of America (DSA) : questions stratégiques pour une nouvelle gauche radicale [Podcast]",
+      "url": "https://www.contretemps.eu/democratic-socialists-of-america-dsa-questions-strategiques-pour-une-nouvelle-gauche-radicale-podcast/",
+      "author": "Mathieu Bonzom",
+      "published_at": "2026-12-20T05:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Stratégie",
+        "Bernie Sanders",
+        "DSA",
+        "Etats-unis",
+        "gauche",
+        "Jacobin",
+        "Mamdani",
+        "mouvements sociaux",
+        "Occupy",
+        "stratégie"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "e05749ab75b4c2f26d25",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "De l’unité antifasciste au Front populaire",
+      "url": "https://www.contretemps.eu/de-lunite-antifasciste-au-front-populaire/",
+      "author": "Patrick Le Moal",
+      "published_at": "2026-12-19T12:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Histoire",
+        "Stratégie",
+        "antifascisme",
+        "France",
+        "Front Populaire",
+        "gauche",
+        "grèves",
+        "PCF",
+        "SFIO",
+        "stratégie"
+      ],
       "access": "unknown"
     },
     {
@@ -299,6 +1201,135 @@
       "author": "Robert Barry",
       "published_at": "2026-12-19T06:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Books"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "1fcbcef6ec9e686024a9",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "Face à la « sommation technologique », prendre les besoins comme point de départ",
+      "url": "https://www.contretemps.eu/face-a-la-sommation-technologique-prendre-les-besoins-comme-point-de-depart/",
+      "author": "Norbert Holcblat",
+      "published_at": "2026-12-19T05:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Stratégie",
+        "intelligence artificielle",
+        "numérique",
+        "technique",
+        "technofascisme",
+        "technologie"
+      ],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "3edec1d152d557922a0c",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "Guggenheim Museum lays off more staff",
+      "url": "https://artreview.com/news-guggenheim-museum-lays-off-more-staff/",
+      "published_at": "2026-12-18T20:57:32Z",
+      "section": "culture",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "0c723d3886cb3544e628",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "The anxieties of an economy built on hope",
+      "url": "https://africasacountry.com/2026/12/the-anxieties-of-an-economy-built-on-hope",
+      "author": "Kufreabasi Eyo",
+      "published_at": "2026-12-18T20:11:29Z",
+      "section": "culture",
+      "publisher_categories": [
+        "Culture"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "775deb9057b2eaf2bfaf",
+      "source_id": "labor-notes",
+      "source": "Labor Notes",
+      "title": "Ken Paff, 1946-2026: Long-Distance Runner of the Teamsters Reform Movement",
+      "url": "https://labornotes.org/2026/12/ken-paff-1946-2026-long-distance-runner-teamsters-reform-movement",
+      "author": "Alexandra Bradbury, Dan DiMaggio",
+      "published_at": "2026-12-18T18:42:17Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "c3ca984b8f0c766f892c",
+      "source_id": "labor-notes",
+      "source": "Labor Notes",
+      "title": "Ken Paff Kept Teamster Reform Alive",
+      "url": "https://labornotes.org/blogs/2026/12/ken-paff-kept-teamster-reform-alive",
+      "author": "Jane Slaughter",
+      "published_at": "2026-12-18T18:16:21Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "12ad813a5bdde619f5fb",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "Aleana Egan: Domestic Reverie",
+      "url": "https://artreview.com/aleana-egan-dove-passages-review-declan-long/",
+      "published_at": "2026-12-18T17:24:42Z",
+      "section": "culture",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "173b2c201164c247ef8d",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "Jeff Preiss: Priced Out",
+      "url": "https://artreview.com/jeff-preiss-orchard-documents-cell-project-space-london-review-mia-stern/",
+      "published_at": "2026-12-18T17:02:47Z",
+      "section": "culture",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "271bf41ed96d1a864b34",
+      "source_id": "granta",
+      "source": "Granta",
+      "title": "Dinho",
+      "url": "https://granta.com/dinho/",
+      "author": "Josie Mitchell",
+      "published_at": "2026-12-18T15:10:19Z",
+      "section": "literature",
+      "publisher_categories": [
+        "Fiction",
+        "football",
+        "nigeria",
+        "nigerian fiction"
+      ],
       "access": "unknown"
     },
     {
@@ -316,6 +1347,132 @@
     },
     {
       "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "f42228a7ebc0e76cb4b7",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "Involuntary Hyperfocus",
+      "url": "https://thebaffler.com/fiction/involuntary-hyperfocus-grimstad",
+      "author": "Paul Grimstad",
+      "published_at": "2026-12-18T12:59:00Z",
+      "section": "literature",
+      "publisher_categories": [
+        "Fiction",
+        "fiction"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "4172a7a374d408e8aad2",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Veteran Politics",
+      "url": "https://tribunemag.co.uk/2026/12/veteran-politics",
+      "author": "Joe Glenton",
+      "published_at": "2026-12-18T12:46:09Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "0a25230d81c8180da9dc",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "Being looked at is not the same as being seen",
+      "url": "https://africasacountry.com/2026/12/being-looked-at-is-not-the-same-as-being-seen",
+      "author": "Zayaan Jappie",
+      "published_at": "2026-12-18T12:36:00Z",
+      "section": "culture",
+      "publisher_categories": [
+        "Culture"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "9786c5408365ce628f0e",
+      "source_id": "red-pepper",
+      "source": "Red Pepper",
+      "title": "Ceuta: the sharp edge of Fortress Europe",
+      "url": "https://www.redpepper.org.uk/global-politics/europe/ceuta-and-the-politics-of-fortress-europe/",
+      "author": "Rhian Jones",
+      "published_at": "2026-12-18T12:11:45Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Europe",
+        "Human rights",
+        "Migration",
+        "Estrella Galán",
+        "Jaume Asens",
+        "Mélissa Camara"
+      ],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "c84e0f234a2d298b3442",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "2027 Ljubljana Biennale of Graphic Arts announces title and theme",
+      "url": "https://artreview.com/news-2027-ljubljana-biennale-of-graphic-arts-announces-title-and-theme/",
+      "published_at": "2026-12-18T10:58:58Z",
+      "section": "culture",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "e3c295f8b79cc018d270",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "A qui profite la dette publique, et comment les renverser ?",
+      "url": "https://frustrationmagazine.fr/articles/a-qui-profite-la-dette-publique-et-comment-les-renverser",
+      "author": "Guillaume Étievant",
+      "published_at": "2026-12-18T10:38:51Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Économie"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "b5b620301b0832462c4b",
+      "source_id": "declassified",
+      "source": "Declassified UK",
+      "title": "When Tony Blair resisted an arms embargo on Israel",
+      "url": "https://www.declassifieduk.org/when-tony-blair-resisted-an-arms-embargo-on-israel/",
+      "author": "JOHN McEVOY",
+      "published_at": "2026-12-18T09:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Archive",
+        "Arms Trade",
+        "Middle East",
+        "Top Stories",
+        "Arms Embargo",
+        "Declassified Files",
+        "Geoff Hoon",
+        "Israel",
+        "Labour Party",
+        "Palestine",
+        "Robin Cook",
+        "Second Intifada",
+        "Tony Blair"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
       "id": "2015d94519ed83acd935",
       "source_id": "quietus",
@@ -325,6 +1482,9 @@
       "author": "Patrick Clarke",
       "published_at": "2026-12-18T08:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Columns of the Year"
+      ],
       "access": "unknown"
     },
     {
@@ -338,6 +1498,137 @@
       "author": "Robert Barry",
       "published_at": "2026-12-18T06:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Reviews"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "3411397f47d17dd12814",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "David Lisnard, la bourgeoisie française et la crise d’hégémonie",
+      "url": "https://www.contretemps.eu/david-lisnard-bourgeoisie-francaise-macron-crise-hegemonie/",
+      "author": "Ugo Palheta",
+      "published_at": "2026-12-18T05:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Conjoncture",
+        "bourgeoisie",
+        "crise d'hégémonie",
+        "France",
+        "Gramsci",
+        "hégémonie",
+        "Lisnard",
+        "Macron",
+        "macronisme",
+        "médias",
+        "néolibéralisme"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "58b0d73cc27c2504442c",
+      "source_id": "labor-notes",
+      "source": "Labor Notes",
+      "title": "Saving Our Schools Takes the Whole City: Lessons from Defeating Closures in Minneapolis",
+      "url": "https://labornotes.org/2026/12/saving-our-schools-takes-whole-city-lessons-defeating-closures-minneapolis",
+      "author": "Shakiya Carter, Mia Pettinger, Tiffany Doherty, and Carol Dallman",
+      "published_at": "2026-12-17T20:04:16Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "d9d460453dcfd91b87bf",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "Dette, BCE et marchés financiers : quels obstacles et quelle stratégie pour une gauche de rupture en 2027 ?",
+      "url": "https://www.contretemps.eu/dette-bce-marches-financiers-debat-strategique-gouvernement-gauche-2027/",
+      "author": "Eric Toussaint",
+      "published_at": "2026-12-17T17:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Stratégie",
+        "anticapitalisme",
+        "BCE",
+        "dette publique",
+        "finance",
+        "gauche",
+        "gauche radicale",
+        "LFI",
+        "néolibéralisme"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "d212bc8e8fed80d716d6",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Rejoining the EU Won’t Fix Britain",
+      "url": "https://tribunemag.co.uk/2026/12/rejoining-the-eu-wont-fix-britain",
+      "author": "Laura Smith",
+      "published_at": "2026-12-17T16:11:56Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "d730ebc18231c9af5d24",
+      "source_id": "declassified",
+      "source": "Declassified UK",
+      "title": "An Israeli general was almost arrested in London. What happened next?",
+      "url": "https://www.declassifieduk.org/an-israeli-general-was-almost-arrested-in-london-what-happened-next/",
+      "author": "JOHN McEVOY",
+      "published_at": "2026-12-17T16:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Archive",
+        "Middle East",
+        "Doron Almog",
+        "Israel",
+        "Tony Blair"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "e380533539de019fd737",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "Who, in fact, can opt out?",
+      "url": "https://africasacountry.com/2026/12/who-in-fact-can-opt-out",
+      "author": "Ali Ridha Khan",
+      "published_at": "2026-12-17T15:43:02Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics"
+      ],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "65514a5c245e29049d9d",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "Isabelle Frances McGuire's Witchy Esoterica",
+      "url": "https://artreview.com/isabelle-frances-mcguire-joy-is-a-puppet-review-claudia-ross/",
+      "published_at": "2026-12-17T11:53:02Z",
+      "section": "culture",
+      "publisher_categories": [],
       "access": "unknown"
     },
     {
@@ -351,6 +1642,9 @@
       "author": "Robert Barry",
       "published_at": "2026-12-17T09:44:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Reviews"
+      ],
       "access": "unknown"
     },
     {
@@ -364,6 +1658,39 @@
       "author": "John Doran",
       "published_at": "2026-12-17T09:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Black Sky Thinking"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "f4356b080bf915eb63a6",
+      "source_id": "declassified",
+      "source": "Declassified UK",
+      "title": "MI5 vetting of BBC was ‘excessive’, official admitted",
+      "url": "https://www.declassifieduk.org/mi5-vetting-of-bbc-was-excessive-official-admitted/",
+      "author": "RICHARD NORTON-TAYLOR",
+      "published_at": "2026-12-17T08:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Archive",
+        "Intelligence",
+        "Media",
+        "Top Stories",
+        "BAE Systems",
+        "BBC",
+        "Cold War",
+        "David Kelly",
+        "Declassified Files",
+        "Hutton Inquiry",
+        "Margaret Thatcher",
+        "MI5",
+        "Saudi Arabia",
+        "Stella Rimington",
+        "Tony Blair"
+      ],
       "access": "unknown"
     },
     {
@@ -377,6 +1704,9 @@
       "author": "Patrick Clarke",
       "published_at": "2026-12-17T08:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Columns of the Year"
+      ],
       "access": "unknown"
     },
     {
@@ -390,6 +1720,9 @@
       "author": "Luke Turner",
       "published_at": "2026-12-17T07:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Organic Intelligence"
+      ],
       "access": "unknown"
     },
     {
@@ -403,6 +1736,226 @@
       "author": "Robert Barry",
       "published_at": "2026-12-17T06:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Reviews"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "370219cf9124dd2a151d",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "Le plan A",
+      "url": "https://www.contretemps.eu/plan-a-reponse-durand-lordon-gauche-anticapitalisme/",
+      "author": "Cédric Durand",
+      "published_at": "2026-12-17T05:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Stratégie",
+        "anticapitalisme",
+        "Écologie",
+        "économie",
+        "finance",
+        "gauche",
+        "LFI",
+        "planification",
+        "salaires",
+        "stratégie",
+        "Union européenne"
+      ],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "bb60b25dd0baa4fb0699",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "Hoo Fan Chon’s Loaded Question",
+      "url": "https://artreview.com/hoo-fan-chon-how-long-have-you-been-here-penang-review-beverly-yong/",
+      "published_at": "2026-12-16T17:38:36Z",
+      "section": "culture",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "6c407e23f7e47794ff4e",
+      "source_id": "granta",
+      "source": "Granta",
+      "title": "Top Reads | 2026 | Poetry",
+      "url": "https://granta.com/top-reads-2026-poetry/",
+      "author": "Aea Varfis-van Warmelo",
+      "published_at": "2026-12-16T16:51:29Z",
+      "section": "literature",
+      "publisher_categories": [
+        "Poetry",
+        "asta olivia nordenhof",
+        "frederick seidel",
+        "maggie millner",
+        "michael robbins",
+        "natalie shapero",
+        "olive franklin",
+        "osdany morales",
+        "patricia lockwood",
+        "rae armantrout",
+        "robert hass"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "7f3724a65386367919a0",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Don’t Be Fooled by Israel’s New Government",
+      "url": "https://tribunemag.co.uk/2026/12/dont-be-fooled-by-israel-new-government",
+      "author": "Yara Hawari",
+      "published_at": "2026-12-16T16:20:10Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "6f4c275f7653c86da34e",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "Breaking the News",
+      "url": "https://thebaffler.com/latest/breaking-the-news-mcbrien",
+      "author": "Tyler McBrien",
+      "published_at": "2026-12-16T16:04:20Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics",
+        "Big Tech",
+        "journalism",
+        "media",
+        "reportage",
+        "Silicon Valley",
+        "technology"
+      ],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "2540fb472702c567b80b",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "The ArtReview Holiday Gift Guide 2026",
+      "url": "https://artreview.com/the-artreview-holiday-gift-guide-2026/",
+      "published_at": "2026-12-16T14:51:09Z",
+      "section": "culture",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "7353a16a970555f7ecd8",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "Women in South Africa cannot have anything without it costing them everything",
+      "url": "https://africasacountry.com/2026/12/women-in-south-africa-cannot-have-anything-without-it-costing-them-everything",
+      "author": "Reabetswe Maputla",
+      "published_at": "2026-12-16T14:43:16Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "47344b0b4180bc4f6f8a",
+      "source_id": "granta",
+      "source": "Granta",
+      "title": "Top Reads | 2026 | Essays",
+      "url": "https://granta.com/top-reads-2026-essays/",
+      "author": "Aea Varfis-van Warmelo",
+      "published_at": "2026-12-16T14:39:20Z",
+      "publisher_categories": [
+        "Essays & Memoir",
+        "American Berserk",
+        "christian lorentzen",
+        "christopher bollas",
+        "jesse barron",
+        "Jon Fosse",
+        "jonathan lear",
+        "karl ove knausgard",
+        "marilynne robinson",
+        "merve emre",
+        "phil neel",
+        "Scandinavia",
+        "Sheila Heti",
+        "sophie kemp",
+        "stephanie wambugu",
+        "therapy"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "d37690f219377bbd92b4",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Neither Westminster nor Washington",
+      "url": "https://tribunemag.co.uk/2026/12/neither-westminster-nor-washington",
+      "author": "Coll McCail",
+      "published_at": "2026-12-16T12:30:36Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "9fb3d67550fb940510f1",
+      "source_id": "granta",
+      "source": "Granta",
+      "title": "Top Reads | 2026 | Fiction",
+      "url": "https://granta.com/top-reads-2026-fiction/",
+      "author": "Aea Varfis-van Warmelo",
+      "published_at": "2026-12-16T12:01:55Z",
+      "section": "literature",
+      "publisher_categories": [
+        "Fiction",
+        "Anne Serre",
+        "benjamin kunkel",
+        "Camilla Grudova",
+        "hansen shi",
+        "Jon Fosse",
+        "mary gaitskill",
+        "olakunle ologunro",
+        "Olga Ravn",
+        "rebecca curtis",
+        "vivek shanbhag"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "4be306407ad8fb42ce1e",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Democratise the Media",
+      "url": "https://tribunemag.co.uk/2026/12/democratise-the-media",
+      "author": "Daniel Hind",
+      "published_at": "2026-12-16T11:34:25Z",
+      "section": "politics",
+      "publisher_categories": [],
       "access": "unknown"
     },
     {
@@ -416,6 +1969,42 @@
       "author": "John Doran",
       "published_at": "2026-12-16T09:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Remember Them…"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "da5a59a75cdc47c21d68",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "The Coup Cycle",
+      "url": "https://tribunemag.co.uk/2026/12/the-coup-cycle",
+      "author": "Kevin Ochieng Okoth",
+      "published_at": "2026-12-16T08:46:08Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "db68b60c1ed5e17b6f95",
+      "source_id": "red-pepper",
+      "source": "Red Pepper",
+      "title": "Bias and the Beeb",
+      "url": "https://www.redpepper.org.uk/culture-media/media/bias-and-the-beeb/",
+      "author": "Gerry Hart",
+      "published_at": "2026-12-16T08:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Corporations",
+        "Media",
+        "Cairsti Russell",
+        "Catherine Happer"
+      ],
       "access": "unknown"
     },
     {
@@ -429,6 +2018,9 @@
       "author": "Patrick Clarke",
       "published_at": "2026-12-16T08:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Columns of the Year"
+      ],
       "access": "unknown"
     },
     {
@@ -442,6 +2034,125 @@
       "author": "Robert Barry",
       "published_at": "2026-12-16T06:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Reviews"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "7f4749bdf98c9b57a75e",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "What does it cost to inherit the state?",
+      "url": "https://africasacountry.com/2026/12/what-does-it-cost-to-inherit-the-state",
+      "author": "Rose Nneoma Abba",
+      "published_at": "2026-12-15T18:36:29Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics"
+      ],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "bbc03f794afed2bc0c27",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "The French Can No Longer Afford to Be French",
+      "url": "https://artreview.com/the-french-can-no-longer-afford-to-be-french-opinion-joanna-walsh/",
+      "published_at": "2026-12-15T17:34:17Z",
+      "section": "culture",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "d5164b059a02d722be18",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "The second desecration of Kiambaa",
+      "url": "https://africasacountry.com/2026/12/the-second-desecration-of-kiambaa",
+      "author": "Mohamed Amin Abdishukri Maalim",
+      "published_at": "2026-12-15T15:59:38Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics"
+      ],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "b727c2ac2a976affb4cf",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "‘Giving Life’, Dib Bangkok Review: An Unlikely Gathering",
+      "url": "https://artreview.com/giving-life-dib-bangkok-thailand-review-max-crosbie-jones/",
+      "published_at": "2026-12-15T15:12:53Z",
+      "section": "culture",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "5f56ed3968aa9d7d6f31",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "Micha Bar-Am, conflict photographer,1930–2026",
+      "url": "https://artreview.com/news-micha-bar-am-conflict-photographer19302026/",
+      "published_at": "2026-12-15T13:16:38Z",
+      "section": "culture",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "6fbfa43f4e49831a7520",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Tribune Announces New Editorial Advisory Board",
+      "url": "https://tribunemag.co.uk/2026/12/tribune-announces-new-editorial-advisory-board",
+      "author": "Tribune",
+      "published_at": "2026-12-15T13:02:24Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "a755159b58cfd111c453",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "Emmanuel Nassar, who brought Pop art to the Amazon, 1949–2026",
+      "url": "https://artreview.com/news-emmanuel-nassar-who-brought-pop-art-to-the-amazon-1949-2026/",
+      "published_at": "2026-12-15T11:17:45Z",
+      "section": "culture",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:42:07Z",
+      "id": "12422f5f54e18b5ca316",
+      "source_id": "artreview",
+      "source": "ArtReview",
+      "title": "Pierre-Olivier Costa dismissed as president of Mucem",
+      "url": "https://artreview.com/news-pierre-olivier-costa-dismissed-as-president-of-mucem/",
+      "published_at": "2026-12-15T09:53:39Z",
+      "section": "culture",
+      "publisher_categories": [],
       "access": "unknown"
     },
     {
@@ -455,6 +2166,9 @@
       "author": "John Doran",
       "published_at": "2026-12-15T09:46:10Z",
       "section": "culture",
+      "publisher_categories": [
+        "Art"
+      ],
       "access": "unknown"
     },
     {
@@ -468,6 +2182,25 @@
       "author": "Patrick Clarke",
       "published_at": "2026-12-15T08:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Columns of the Year"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "8a3ffebb2fdb1b00968c",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "Les braves : la tendresse et la Nation",
+      "url": "https://frustrationmagazine.fr/articles/les-braves-la-tendresse-et-la-nation",
+      "author": "Nicolas Framont",
+      "published_at": "2026-12-15T07:34:42Z",
+      "section": "culture",
+      "publisher_categories": [
+        "On a vu, lu, joué"
+      ],
       "access": "unknown"
     },
     {
@@ -481,6 +2214,47 @@
       "author": "Robert Barry",
       "published_at": "2026-12-15T06:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Reviews"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "dcc91962b627b8f51cb5",
+      "source_id": "red-pepper",
+      "source": "Red Pepper",
+      "title": "Join the RPM Board!",
+      "url": "https://www.redpepper.org.uk/culture-media/media/red-pepper-media-is-recruiting/",
+      "author": "Rhian Jones",
+      "published_at": "2026-12-14T17:57:40Z",
+      "publisher_categories": [
+        "Media"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "28e974ba1a5fe9f5f5ae",
+      "source_id": "granta",
+      "source": "Granta",
+      "title": "Ga Ta Nan, Ga Ta Nan Ku",
+      "url": "https://granta.com/ga-ta-nan-ga-ta-nan-ku/",
+      "author": "Aea Varfis-van Warmelo",
+      "published_at": "2026-12-14T17:34:38Z",
+      "publisher_categories": [
+        "Essays & Memoir",
+        "granta 177",
+        "Hausa",
+        "nigeria",
+        "oral storytelling",
+        "storytelling traditions",
+        "tradition"
+      ],
       "access": "unknown"
     },
     {
@@ -498,6 +2272,75 @@
     },
     {
       "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "8ec5ba81309cf170a6e3",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "Born free, yet living apartheid",
+      "url": "https://africasacountry.com/2026/12/born-free-yet-living-apartheid",
+      "author": "Minenhle Zakwe",
+      "published_at": "2026-12-14T14:51:04Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "22a8510fefa940e1adbe",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Gifts on the Periphery",
+      "url": "https://tribunemag.co.uk/2026/12/gifts-on-the-periphery",
+      "author": "Owen Hatherley",
+      "published_at": "2026-12-14T14:46:09Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "c5288a2e18f221ffc4d3",
+      "source_id": "declassified",
+      "source": "Declassified UK",
+      "title": "‘Guilty confessions’: The unofficial British army forum where users brag about bullying kids",
+      "url": "https://www.declassifieduk.org/guilty-confessions-the-unofficial-british-army-forum-where-users-brag-about-bullying-kids/",
+      "author": "IRFAN CHOWDHURY",
+      "published_at": "2026-12-14T11:21:13Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Africa",
+        "Archive",
+        "Middle East",
+        "Military",
+        "Top Stories",
+        "British military",
+        "Iraq",
+        "Sierra Leone"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "70a239700f6590443a0a",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "France Insoumise : après la victoire, c'est quoi le plan ?",
+      "url": "https://frustrationmagazine.fr/articles/france-insoumise-apres-la-victoire-c-est-quoi-le-plan",
+      "author": "Nicolas Framont",
+      "published_at": "2026-12-14T09:46:33Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politique politicienne"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
       "id": "4691ef6b87ecadec8be9",
       "source_id": "quietus",
@@ -507,6 +2350,9 @@
       "author": "Patrick Clarke",
       "published_at": "2026-12-14T07:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Reissues etc. of the Year"
+      ],
       "access": "unknown"
     },
     {
@@ -520,6 +2366,25 @@
       "author": "Robert Barry",
       "published_at": "2026-12-14T06:05:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Reviews"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "7d5c22620446b15a9ea8",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "Au-delà d’Andreas Malm, c’est l’humanité des Palestiniens que l’on réprime",
+      "url": "https://frustrationmagazine.fr/articles/au-dela-d-andreas-malm-c-est-l-humanite-des-palestiniens-que-l-on-reprime",
+      "author": "Tsedek !",
+      "published_at": "2026-12-12T15:07:23Z",
+      "section": "politics",
+      "publisher_categories": [
+        "International"
+      ],
       "access": "unknown"
     },
     {
@@ -533,6 +2398,131 @@
       "author": "Robert Barry",
       "published_at": "2026-12-12T06:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Books"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "2a1be07cf17c78c9b765",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "Who is Johannesburg’s regeneration for?",
+      "url": "https://africasacountry.com/2026/12/who-is-johannesburgs-regeneration-for",
+      "author": "Juan Pérez Ventura",
+      "published_at": "2026-12-11T19:01:46Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "f4a15a51731971c07ccf",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "Médiapart et les posts Facebook de Mélenchon : une approche biaisée",
+      "url": "https://frustrationmagazine.fr/articles/mediapart-et-les-posts-facebook-de-melenchon-une-approche-biaisee",
+      "author": "Rob Grams",
+      "published_at": "2026-12-11T17:09:31Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Antiracisme",
+        "Désintox",
+        "International",
+        "Médias",
+        "Politique politicienne"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "ded6b9a3922a0ce089d1",
+      "source_id": "granta",
+      "source": "Granta",
+      "title": "Umunna",
+      "url": "https://granta.com/umunna/",
+      "author": "Aea Varfis-van Warmelo",
+      "published_at": "2026-12-11T16:58:49Z",
+      "publisher_categories": [
+        "Essays & Memoir",
+        "accountability",
+        "community",
+        "granta 177",
+        "igbo",
+        "nigeria",
+        "tradition",
+        "vernacular"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "34b94361f3b1aeb6ce0c",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "“Il était temps !” : se politiser n’est pas une mince affaire",
+      "url": "https://frustrationmagazine.fr/articles/il-etait-temps-se-politiser-n-est-pas-une-mince-affaire",
+      "author": "Vy",
+      "published_at": "2026-12-11T16:10:21Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Antiracisme"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "a7d5d5a85eb698c34959",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "A forgotten site",
+      "url": "https://africasacountry.com/2026/12/a-forgotten-site",
+      "author": "Bárbara Rousseaux",
+      "published_at": "2026-12-11T15:00:50Z",
+      "section": "culture",
+      "publisher_categories": [
+        "Culture"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "c1f0a34738375b4ef5c7",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Break the Union, Break the Empire",
+      "url": "https://tribunemag.co.uk/2026/12/break-the-union-break-the-empire",
+      "author": "Matt Kennard",
+      "published_at": "2026-12-11T14:46:09Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "69389cfaf2719c316484",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "No Ordinary Love",
+      "url": "https://thebaffler.com/fiction/no-ordinary-love-mccalden",
+      "author": "Heather McCalden",
+      "published_at": "2026-12-11T12:59:00Z",
+      "section": "literature",
+      "publisher_categories": [
+        "Fiction",
+        "fiction"
+      ],
       "access": "unknown"
     },
     {
@@ -546,6 +2536,9 @@
       "author": "Robert Barry",
       "published_at": "2026-12-11T09:30:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Reviews"
+      ],
       "access": "unknown"
     },
     {
@@ -559,6 +2552,9 @@
       "author": "Patrick Clarke",
       "published_at": "2026-12-11T08:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Columns of the Year"
+      ],
       "access": "unknown"
     },
     {
@@ -572,6 +2568,114 @@
       "author": "Robert Barry",
       "published_at": "2026-12-11T06:00:00Z",
       "section": "culture",
+      "publisher_categories": [
+        "Reviews"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "6fafcc6fc6e0843a0d24",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "The art of making ends meet",
+      "url": "https://africasacountry.com/2026/12/the-art-of-making-ends-meet",
+      "author": "Khanya Mtshali",
+      "published_at": "2026-12-10T17:37:13Z",
+      "section": "culture",
+      "publisher_categories": [
+        "Culture"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "5b63ce5d37656908db8e",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "Protection de l’enfance : pourquoi tout le monde s’en fout ?",
+      "url": "https://frustrationmagazine.fr/articles/protection-de-l-enfance-pourquoi-tout-le-monde-s-en-fout",
+      "author": "Khalie Guirado",
+      "published_at": "2026-12-10T17:26:32Z",
+      "publisher_categories": [
+        "Santé & Psycho"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "6bea68a5c7b4181eeaeb",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "In plain sight",
+      "url": "https://africasacountry.com/2026/12/in-plain-sight",
+      "author": "Anne Okello",
+      "published_at": "2026-12-10T13:33:29Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "233b7a6a2aab04551134",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "Seeing Into Hell",
+      "url": "https://thebaffler.com/latest/seeing-into-hell-tan",
+      "author": "Alex Tan",
+      "published_at": "2026-12-10T12:59:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics",
+        "Austria",
+        "book review",
+        "literature",
+        "new directions",
+        "short stories"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "0ce8ed0d8abac289942a",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Iran: Empire Humbled",
+      "url": "https://tribunemag.co.uk/2026/12/iran-empire-humbled",
+      "author": "Eskandar Sadeghi-Boroujerdi",
+      "published_at": "2026-12-10T12:46:09Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "35e16531eede25924510",
+      "source_id": "granta",
+      "source": "Granta",
+      "title": "Kunya A Ido Take",
+      "url": "https://granta.com/kunya-a-ido-take/",
+      "author": "Brodie Crellin",
+      "published_at": "2026-12-10T11:37:09Z",
+      "publisher_categories": [
+        "Essays & Memoir",
+        "granta 177",
+        "Hausa",
+        "manners",
+        "nigeria",
+        "Northern Nigeria",
+        "shame"
+      ],
       "access": "unknown"
     },
     {
@@ -585,6 +2689,9 @@
       "author": "John Doran",
       "published_at": "2026-12-10T10:06:51Z",
       "section": "culture",
+      "publisher_categories": [
+        "Live Reviews"
+      ],
       "access": "unknown"
     },
     {
@@ -601,6 +2708,38 @@
       "access": "unknown"
     },
     {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "6e0d0e7f9be1343cef29",
+      "source_id": "granta",
+      "source": "Granta",
+      "title": "Japa",
+      "url": "https://granta.com/japa/",
+      "author": "Aea Varfis-van Warmelo",
+      "published_at": "2026-12-09T18:15:57Z",
+      "publisher_categories": [
+        "Essays & Memoir"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "f0787ed3d8c8d1f485ea",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "Collectif militant ou associatif : comment survivre aux conflits ?",
+      "url": "https://frustrationmagazine.fr/articles/collectif-militant-ou-associatif-comment-survivre-aux-conflits",
+      "author": "Hannah Beaumont, Pauline Langlois",
+      "published_at": "2026-12-09T16:01:09Z",
+      "publisher_categories": [
+        "Santé & Psycho"
+      ],
+      "access": "unknown"
+    },
+    {
       "author": null,
       "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
@@ -614,6 +2753,22 @@
       "access": "unknown"
     },
     {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "765e75ae825152d218b8",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "All our struggles are connected",
+      "url": "https://africasacountry.com/2026/12/all-our-struggles-are-connected",
+      "author": "South African Jews for a Free Palestine",
+      "published_at": "2026-12-09T15:05:32Z",
+      "publisher_categories": [
+        "Ancestors"
+      ],
+      "access": "unknown"
+    },
+    {
       "author": null,
       "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
@@ -624,6 +2779,230 @@
       "url": "https://newleftreview.org/sidecar/posts/done-differently",
       "published_at": "2026-12-09T13:04:29Z",
       "section": "politics",
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "30373ebb42a0ba01746e",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "My Nights with the Lonely Crowd",
+      "url": "https://thebaffler.com/latest/my-nights-with-the-lonely-crowd-young",
+      "author": "Becca Young",
+      "published_at": "2026-12-09T12:59:00Z",
+      "publisher_categories": [
+        "Culture Trust",
+        "books",
+        "commodification",
+        "instagram",
+        "literature",
+        "new york",
+        "social media"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "ccb43c354882009d944b",
+      "source_id": "red-pepper",
+      "source": "Red Pepper",
+      "title": "Anti-fascist Economics – review",
+      "url": "https://www.redpepper.org.uk/culture-media/books/anti-fascist-economics-review/",
+      "author": "Siobhan McGuirk",
+      "published_at": "2026-12-09T08:00:00Z",
+      "publisher_categories": [
+        "Alternative economies",
+        "Books",
+        "Ryan Breeden"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "00e34c584f05c1a24e02",
+      "source_id": "labor-notes",
+      "source": "Labor Notes",
+      "title": "Where Were They Hiding? UFCW Local Reveals 12,666 Non-Voting Fee Payers as Election Closes",
+      "url": "https://labornotes.org/2026/12/where-were-they-hiding-ufcw-local-reveals-12666-non-voting-fee-payers-election-closes",
+      "author": "Dan DiMaggio, Lisa Xu",
+      "published_at": "2026-12-08T21:39:34Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "85d1c551bf0912483070",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "Pourquoi Bolloré s’est-il fait tarter ?",
+      "url": "https://frustrationmagazine.fr/articles/pourquoi-bollore-s-est-il-fait-tarter",
+      "author": "Rob Grams",
+      "published_at": "2026-12-08T17:08:39Z",
+      "section": "politics",
+      "publisher_categories": [
+        "International",
+        "Économie"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "8e5a4a2436e4b409ece7",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "5+5 equals?",
+      "url": "https://africasacountry.com/2026/12/five-plus-five-equals",
+      "author": "Maher Mezahi",
+      "published_at": "2026-12-08T15:58:25Z",
+      "section": "culture",
+      "publisher_categories": [
+        "Culture"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "faa6b6664e522e4add2b",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "We can judge the past",
+      "url": "https://africasacountry.com/2026/12/we-can-judge-the-past",
+      "author": "José Lingna Nafafé",
+      "published_at": "2026-12-08T13:25:25Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "936930ddba13b9e7fd93",
+      "source_id": "declassified",
+      "source": "Declassified UK",
+      "title": "Blinded by nerve agent: Britain’s chemical weapons cover-up",
+      "url": "https://www.declassifieduk.org/blinded-by-nerve-agent-britains-chemical-weapons-cover-up/",
+      "author": "Martin Williams",
+      "published_at": "2026-12-08T12:00:10Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Military",
+        "Secrecy",
+        "Nuclear",
+        "Porton Down",
+        "Ronald Maddison"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "8dda65ff1c3b7a852f97",
+      "source_id": "labor-notes",
+      "source": "Labor Notes",
+      "title": "Bronx Nurses Replaced by A.I.",
+      "url": "https://labornotes.org/2026/12/bronx-nurses-replaced-ai",
+      "author": "Sarah Hughes",
+      "published_at": "2026-12-07T19:44:54Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "25494211ecb9a8446261",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Life Chances",
+      "url": "https://tribunemag.co.uk/2026/12/life-chances",
+      "author": "Katie Tobin",
+      "published_at": "2026-12-07T14:18:50Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "41fc9cfdc9bf41351b33",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "How Working-Class Young People Imagine the Future",
+      "url": "https://tribunemag.co.uk/2026/12/how-working-class-young-people-image-future",
+      "author": "Amit Singh",
+      "published_at": "2026-12-07T10:13:46Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "1bf5530f00eaf0df53c4",
+      "source_id": "declassified",
+      "source": "Declassified UK",
+      "title": "UK anti-torture policy ‘broken’ as high-risk intelligence requests jump",
+      "url": "https://www.declassifieduk.org/uk-anti-torture-policy-broken-as-high-risk-intelligence-requests-jump/",
+      "author": "Amaar Chowdhury",
+      "published_at": "2026-12-07T09:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Archive",
+        "Asia",
+        "Intelligence",
+        "Military",
+        "Secrecy",
+        "Top Stories",
+        "MI5",
+        "MI6",
+        "Ministry of Defence",
+        "National Crime Agency",
+        "The Principles",
+        "Torture"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "b2e7d62279225bf18ab7",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "Edna Kiplagat’s long run",
+      "url": "https://africasacountry.com/2026/12/edna-kiplagats-long-run",
+      "author": "Lorna Jepkoech Kimaiyo",
+      "published_at": "2026-12-05T04:53:45Z",
+      "section": "culture",
+      "publisher_categories": [
+        "Culture"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "b668b7b5a9807c5b62c0",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "David Lisnard, l’autre visage de l’extrême-droite",
+      "url": "https://frustrationmagazine.fr/articles/david-lisnard-l-autre-visage-de-l-extreme-droite",
+      "author": "Guillaume Étievant",
+      "published_at": "2026-12-04T17:26:51Z",
+      "publisher_categories": [
+        "Contre-portraits"
+      ],
       "access": "unknown"
     },
     {
@@ -653,6 +3032,331 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "e11984f0b1ac97a31e75",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "Five seconds to wave",
+      "url": "https://africasacountry.com/2026/12/five-seconds-to-wave",
+      "author": "Amanda Rinquest",
+      "published_at": "2026-12-04T13:13:47Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "25872b5feb5b84f81d8f",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Andreas Malm Arrested in Paris",
+      "url": "https://tribunemag.co.uk/2026/12/andreas-malm-arrested-in-paris",
+      "author": "Tribune",
+      "published_at": "2026-12-04T10:42:14Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "8f4fddcf7904aa63345f",
+      "source_id": "red-pepper",
+      "source": "Red Pepper",
+      "title": "Striking new alliances in Italy",
+      "url": "https://www.redpepper.org.uk/economics-unions-work/work-trade-unions/striking-new-alliances-in-italy/",
+      "author": "Gerry Hart",
+      "published_at": "2026-12-04T08:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Europe",
+        "Work and Unions",
+        "Debora Del Pistoia",
+        "Marco Perolini"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "818682a08a97189c0bd7",
+      "source_id": "labor-notes",
+      "source": "Labor Notes",
+      "title": "On Data Centers, Construction Unions Inch Toward Compromise",
+      "url": "https://labornotes.org/2026/12/data-centers-construction-unions-inch-toward-compromise",
+      "author": "Keith Brower Brown",
+      "published_at": "2026-12-03T20:01:29Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "937d1c4f42375c00ea7a",
+      "source_id": "aiac",
+      "source": "Africa Is a Country",
+      "title": "Who decides where they go next?",
+      "url": "https://africasacountry.com/2026/12/who-decides-where-they-go-next",
+      "author": "Zayaan Jappie",
+      "published_at": "2026-12-03T14:59:50Z",
+      "section": "culture",
+      "publisher_categories": [
+        "Culture"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "39aed7e5b3788830620e",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "Nontransparent Things",
+      "url": "https://thebaffler.com/latest/nontransparent-things-behrndt",
+      "author": "Ashlyn Behrndt",
+      "published_at": "2026-12-03T12:59:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics",
+        "government",
+        "housing",
+        "landlords",
+        "New York City",
+        "real estate",
+        "tenants"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "c77b5d15ed0b85d34bb9",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "The Memoir Problem",
+      "url": "https://tribunemag.co.uk/2026/12/the-memoir-problem",
+      "author": "Francesco Anselmetti",
+      "published_at": "2026-12-03T12:56:09Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "6082a990f72944a1ae24",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Michael Caine, Tory Class Warrior",
+      "url": "https://tribunemag.co.uk/2026/12/michael-caine-tory-class-warrior",
+      "author": "Marcus Barnett",
+      "published_at": "2026-12-03T10:22:20Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "7292c27129caedcf059f",
+      "source_id": "declassified",
+      "source": "Declassified UK",
+      "title": "Made in Wrexham: The UK factory secretly supplying Israel’s largest arms firm",
+      "url": "https://www.declassifieduk.org/made-in-wrexham-the-uk-factory-secretly-supplying-israels-largest-arms-firm/",
+      "author": "JOHN McEVOY",
+      "published_at": "2026-12-03T09:15:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Archive",
+        "Arms Trade",
+        "Middle East",
+        "Elbit Systems",
+        "Gaza",
+        "Israel",
+        "World Central Kitchen"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "8eb28569ceb125753f03",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "Élections espagnoles : mais que s’est-il donc passé ?",
+      "url": "https://frustrationmagazine.fr/articles/elections-espagnoles-mais-que-s-est-il-donc-passe",
+      "author": "Pablo Castaño",
+      "published_at": "2026-12-02T15:56:51Z",
+      "section": "politics",
+      "publisher_categories": [
+        "International"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "cc4444f846fb3dff5db5",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "The Truth About Welfare",
+      "url": "https://tribunemag.co.uk/2026/12/the-truth-about-welfare",
+      "author": "Jon Trickett",
+      "published_at": "2026-12-02T15:55:19Z",
+      "section": "politics",
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "0854283837d9f51d0f7b",
+      "source_id": "declassified",
+      "source": "Declassified UK",
+      "title": "What about Britain’s own cyber attacks?",
+      "url": "https://www.declassifieduk.org/what-about-britains-own-cyber-attacks/",
+      "author": "MARK CURTIS",
+      "published_at": "2026-12-02T09:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Archive",
+        "Europe",
+        "Intelligence",
+        "GCHQ"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "b50beda8f1aaa9853101",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "Is This It",
+      "url": "https://thebaffler.com/latest/is-this-it-price",
+      "author": "Tony Price",
+      "published_at": "2026-12-01T16:19:14Z",
+      "section": "culture",
+      "publisher_categories": [
+        "Culture Trust",
+        "book review",
+        "criticism",
+        "culture",
+        "indie",
+        "Music",
+        "music business"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "5a75a8ff3d4b4252a210",
+      "source_id": "red-pepper",
+      "source": "Red Pepper",
+      "title": "End Times Fascism – review",
+      "url": "https://www.redpepper.org.uk/culture-media/books/end-times-fascism-review/",
+      "author": "Rhian Jones",
+      "published_at": "2026-12-01T08:00:00Z",
+      "publisher_categories": [
+        "Books",
+        "Democracy",
+        "Technology",
+        "Darcy White"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "d88192db29cb9a046c40",
+      "source_id": "granta",
+      "source": "Granta",
+      "title": "The Nigerian Factor",
+      "url": "https://granta.com/the-nigerian-factor/",
+      "author": "Aea Varfis-van Warmelo",
+      "published_at": "2026-12-01T07:00:46Z",
+      "publisher_categories": [
+        "Essays & Memoir",
+        "African literature",
+        "chimamanda ngozi adichie",
+        "chinua achebe",
+        "Dangote",
+        "granta 177",
+        "igbo",
+        "Lagos",
+        "nigeria",
+        "nigerian fiction",
+        "nigerian military",
+        "west africa",
+        "wole soyinka"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "4f663c11cf28bebcaee3",
+      "source_id": "granta",
+      "source": "Granta",
+      "title": "Sugar Girls",
+      "url": "https://granta.com/sugar-girls/",
+      "author": "Aea Varfis-van Warmelo",
+      "published_at": "2026-12-01T06:59:10Z",
+      "section": "literature",
+      "publisher_categories": [
+        "Fiction",
+        "adolescence",
+        "girlhood",
+        "girls",
+        "granta 177",
+        "nigeria",
+        "nigerian fiction"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "d775ec4ea105b9c7ae9c",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "Avoir des enfants malgré la fin du monde",
+      "url": "https://frustrationmagazine.fr/articles/avoir-des-enfants-malgre-la-fin-du-monde",
+      "author": "Clément Sénéchal",
+      "published_at": "2026-11-30T12:22:39Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Écologie",
+        "Éducation"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "43f355e948529ae89063",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "Comment la gauche américaine a enterré le trumpisme",
+      "url": "https://frustrationmagazine.fr/articles/gauche-americaine",
+      "author": "Politicoboy",
+      "published_at": "2026-11-27T18:06:35Z",
+      "section": "politics",
+      "publisher_categories": [
+        "International",
+        "Politique politicienne"
+      ],
+      "access": "unknown"
+    },
+    {
       "author": null,
       "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
@@ -679,6 +3383,58 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "c91fb9d0a5166e32ff66",
+      "source_id": "red-pepper",
+      "source": "Red Pepper",
+      "title": "New markets for creeping militarism",
+      "url": "https://www.redpepper.org.uk/culture-media/technology/the-militarisation-of-tech/",
+      "author": "Gerry Hart",
+      "published_at": "2026-11-27T08:00:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Technology",
+        "War",
+        "Corporate Watch"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "c8cc82b1185b7a55613b",
+      "source_id": "red-pepper",
+      "source": "Red Pepper",
+      "title": "NAZA – review",
+      "url": "https://www.redpepper.org.uk/culture-media/stage-screen/naza-review/",
+      "author": "Siobhan McGuirk",
+      "published_at": "2026-11-27T08:00:00Z",
+      "publisher_categories": [
+        "Middle East",
+        "Stage and screen",
+        "Graham MacPhee"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "d10f0c90c93df1dfca7a",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "La France vit-elle sous régime autoritaire ?",
+      "url": "https://frustrationmagazine.fr/articles/la-france-vit-elle-sous-regime-autoritaire",
+      "author": "Nicolas Framont",
+      "published_at": "2026-11-26T17:13:32Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Édito"
+      ],
+      "access": "unknown"
+    },
+    {
       "author": null,
       "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
@@ -689,6 +3445,96 @@
       "url": "https://newleftreview.org/sidecar/posts/subtle-moves",
       "published_at": "2026-11-26T10:28:22Z",
       "section": "culture",
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "580ad93d770ba5382309",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "Ralph Waldo Emerson",
+      "url": "https://thebaffler.com/fiction/ralph-waldo-emerson-mungiello",
+      "author": "Michael Mungiello",
+      "published_at": "2026-11-25T12:59:00Z",
+      "section": "literature",
+      "publisher_categories": [
+        "Fiction",
+        "fiction"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "0087ffc8a84a4194b94e",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "Jupiter : le ciné de guerre froide et la fascination pour le pouvoir",
+      "url": "https://frustrationmagazine.fr/articles/jupiter-le-cine-de-guerre-froide-et-la-fascination-pour-le-pouvoir",
+      "author": "Rob Grams",
+      "published_at": "2026-11-25T12:52:07Z",
+      "publisher_categories": [
+        "International",
+        "On a vu, lu, joué"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "d2d0d73fc0ce55b751f2",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "Revolutionary Crime",
+      "url": "https://thebaffler.com/latest/revolutionary-crime-osterweil",
+      "author": "Vicky Osterweil",
+      "published_at": "2026-11-24T16:49:17Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics",
+        "American history",
+        "capitalism",
+        "health care",
+        "insurance",
+        "interview",
+        "leftists",
+        "organizing"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "e8d1688e5fe2d689e596",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "Réussir une grève générale : les leçons espagnoles",
+      "url": "https://frustrationmagazine.fr/articles/reussir-une-greve-generale",
+      "author": "Pablo Castaño",
+      "published_at": "2026-11-24T09:48:27Z",
+      "section": "politics",
+      "publisher_categories": [
+        "International",
+        "Travail"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "243416c57cd3bf4a7d4b",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "\"Je ne suis pas dépressive, non, je suis lucide\", Sophie, travailleuse appauvrie",
+      "url": "https://frustrationmagazine.fr/articles/je-ne-suis-pas-depressive-non-je-suis-lucide",
+      "author": "Sophie Toutlemonde",
+      "published_at": "2026-11-20T16:15:01Z",
+      "publisher_categories": [
+        "Vos frustrations"
+      ],
       "access": "unknown"
     },
     {
@@ -718,6 +3564,42 @@
       "access": "unknown"
     },
     {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "f95572f888ab7ba2560c",
+      "source_id": "red-pepper",
+      "source": "Red Pepper",
+      "title": "I Won’t Pretend These Missiles Are Stars – review",
+      "url": "https://www.redpepper.org.uk/culture-media/books/i-wont-pretend-these-missiles-are-stars-review/",
+      "author": "Siobhan McGuirk",
+      "published_at": "2026-11-20T08:00:00Z",
+      "publisher_categories": [
+        "Books",
+        "War",
+        "Hank Kennedy"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "29980b9494ae31b1dc2b",
+      "source_id": "frustration",
+      "source": "Frustration",
+      "title": "Gilbert Achcar : « L’anti-impérialisme défend le droit des peuples à l’autodétermination »",
+      "url": "https://frustrationmagazine.fr/articles/gilbert-achcar-l-anti-imperialisme-defend-le-droit-des-peuples-a-l-autodetermination",
+      "author": "Gilbert Achcar, Joseph Andras",
+      "published_at": "2026-11-19T14:19:40Z",
+      "publisher_categories": [
+        "Entretien",
+        "International",
+        "On a vu, lu, joué"
+      ],
+      "access": "unknown"
+    },
+    {
       "author": null,
       "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
@@ -728,6 +3610,47 @@
       "url": "https://newleftreview.org/sidecar/posts/splintering-hegemony",
       "published_at": "2026-11-19T11:14:59Z",
       "section": "politics",
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "4780f31e18a7a7bca4ba",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "Enemy Mine",
+      "url": "https://thebaffler.com/latest/enemy-mine-rawoot",
+      "author": "Ilham Rawoot",
+      "published_at": "2026-11-18T12:59:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics",
+        "bosnia",
+        "colonialism",
+        "mines",
+        "sarajevo",
+        "UN",
+        "Yugoslavia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "4e0bfb5aef12efa66086",
+      "source_id": "red-pepper",
+      "source": "Red Pepper",
+      "title": "Britain’s repatriation laws still ignore history",
+      "url": "https://www.redpepper.org.uk/culture-media/art-and-museums/the-history-britains-new-law-still-ignores/",
+      "author": "Gerry Hart",
+      "published_at": "2026-11-18T08:00:00Z",
+      "publisher_categories": [
+        "Africa",
+        "Art",
+        "Imperialism",
+        "Obongodu Paul Unanam"
+      ],
       "access": "unknown"
     },
     {
@@ -757,6 +3680,23 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "cd416b326483cd112eb6",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "A Woman Alone Under the Neem Tree",
+      "url": "https://thebaffler.com/fiction/a-woman-alone-under-the-neem-tree-mamoun",
+      "author": "Rania Mamoun",
+      "published_at": "2026-11-13T12:59:00Z",
+      "section": "literature",
+      "publisher_categories": [
+        "Fiction",
+        "fiction"
+      ],
+      "access": "unknown"
+    },
+    {
       "author": null,
       "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
@@ -767,6 +3707,28 @@
       "url": "https://newleftreview.org/sidecar/posts/myriad-war",
       "published_at": "2026-11-12T14:05:37Z",
       "section": "politics",
+      "access": "unknown"
+    },
+    {
+      "section": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "9f0ec741ee3c4e5a72e5",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "Blockheads",
+      "url": "https://thebaffler.com/latest/blockheads-dolan",
+      "author": "Martin Dolan",
+      "published_at": "2026-11-11T16:06:03Z",
+      "publisher_categories": [
+        "Culture Trust",
+        "cyberlibertarian",
+        "Elon Musk",
+        "games",
+        "microsoft",
+        "Silicon Valley",
+        "video games"
+      ],
       "access": "unknown"
     },
     {
@@ -809,6 +3771,50 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "b15323878342b20eb111",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "Slough of Despond",
+      "url": "https://thebaffler.com/latest/slough-of-despond-basile",
+      "author": "Drew Basile",
+      "published_at": "2026-11-02T16:02:04Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics",
+        "artificial intelligence",
+        "capitalism",
+        "conservatism",
+        "Far Right",
+        "technology"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "6366b061cb0159799a8f",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "Known Unknowns",
+      "url": "https://thebaffler.com/latest/known-unknowns-burton",
+      "author": "Josef Burton",
+      "published_at": "2026-11-02T12:59:00Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Israel and Palestine in Context",
+        "Politics",
+        "Biden",
+        "Gaza",
+        "israel",
+        "netanyahu",
+        "palestine",
+        "war"
+      ],
+      "access": "unknown"
+    },
+    {
       "author": null,
       "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
@@ -822,6 +3828,23 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "91605eb46e5067eb3aa4",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "My Lonely Woodland Heart Lies Here",
+      "url": "https://thebaffler.com/fiction/my-lonely-woodland-heart-lies-here-van-young",
+      "author": "Adrian Van Young",
+      "published_at": "2026-10-30T13:00:15Z",
+      "section": "literature",
+      "publisher_categories": [
+        "Fiction",
+        "fiction"
+      ],
+      "access": "unknown"
+    },
+    {
       "section": null,
       "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
@@ -832,6 +3855,28 @@
       "url": "https://tolkajournal.org/read-online/pyromania/",
       "author": "Liam Harrison",
       "published_at": "2026-10-26T15:44:33Z",
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "3707368eeac396a8e7d4",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "An Almost Classical Mode",
+      "url": "https://thebaffler.com/latest/an-almost-classical-mode-ng",
+      "author": "Kevin Ng",
+      "published_at": "2026-10-26T11:59:00Z",
+      "section": "culture",
+      "publisher_categories": [
+        "Culture Trust",
+        "Appalachia",
+        "book review",
+        "classical music",
+        "historical fiction",
+        "Leo Tolstoy",
+        "Music"
+      ],
       "access": "unknown"
     },
     {
@@ -858,6 +3903,26 @@
       "url": "https://tolkajournal.org/read-online/fumbling-in-the-dark-gustav-parker-hibbett/",
       "author": "Liam Harrison",
       "published_at": "2026-10-21T12:28:48Z",
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T10:38:28Z",
+      "id": "c5b88144875aee9361f7",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "Learning to Do the World",
+      "url": "https://thebaffler.com/latest/learning-to-do-the-world-gornick",
+      "author": "Vivian Gornick",
+      "published_at": "2026-10-20T14:59:03Z",
+      "section": "politics",
+      "publisher_categories": [
+        "Politics",
+        "feminism",
+        "obituary",
+        "organizing",
+        "politics"
+      ],
       "access": "unknown"
     },
     {

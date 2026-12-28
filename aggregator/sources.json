@@ -112,7 +112,8 @@
       "homepage": "https://thebaffler.com/latest",
       "sections": [
         "politics",
-        "culture"
+        "culture",
+        "literature"
       ],
       "default_section": null,
       "default_kind": null,
@@ -122,10 +123,16 @@
       ],
       "listing_url": "https://thebaffler.com/latest",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
-      "notes": "Classify individual pieces; do not duplicate across sections."
+      "verification": "live-feed-robots-and-section-rules-verified",
+      "notes": "Classify individual pieces; do not duplicate across sections.",
+      "section_rules": {
+        "politics": "politics",
+        "fiction": "literature",
+        "music": "culture",
+        "culture": "culture"
+      }
     },
     {
       "id": "drift",
@@ -154,7 +161,8 @@
       "name": "Red Pepper",
       "homepage": "https://www.redpepper.org.uk/",
       "sections": [
-        "politics"
+        "politics",
+        "culture"
       ],
       "default_section": null,
       "default_kind": null,
@@ -164,10 +172,26 @@
       ],
       "listing_url": "https://www.redpepper.org.uk/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
-      "notes": ""
+      "verification": "live-feed-robots-and-section-rules-verified",
+      "notes": "",
+      "section_rules": {
+        "books": "culture",
+        "stage and screen": "culture",
+        "art": "culture",
+        "europe": "politics",
+        "alternative economies": "politics",
+        "corporations": "politics",
+        "democracy": "politics",
+        "human rights": "politics",
+        "imperialism": "politics",
+        "middle east": "politics",
+        "migration": "politics",
+        "war": "politics",
+        "work and unions": "politics",
+        "africa": "politics"
+      }
     },
     {
       "id": "freedom",
@@ -256,7 +280,7 @@
       "sections": [
         "politics"
       ],
-      "default_section": null,
+      "default_section": "politics",
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
@@ -264,10 +288,10 @@
       ],
       "listing_url": "https://www.contretemps.eu/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
-      "notes": "French."
+      "verification": "live-feed-robots-and-section-rules-verified",
+      "notes": "French. Reviewed source-scope default: assign to the single section recorded in the supplied register; keep publisher categories where present."
     },
     {
       "id": "frustration",
@@ -285,10 +309,24 @@
       ],
       "listing_url": "https://frustrationmagazine.fr/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
-      "notes": "French. Verify current host and freshness, select one endpoint."
+      "verification": "live-feed-robots-and-section-rules-verified",
+      "notes": "French. Verify current host and freshness, select one endpoint. Exact publisher category rules only; conflicts remain unclassified and Vidéo items are excluded.",
+      "section_rules": {
+        "on a vu, lu, joué": "culture",
+        "international": "politics",
+        "économie": "politics",
+        "politique politicienne": "politics",
+        "travail": "politics",
+        "antiracisme": "politics",
+        "écologie": "politics",
+        "édito": "politics",
+        "éducation": "politics"
+      },
+      "exclude_categories": [
+        "Vidéo"
+      ]
     },
     {
       "id": "mia",
@@ -335,7 +373,8 @@
       "name": "Africa Is a Country",
       "homepage": "https://africasacountry.com/",
       "sections": [
-        "politics"
+        "politics",
+        "culture"
       ],
       "default_section": null,
       "default_kind": null,
@@ -345,10 +384,14 @@
       ],
       "listing_url": "https://africasacountry.com/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
-      "notes": "Site generally CC BY 4.0 unless otherwise specified; verify before reuse."
+      "verification": "live-feed-robots-and-section-rules-verified",
+      "notes": "Site generally CC BY 4.0 unless otherwise specified; verify before reuse.",
+      "section_rules": {
+        "politics": "politics",
+        "culture": "culture"
+      }
     },
     {
       "id": "labor-notes",
@@ -357,7 +400,7 @@
       "sections": [
         "politics"
       ],
-      "default_section": null,
+      "default_section": "politics",
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
@@ -365,10 +408,10 @@
       ],
       "listing_url": "https://labornotes.org/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
-      "notes": ""
+      "verification": "live-feed-robots-and-section-rules-verified",
+      "notes": "Reviewed source-scope default: assign to the single section recorded in the supplied register; keep publisher categories where present."
     },
     {
       "id": "monde-diplo",
@@ -398,7 +441,7 @@
       "sections": [
         "politics"
       ],
-      "default_section": null,
+      "default_section": "politics",
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
@@ -406,10 +449,10 @@
       ],
       "listing_url": "https://tribunemag.co.uk/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
-      "notes": ""
+      "verification": "live-feed-robots-and-section-rules-verified",
+      "notes": "Reviewed source-scope default: assign to the single section recorded in the supplied register; keep publisher categories where present."
     },
     {
       "id": "declassified",
@@ -418,7 +461,7 @@
       "sections": [
         "politics"
       ],
-      "default_section": null,
+      "default_section": "politics",
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
@@ -426,10 +469,10 @@
       ],
       "listing_url": "https://www.declassifieduk.org/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
-      "notes": ""
+      "verification": "live-feed-robots-and-section-rules-verified",
+      "notes": "Reviewed source-scope default: assign to the single section recorded in the supplied register; keep publisher categories where present."
     },
     {
       "id": "reporterre",
@@ -498,7 +541,7 @@
       "sections": [
         "culture"
       ],
-      "default_section": null,
+      "default_section": "culture",
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
@@ -506,10 +549,10 @@
       ],
       "listing_url": "https://www.artforum.com/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
-      "notes": ""
+      "verification": "live-feed-robots-and-section-rules-verified",
+      "notes": "Reviewed source-scope default: assign to the single section recorded in the supplied register; keep publisher categories where present."
     },
     {
       "id": "artreview",
@@ -518,19 +561,18 @@
       "sections": [
         "culture"
       ],
-      "default_section": null,
+      "default_section": "culture",
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
-        "https://artreview.com/rss.xml",
-        "https://artreview.com/feed/"
+        "https://artreview.com/rss.xml"
       ],
       "listing_url": "https://artreview.com/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
-      "notes": "Test and validate actual content and freshness; listing fallback."
+      "verification": "live-feed-robots-and-section-rules-verified",
+      "notes": "Use the verified rss.xml endpoint; /feed/ returned 404. Assign to culture under the supplied register scope."
     },
     {
       "id": "spike",
@@ -733,10 +775,14 @@
       ],
       "listing_url": "https://granta.com/",
       "listing": {},
-      "enabled": false,
+      "enabled": true,
       "register_state": "planned",
-      "verification": "unverified",
-      "notes": "Separate original fiction, poetry and creative nonfiction from reviews, interviews and essays. Mix of free and subscriber content."
+      "verification": "live-feed-robots-and-section-rules-verified",
+      "notes": "Separate original fiction, poetry and creative nonfiction from reviews, interviews and essays. Mix of free and subscriber content.",
+      "section_rules": {
+        "fiction": "literature",
+        "poetry": "literature"
+      }
     },
     {
       "id": "nplusone",

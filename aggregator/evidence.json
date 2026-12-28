@@ -1,6 +1,2935 @@
 {
-  "checked_at": "2026-12-28T01:23:25.041688+00:00",
+  "checked_at": "2026-12-28T10:26:41Z",
+  "selection": "explicit IDs",
   "results": [
+    {
+      "id": "aiac",
+      "name": "Africa Is a Country",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:26:41Z",
+      "checks": [
+        {
+          "url": "https://africasacountry.com/feed/",
+          "final_url": "https://africasacountry.com/feed/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 20,
+          "latest_date": "2026-12-24T20:49:17Z",
+          "metadata": {
+            "titles": 20,
+            "authors": 20,
+            "dated": 20,
+            "classified": 0,
+            "with_publisher_categories": 20,
+            "publisher_category_counts": {
+              "Updates": 1,
+              "Culture": 9,
+              "Politics": 9,
+              "Ancestors": 1
+            },
+            "section_counts": {}
+          },
+          "sample_items": [
+            {
+              "title": "On Safari",
+              "url": "https://africasacountry.com/2026/12/on-safari-1",
+              "published_at": "2026-12-24T20:49:17Z",
+              "author": "William Shoki",
+              "publisher_categories": [
+                "Updates"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Who are we writing for?",
+              "url": "https://africasacountry.com/2026/12/who-are-we-writing-for",
+              "published_at": "2026-12-23T21:31:27Z",
+              "author": "Shamira Ibrahim",
+              "publisher_categories": [
+                "Culture"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Is candombe left wing?",
+              "url": "https://africasacountry.com/2026/12/is-candombe-left-wing",
+              "published_at": "2026-12-21T15:18:53Z",
+              "author": "Mariana Giacobbe",
+              "publisher_categories": [
+                "Culture"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "The anxieties of an economy built on hope",
+              "url": "https://africasacountry.com/2026/12/the-anxieties-of-an-economy-built-on-hope",
+              "published_at": "2026-12-18T20:11:29Z",
+              "author": "Kufreabasi Eyo",
+              "publisher_categories": [
+                "Culture"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Being looked at is not the same as being seen",
+              "url": "https://africasacountry.com/2026/12/being-looked-at-is-not-the-same-as-being-seen",
+              "published_at": "2026-12-18T12:36:00Z",
+              "author": "Zayaan Jappie",
+              "publisher_categories": [
+                "Culture"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ambient-receiver",
+      "name": "Ambient Receiver",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.ambientreceiver.org/contents",
+          "final_url": "https://www.ambientreceiver.org/contents",
+          "result": "error",
+          "error": "HTTP 404",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "artforum",
+      "name": "Artforum",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.artforum.com/feed/",
+          "final_url": "https://www.artforum.com/feed/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 12,
+          "latest_date": "2026-12-23T18:23:35Z",
+          "metadata": {
+            "titles": 12,
+            "authors": 12,
+            "dated": 12,
+            "classified": 0,
+            "with_publisher_categories": 12
+          },
+          "sample_items": [
+            {
+              "title": "Manhattan District Attorney Returns Looted Artifacts to Six Countries",
+              "url": "https://www.artforum.com/news/manhattan-district-attorney-looted-artifacts-six-countries-1234766642/",
+              "published_at": "2026-12-23T18:23:35Z",
+              "author": "News Desk",
+              "publisher_categories": [
+                "News",
+                "Metropolitan Museum of Art",
+                "repatriation"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "In Nice, Mamac Reopens Amid Renovation Delays",
+              "url": "https://www.artforum.com/news/nice-mamac-reopens-amid-renovation-delays-1234766609/",
+              "published_at": "2026-12-23T17:51:10Z",
+              "author": "News Desk",
+              "publisher_categories": [
+                "News",
+                "Éric Ciotti",
+                "João Luís Carrilho da Graça",
+                "mamac",
+                "Musée d'Art Moderne et d'Art Contemporain",
+                "nice"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "80 Vancouver Artists Forced from Studios Amid Redevelopment of Historic Hotel",
+              "url": "https://www.artforum.com/news/80-vancouver-artists-forced-from-studios-at-hotel-1234766579/",
+              "published_at": "2026-12-23T17:24:24Z",
+              "author": "News Desk",
+              "publisher_categories": [
+                "News",
+                "City Centre Motor Hotel",
+                "Real Estate",
+                "Vancouver"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Reina Sofía Values Picasso’s Guernica at €0",
+              "url": "https://www.artforum.com/news/reina-sofia-values-picassos-guernica-at-nothing-1234766560/",
+              "published_at": "2026-12-23T17:13:36Z",
+              "author": "News Desk",
+              "publisher_categories": [
+                "News",
+                "Guernica",
+                "market",
+                "Museo Nacional Centro de Arte Reina Sofía",
+                "Pablo Picasso"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Printed Matter Cancels 2027 LA Art Book Fair",
+              "url": "https://www.artforum.com/news/printed-matter-cancels-2027-los-angeles-art-book-fair-1234766501/",
+              "published_at": "2026-12-22T22:53:17Z",
+              "author": "News Desk",
+              "publisher_categories": [
+                "News",
+                "Cancellations",
+                "fairs",
+                "Printed Matter"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "artreview",
+      "name": "ArtReview",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://artreview.com/rss.xml",
+          "final_url": "https://artreview.com/rss.xml",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 20,
+          "latest_date": "2026-12-24T12:40:17Z",
+          "metadata": {
+            "titles": 20,
+            "authors": 0,
+            "dated": 20,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "Nilima Sheikh: Fractured Skies over Kashmir",
+              "url": "https://artreview.com/nilima-sheikh-fractured-skies-moma-new-york-review-jenny-wu/",
+              "published_at": "2026-12-24T12:40:17Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "What Did an ‘Exhibition’ Mean in 2026?",
+              "url": "https://artreview.com/year-in-review-what-did-an-exhibition-mean-in-2026-antonia-majaca/",
+              "published_at": "2026-12-23T12:01:12Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "What Did ‘Architecture’ Mean in 2026?",
+              "url": "https://artreview.com/year-in-review-what-did-architecture-mean-in-2026-sam-jacob/",
+              "published_at": "2026-12-23T11:56:41Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Taryn Simon: The Absurdity of Intelligence",
+              "url": "https://artreview.com/taryn-simon-father-country-i-do-love-you-the-guggenheim-new-york-review-marcus-civin/",
+              "published_at": "2026-12-23T11:48:08Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "What Did ‘Authority’ Mean in 2026?",
+              "url": "https://artreview.com/year-in-review-what-did-authority-mean-in-2026-alex-hochuli/",
+              "published_at": "2026-12-22T17:45:40Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        },
+        {
+          "url": "https://artreview.com/feed/",
+          "final_url": "https://artreview.com/feed/",
+          "result": "error",
+          "error": "HTTP 404",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "asymptote",
+      "name": "Asymptote",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.asymptotejournal.com/blog/feed/",
+          "final_url": "https://www.asymptotejournal.com/blog/feed/",
+          "result": "error",
+          "error": "HTTP 403",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "baffler",
+      "name": "The Baffler",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:26:41Z",
+      "checks": [
+        {
+          "url": "https://thebaffler.com/feed",
+          "final_url": "https://thebaffler.com/feed",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 18,
+          "latest_date": "2026-12-22T12:59:00Z",
+          "metadata": {
+            "titles": 18,
+            "authors": 18,
+            "dated": 18,
+            "classified": 0,
+            "with_publisher_categories": 18,
+            "publisher_category_counts": {
+              "Politics": 9,
+              "round-up": 1,
+              "Fiction": 5,
+              "fiction": 5,
+              "Big Tech": 1,
+              "journalism": 1,
+              "media": 1,
+              "reportage": 1,
+              "Silicon Valley": 2,
+              "technology": 2,
+              "Austria": 1,
+              "book review": 3,
+              "literature": 2,
+              "new directions": 1,
+              "short stories": 1,
+              "Culture Trust": 4,
+              "books": 1,
+              "commodification": 1,
+              "instagram": 1,
+              "new york": 1,
+              "social media": 1,
+              "government": 1,
+              "housing": 1,
+              "landlords": 1,
+              "New York City": 1,
+              "real estate": 1,
+              "tenants": 1,
+              "criticism": 1,
+              "culture": 1,
+              "indie": 1,
+              "Music": 2,
+              "music business": 1,
+              "American history": 1,
+              "capitalism": 2,
+              "health care": 1,
+              "insurance": 1,
+              "interview": 1,
+              "leftists": 1,
+              "organizing": 2,
+              "bosnia": 1,
+              "colonialism": 1,
+              "mines": 1,
+              "sarajevo": 1,
+              "UN": 1,
+              "Yugoslavia": 1,
+              "cyberlibertarian": 1,
+              "Elon Musk": 1,
+              "games": 1,
+              "microsoft": 1,
+              "video games": 1,
+              "artificial intelligence": 1,
+              "conservatism": 1,
+              "Far Right": 1,
+              "Israel and Palestine in Context": 1,
+              "Biden": 1,
+              "Gaza": 1,
+              "israel": 1,
+              "netanyahu": 1,
+              "palestine": 1,
+              "war": 1,
+              "Appalachia": 1,
+              "classical music": 1,
+              "historical fiction": 1,
+              "Leo Tolstoy": 1,
+              "feminism": 1,
+              "obituary": 1,
+              "politics": 1
+            },
+            "section_counts": {}
+          },
+          "sample_items": [
+            {
+              "title": "Our Year of The Baffler, 2026",
+              "url": "https://thebaffler.com/latest/our-year-of-the-baffler-2026-webb",
+              "published_at": "2026-12-22T12:59:00Z",
+              "author": "Zachariah Webb",
+              "publisher_categories": [
+                "Politics",
+                "round-up"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Involuntary Hyperfocus",
+              "url": "https://thebaffler.com/fiction/involuntary-hyperfocus-grimstad",
+              "published_at": "2026-12-18T12:59:00Z",
+              "author": "Paul Grimstad",
+              "publisher_categories": [
+                "Fiction",
+                "fiction"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Breaking the News",
+              "url": "https://thebaffler.com/latest/breaking-the-news-mcbrien",
+              "published_at": "2026-12-16T16:04:20Z",
+              "author": "Tyler McBrien",
+              "publisher_categories": [
+                "Politics",
+                "Big Tech",
+                "journalism",
+                "media",
+                "reportage",
+                "Silicon Valley",
+                "technology"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "No Ordinary Love",
+              "url": "https://thebaffler.com/fiction/no-ordinary-love-mccalden",
+              "published_at": "2026-12-11T12:59:00Z",
+              "author": "Heather McCalden",
+              "publisher_categories": [
+                "Fiction",
+                "fiction"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Seeing Into Hell",
+              "url": "https://thebaffler.com/latest/seeing-into-hell-tan",
+              "published_at": "2026-12-10T12:59:00Z",
+              "author": "Alex Tan",
+              "publisher_categories": [
+                "Politics",
+                "Austria",
+                "book review",
+                "literature",
+                "new directions",
+                "short stories"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basta",
+      "name": "Basta!",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://basta.media/spip.php?page=backend",
+          "final_url": "https://basta.media/spip.php?page=backend",
+          "result": "error",
+          "error": "robots.txt disallows this URL",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "blackbox",
+      "name": "Blackbox Manifold",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://blackboxmanifold.sites.sheffield.ac.uk/",
+          "final_url": "https://blackboxmanifold.sites.sheffield.ac.uk/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 88,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 88,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "Issue 36: current issue",
+              "url": "https://blackboxmanifold.sites.sheffield.ac.uk/issue-36-current-issue",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            },
+            {
+              "title": "Issue 35",
+              "url": "https://blackboxmanifold.sites.sheffield.ac.uk/issue-35",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            },
+            {
+              "title": "Issue 34",
+              "url": "https://blackboxmanifold.sites.sheffield.ac.uk/issue-34",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            },
+            {
+              "title": "Issue 33",
+              "url": "https://blackboxmanifold.sites.sheffield.ac.uk/issues/issue-33/issue-33",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            },
+            {
+              "title": "Issue 32",
+              "url": "https://blackboxmanifold.sites.sheffield.ac.uk/issues/issue-32_1/issue-32",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blush",
+      "name": "Blush",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.blush-lit.com/",
+          "final_url": "https://www.blush-lit.com/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 72,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 72,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "Robert Fernandez",
+              "url": "https://www.blush-lit.com/journal",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            },
+            {
+              "title": "open and enrolling",
+              "url": "https://www.blush-lit.com/workshop",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            },
+            {
+              "title": "info here",
+              "url": "https://www.blush-lit.com/submit",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            },
+            {
+              "title": "illicit shop",
+              "url": "https://www.blush-lit.com/illicit-zines",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            },
+            {
+              "title": "chapbooks",
+              "url": "https://www.blush-lit.com/books",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brooklyn-rail",
+      "name": "The Brooklyn Rail",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://brooklynrail.org/",
+          "final_url": "https://brooklynrail.org/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 206,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 206,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "December/January 2026–27",
+              "url": "https://brooklynrail.org/issues/2026-12/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Find a free copy of the Rail",
+              "url": "https://brooklynrail.org/about/where-to-find-us/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Explore",
+              "url": "https://brooklynrail.org/explore/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Donate (opens in new tab)",
+              "url": "https://brooklynrail.org/donate/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Art",
+              "url": "https://brooklynrail.org/journal/art/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cabinet",
+      "name": "Cabinet",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://cabinetmagazine.org/rss/rss.xml",
+          "final_url": "https://cabinetmagazine.org/rss/rss.xml",
+          "result": "error",
+          "error": "URL host is not allowlisted",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "canary",
+      "name": "The Canary",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:26:41Z",
+      "checks": [
+        {
+          "url": "https://www.thecanary.co/feed/",
+          "final_url": "https://www.thecanary.co/feed/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 50,
+          "latest_date": "2026-12-26T12:06:16Z",
+          "metadata": {
+            "titles": 50,
+            "authors": 50,
+            "dated": 50,
+            "classified": 0,
+            "with_publisher_categories": 50,
+            "publisher_category_counts": {
+              "Lifestyle": 7,
+              "Travel": 3,
+              "Syria": 3,
+              "Property": 4,
+              "Editorial": 1,
+              "independent media": 1,
+              "Health": 1,
+              "Analysis": 3,
+              "Global": 5,
+              "israel": 12,
+              "palestine": 11,
+              "war": 3,
+              "Explainer": 1,
+              "Africa": 1,
+              "climate crisis": 1,
+              "Colonialism": 1,
+              "Turkey": 1,
+              "US": 5,
+              "News": 6,
+              "UK": 14,
+              "Reform": 1,
+              "Skwawkbox's Opinion": 17,
+              "corporate media": 1,
+              "Northern Ireland": 1,
+              "Opinion": 2,
+              "Sports": 4,
+              "football": 4,
+              "Green party": 5,
+              "racism": 3,
+              "Labour Party": 4,
+              "social media": 1,
+              "surveillance": 1,
+              "fossil fuels": 1,
+              "wales": 1,
+              "Human rights": 1,
+              "elections": 1,
+              "UAE": 2,
+              "EU": 1,
+              "police": 1,
+              "animal rights": 1,
+              "hunting": 1,
+              "Plaid Cymru": 1,
+              "Ireland": 1,
+              "immigration": 1,
+              "trade unions": 1,
+              "militarism": 1,
+              "Donald Trump": 1,
+              "Refugees": 1
+            },
+            "section_counts": {}
+          },
+          "sample_items": [
+            {
+              "title": "How the Rising Cost of Living Is Changing the Habits of British Families",
+              "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/26/how-the-rising-cost-of-living-is-changing-the-habits-of-british-families/",
+              "published_at": "2026-12-26T12:06:16Z",
+              "author": "Nathan Spears",
+              "publisher_categories": [
+                "Lifestyle"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "The Wonderful British Art of Being a Little Outrageous",
+              "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/21/the-wonderful-british-art-of-being-a-little-outrageous/",
+              "published_at": "2026-12-21T15:21:01Z",
+              "author": "Nathan Spears",
+              "publisher_categories": [
+                "Lifestyle"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Why Access to Emergency Vet Care Is a Growing Concern for Pet Owners",
+              "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/21/why-access-to-emergency-vet-care-is-a-growing-concern-for-pet-owners/",
+              "published_at": "2026-12-21T10:45:47Z",
+              "author": "Nathan Spears",
+              "publisher_categories": [
+                "Lifestyle"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Best places to stay on the South West Coast Path",
+              "url": "https://www.thecanary.co/discovery/travel/2026/12/08/best-places-to-stay-on-the-south-west-coast-path/",
+              "published_at": "2026-12-08T10:43:31Z",
+              "author": "Nathan Spears",
+              "publisher_categories": [
+                "Travel",
+                "Syria"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Mexico Calling: Discover Your Next Dream Holiday",
+              "url": "https://www.thecanary.co/discovery/travel/2026/11/25/mexico-calling-discover-your-next-dream-holiday/",
+              "published_at": "2026-11-25T12:31:17Z",
+              "author": "Nathan Spears",
+              "publisher_categories": [
+                "Travel"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contretemps",
+      "name": "Contretemps",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:26:41Z",
+      "checks": [
+        {
+          "url": "https://www.contretemps.eu/feed/",
+          "final_url": "https://www.contretemps.eu/feed/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 10,
+          "latest_date": "2026-12-28T05:00:00Z",
+          "metadata": {
+            "titles": 10,
+            "authors": 10,
+            "dated": 10,
+            "classified": 0,
+            "with_publisher_categories": 10,
+            "publisher_category_counts": {
+              "Histoire": 2,
+              "Stratégie": 7,
+              "Une principale": 1,
+              "Extrême-droite": 1,
+              "France": 3,
+              "gauche": 5,
+              "gauche radicale": 2,
+              "histoire": 1,
+              "Hollande": 1,
+              "Jospin": 1,
+              "Le Pen": 1,
+              "LFI": 3,
+              "Macron": 2,
+              "Mélenchon": 1,
+              "NPA": 1,
+              "PS": 1,
+              "Sarkozy": 1,
+              "Conjoncture": 3,
+              "Théorie": 1,
+              "capitalisme": 1,
+              "économie": 2,
+              "Keynes": 1,
+              "keynésianisme": 1,
+              "néolibéralisme": 3,
+              "Une secondaire gauche": 1,
+              "anti-impérialisme": 1,
+              "Cuba": 1,
+              "Etats-unis": 3,
+              "impérialisme": 2,
+              "internationalisme": 1,
+              "révolution cubaine": 1,
+              "Allemagne": 1,
+              "défense": 1,
+              "OTAN": 1,
+              "Union européenne": 2,
+              "Bernie Sanders": 1,
+              "DSA": 1,
+              "Jacobin": 1,
+              "Mamdani": 1,
+              "mouvements sociaux": 1,
+              "Occupy": 1,
+              "stratégie": 3,
+              "antifascisme": 1,
+              "Front Populaire": 1,
+              "grèves": 1,
+              "PCF": 1,
+              "SFIO": 1,
+              "intelligence artificielle": 1,
+              "numérique": 1,
+              "technique": 1,
+              "technofascisme": 1,
+              "technologie": 1,
+              "bourgeoisie": 1,
+              "crise d'hégémonie": 1,
+              "Gramsci": 1,
+              "hégémonie": 1,
+              "Lisnard": 1,
+              "macronisme": 1,
+              "médias": 1,
+              "anticapitalisme": 2,
+              "BCE": 1,
+              "dette publique": 1,
+              "finance": 2,
+              "Écologie": 1,
+              "planification": 1,
+              "salaires": 1
+            },
+            "section_counts": {}
+          },
+          "sample_items": [
+            {
+              "title": "D’où l’on vient : esquisse d’une généalogie de la conjoncture politique",
+              "url": "https://www.contretemps.eu/dou-lon-vient-esquisse-dune-genealogie-de-la-conjoncture-politique/",
+              "published_at": "2026-12-28T05:00:00Z",
+              "author": "Laurent Lévy",
+              "publisher_categories": [
+                "Histoire",
+                "Stratégie",
+                "Une principale",
+                "Extrême-droite",
+                "France",
+                "gauche",
+                "gauche radicale",
+                "histoire",
+                "Hollande",
+                "Jospin",
+                "Le Pen",
+                "LFI",
+                "Macron",
+                "Mélenchon",
+                "NPA",
+                "PS",
+                "Sarkozy"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Le keynésianisme est-il mort ?",
+              "url": "https://www.contretemps.eu/le-keynesianisme-est-il-mort/",
+              "published_at": "2026-12-27T05:00:00Z",
+              "author": "Michael Roberts",
+              "publisher_categories": [
+                "Conjoncture",
+                "Théorie",
+                "capitalisme",
+                "économie",
+                "Keynes",
+                "keynésianisme",
+                "néolibéralisme"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Avec Cuba ! Contre l’impérialisme !",
+              "url": "https://www.contretemps.eu/avec-cuba-contre-imperialisme/",
+              "published_at": "2026-12-26T17:22:47Z",
+              "author": "Collectif",
+              "publisher_categories": [
+                "Conjoncture",
+                "Une secondaire gauche",
+                "anti-impérialisme",
+                "Cuba",
+                "Etats-unis",
+                "impérialisme",
+                "internationalisme",
+                "révolution cubaine"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "La militarisation de l’Europe : l’européanisation de l’OTAN et la rivalité franco-allemande",
+              "url": "https://www.contretemps.eu/la-militarisation-de-leurope-leuropeanisation-de-lotan-et-la-rivalite-franco-allemande/",
+              "published_at": "2026-12-21T05:00:00Z",
+              "author": "Jörg Kronauer",
+              "publisher_categories": [
+                "Stratégie",
+                "Allemagne",
+                "défense",
+                "Etats-unis",
+                "impérialisme",
+                "OTAN",
+                "Union européenne"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Democratic Socialists of America (DSA) : questions stratégiques pour une nouvelle gauche radicale [Podcast]",
+              "url": "https://www.contretemps.eu/democratic-socialists-of-america-dsa-questions-strategiques-pour-une-nouvelle-gauche-radicale-podcast/",
+              "published_at": "2026-12-20T05:00:00Z",
+              "author": "Mathieu Bonzom",
+              "publisher_categories": [
+                "Stratégie",
+                "Bernie Sanders",
+                "DSA",
+                "Etats-unis",
+                "gauche",
+                "Jacobin",
+                "Mamdani",
+                "mouvements sociaux",
+                "Occupy",
+                "stratégie"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "damage",
+      "name": "Damage",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.damagemag.com/feed",
+          "final_url": "https://www.damagemag.com/feed",
+          "result": "error",
+          "error": "URL host is not allowlisted",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "datableed",
+      "name": "Datableed",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.datableed.co.uk/malware?format=rss",
+          "final_url": "https://www.datableed.co.uk/malware?format=rss",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 12,
+          "latest_date": "2025-08-29T08:06:07Z",
+          "metadata": {
+            "titles": 12,
+            "authors": 12,
+            "dated": 12,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "Andria Nyberg Forshage || Five Poems (surge)",
+              "url": "https://www.datableed.co.uk/malware/andria-nyberg-forshage",
+              "published_at": "2025-08-29T08:06:07Z",
+              "author": "Nell Perry",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Rebecca Zätterström || From ‘Barren Lands’",
+              "url": "https://www.datableed.co.uk/malware/rebecca-zatterstrom",
+              "published_at": "2025-08-29T08:05:58Z",
+              "author": "Nell Perry",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Robert Hampson || From transmissions 1-19 (covodes 20-38: variants of concern)",
+              "url": "https://www.datableed.co.uk/malware/robert-hampson-covodes",
+              "published_at": "2025-08-02T12:27:37Z",
+              "author": "Nell Perry",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Dan Power || Snail Generations",
+              "url": "https://www.datableed.co.uk/malware/dan-power-snail-generations",
+              "published_at": "2025-08-02T12:26:30Z",
+              "author": "Nell Perry",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Tegan || Lo, Commitment",
+              "url": "https://www.datableed.co.uk/malware/tegan-poems",
+              "published_at": "2025-07-04T06:55:35Z",
+              "author": "Nell Perry",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "declassified",
+      "name": "Declassified UK",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:26:41Z",
+      "checks": [
+        {
+          "url": "https://www.declassifieduk.org/feed/",
+          "final_url": "https://www.declassifieduk.org/feed/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 10,
+          "latest_date": "2026-12-28T09:00:00Z",
+          "metadata": {
+            "titles": 10,
+            "authors": 10,
+            "dated": 10,
+            "classified": 0,
+            "with_publisher_categories": 10,
+            "publisher_category_counts": {
+              "Archive": 9,
+              "Arms Trade": 4,
+              "Europe": 3,
+              "Corporations": 1,
+              "Intelligence": 4,
+              "Media": 2,
+              "Middle East": 5,
+              "Military": 4,
+              "Secrecy": 3,
+              "Top Stories": 5,
+              "Andy Burnham": 1,
+              "Charity Commission": 1,
+              "Donald Trump": 1,
+              "Israel": 4,
+              "Keir Starmer": 1,
+              "Met Police": 1,
+              "Palestine": 2,
+              "Shivat Zion": 1,
+              "Ukraine": 1,
+              "Arms Embargo": 1,
+              "Declassified Files": 2,
+              "Geoff Hoon": 1,
+              "Labour Party": 1,
+              "Robin Cook": 1,
+              "Second Intifada": 1,
+              "Tony Blair": 3,
+              "Doron Almog": 1,
+              "BAE Systems": 1,
+              "BBC": 1,
+              "Cold War": 1,
+              "David Kelly": 1,
+              "Hutton Inquiry": 1,
+              "Margaret Thatcher": 1,
+              "MI5": 2,
+              "Saudi Arabia": 1,
+              "Stella Rimington": 1,
+              "Africa": 1,
+              "British military": 1,
+              "Iraq": 1,
+              "Sierra Leone": 1,
+              "Nuclear": 1,
+              "Porton Down": 1,
+              "Ronald Maddison": 1,
+              "Asia": 1,
+              "MI6": 1,
+              "Ministry of Defence": 1,
+              "National Crime Agency": 1,
+              "The Principles": 1,
+              "Torture": 1,
+              "Elbit Systems": 1,
+              "Gaza": 1,
+              "World Central Kitchen": 1,
+              "GCHQ": 1
+            },
+            "section_counts": {}
+          },
+          "sample_items": [
+            {
+              "title": "British universities paid £14 million by Ministry of Defence",
+              "url": "https://www.declassifieduk.org/british-universities-paid-14-million-by-ministry-of-defence/",
+              "published_at": "2026-12-28T09:00:00Z",
+              "author": "Martin Williams",
+              "publisher_categories": [
+                "Archive",
+                "Arms Trade",
+                "Europe"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Our favourite stories from 2026",
+              "url": "https://www.declassifieduk.org/our-favourite-stories-from-2026/",
+              "published_at": "2026-12-23T09:00:00Z",
+              "author": "DECLASSIFIED STAFF",
+              "publisher_categories": [
+                "Archive",
+                "Arms Trade",
+                "Corporations",
+                "Europe",
+                "Intelligence",
+                "Media",
+                "Middle East",
+                "Military",
+                "Secrecy",
+                "Top Stories",
+                "Andy Burnham",
+                "Charity Commission",
+                "Donald Trump",
+                "Israel",
+                "Keir Starmer",
+                "Met Police",
+                "Palestine",
+                "Shivat Zion",
+                "Ukraine"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "When Tony Blair resisted an arms embargo on Israel",
+              "url": "https://www.declassifieduk.org/when-tony-blair-resisted-an-arms-embargo-on-israel/",
+              "published_at": "2026-12-18T09:00:00Z",
+              "author": "JOHN McEVOY",
+              "publisher_categories": [
+                "Archive",
+                "Arms Trade",
+                "Middle East",
+                "Top Stories",
+                "Arms Embargo",
+                "Declassified Files",
+                "Geoff Hoon",
+                "Israel",
+                "Labour Party",
+                "Palestine",
+                "Robin Cook",
+                "Second Intifada",
+                "Tony Blair"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "An Israeli general was almost arrested in London. What happened next?",
+              "url": "https://www.declassifieduk.org/an-israeli-general-was-almost-arrested-in-london-what-happened-next/",
+              "published_at": "2026-12-17T16:00:00Z",
+              "author": "JOHN McEVOY",
+              "publisher_categories": [
+                "Archive",
+                "Middle East",
+                "Doron Almog",
+                "Israel",
+                "Tony Blair"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "MI5 vetting of BBC was ‘excessive’, official admitted",
+              "url": "https://www.declassifieduk.org/mi5-vetting-of-bbc-was-excessive-official-admitted/",
+              "published_at": "2026-12-17T08:00:00Z",
+              "author": "RICHARD NORTON-TAYLOR",
+              "publisher_categories": [
+                "Archive",
+                "Intelligence",
+                "Media",
+                "Top Stories",
+                "BAE Systems",
+                "BBC",
+                "Cold War",
+                "David Kelly",
+                "Declassified Files",
+                "Hutton Inquiry",
+                "Margaret Thatcher",
+                "MI5",
+                "Saudi Arabia",
+                "Stella Rimington",
+                "Tony Blair"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "democracy-now",
+      "name": "Democracy Now!",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.democracynow.org/democracynow.rss",
+          "final_url": "https://www.democracynow.org/democracynow.rss",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 30,
+          "latest_date": "2026-12-25T13:01:07Z",
+          "metadata": {
+            "titles": 30,
+            "authors": 30,
+            "dated": 30,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "Democracy Now! Marks 30 Years with Angela Davis, Bruce Springsteen, Patti Smith, Michael Stipe & More",
+              "url": "http://www.democracynow.org/2026/12/25/democracy_now_marks_30_years_with",
+              "published_at": "2026-12-25T13:01:07Z",
+              "author": "webdev@democracynow.org (Democracy Now!)",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "\"A Crackdown on All Independent Voices\": Egypt Shutters News Outlets, Prosecutes Editor Lina Attalah",
+              "url": "http://www.democracynow.org/2026/12/24/a_crackdown_on_all_independent_voices",
+              "published_at": "2026-12-24T13:45:32Z",
+              "author": "webdev@democracynow.org (Democracy Now!)",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "\"Huna\": Egyptian Author Abdelrahman ElGendy on Prison, National Book Award & Being Denied U.S. Visa",
+              "url": "http://www.democracynow.org/2026/12/24/huna_egyptian_author_abdelrahman_elgendy_on",
+              "published_at": "2026-12-24T13:01:33Z",
+              "author": "webdev@democracynow.org (Democracy Now!)",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Trump Admin Moves to Dismiss Lummi Nation Lawsuit over Digging Up Burial Site, Citing BAAJA",
+              "url": "http://www.democracynow.org/2026/12/23/baaja",
+              "published_at": "2026-12-23T13:49:48Z",
+              "author": "webdev@democracynow.org (Democracy Now!)",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "\"Nightmare of Corruption\": Rep. Raskin on Trump's Red Cross Deal, Crypto, Nvidia & New Congress",
+              "url": "http://www.democracynow.org/2026/12/23/jamie_raskin",
+              "published_at": "2026-12-23T13:24:49Z",
+              "author": "webdev@democracynow.org (Democracy Now!)",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diagram",
+      "name": "DIAGRAM",
+      "adapter": "issue_index",
+      "register_state": "validated-prototype",
+      "enabled": true,
+      "checked_at": "2026-12-28T10:13:11Z",
+      "checks": [
+        {
+          "url": "https://thediagram.com/",
+          "final_url": "https://thediagram.com/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 1,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 1,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "DIAGRAM issue 26.3",
+              "url": "https://thediagram.com/26_3/index.html",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "issue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dissent",
+      "name": "Dissent",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.dissentmagazine.org/feed/",
+          "final_url": "https://dissentmagazine.org/feed/",
+          "result": "error",
+          "error": "redirect left publisher allowlist",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "draught",
+      "name": "Draught",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://draughtjournal.com/",
+          "final_url": "https://draughtjournal.com/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 46,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 46,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "(studio visit) Tash Aw 3.1.2 I’m not fussy about where I work. I like the idea of moving from one ephemeral study to another. It might be as simple as standing up and shifting from my desk to the armchair, or, in good weather, to the folding table...",
+              "url": "https://draughtjournal.com/article/tash-aw",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "(detail) And I Always Thought Lola Olufemi 3.1.2 In year 10 drama class, we are introduced to Soviet theatre practitioner Konstantin Stanislavski. His ‘method’, the ‘art of experiencing’ utilises an actor’s conscious life to connect to emotional, sensuous and...",
+              "url": "https://draughtjournal.com/article/and-i-always-thought",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "(feature) A Ritual for Not Writing a Short Story Amina Cain 3.1.1 I don’t usually follow one – a ritual for writing – but something must have been different that month of May. I’d finished revisions on my novel and was waiting for edits from my editor. It was warm, I had time to start...",
+              "url": "https://draughtjournal.com/article/a-ritual-for-not-writing-a-short-story",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "(feature) Radio Nekyia Darran Anderson 3.1.1 As the war moved north, it left behind its wreckage, like the dreck of a receding tide. Though the costs were staggering in terms of human lives and environmental destruction, not everything was waste or damage. Panzer...",
+              "url": "https://draughtjournal.com/article/radio-nekyia",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "(I wish I’d made) Tired of Living Like the Rest of Them Aea Varfis-van Warmelo 3.1.1 I am not interested in the apocryphal stories about how Terrence Malick made Days of Heaven (1978), but I am interested in how Richard Gere plays Bill, and I wish I’d done it myself. I like Gere’s performance, even ",
+              "url": "https://draughtjournal.com/article/tired-of-living-like-the-rest-of-them",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drift",
+      "name": "The Drift",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.thedriftmag.com/feed/",
+          "final_url": "https://www.thedriftmag.com/feed/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 2,
+          "latest_date": "2026-12-09T10:03:24Z",
+          "metadata": {
+            "titles": 2,
+            "authors": 2,
+            "dated": 2,
+            "classified": 0,
+            "with_publisher_categories": 2
+          },
+          "sample_items": [
+            {
+              "title": "Reruns",
+              "url": "https://www.thedriftmag.com/reruns/",
+              "published_at": "2026-12-09T10:03:24Z",
+              "author": "Livia Wood",
+              "publisher_categories": [
+                "Issue 19",
+                "Aliens",
+                "death",
+                "old age"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Mystical Melancholy",
+              "url": "https://www.thedriftmag.com/mystical-melancholy/",
+              "published_at": "2026-12-09T10:02:35Z",
+              "author": "Livia Wood",
+              "publisher_categories": [
+                "Issue 19",
+                "attention",
+                "book criticism",
+                "experience"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e-flux",
+      "name": "e-flux Journal",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.e-flux.com/feed.xml",
+          "final_url": "https://www.e-flux.com/feed.xml",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 100,
+          "latest_date": "2026-12-23T00:00:00Z",
+          "metadata": {
+            "titles": 100,
+            "authors": 100,
+            "dated": 100,
+            "classified": 0,
+            "with_publisher_categories": 100
+          },
+          "sample_items": [
+            {
+              "title": "Sound Always Alive",
+              "url": "https://www.e-flux.com/announcements/6785865/sound-always-alive",
+              "published_at": "2026-12-23T00:00:00Z",
+              "author": "SeMA, Buk-Seoul Museum of Art",
+              "publisher_categories": [
+                "e-flux"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "KOO JEONG A: VACUUMOUSSS",
+              "url": "https://www.e-flux.com/announcements/6788777/koo-jeong-avacuumousss",
+              "published_at": "2026-12-23T00:00:00Z",
+              "author": "Aspen Art Museum",
+              "publisher_categories": [
+                "e-flux"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "INTERLOCK",
+              "url": "https://www.e-flux.com/announcements/6788677/interlock",
+              "published_at": "2026-12-23T00:00:00Z",
+              "author": "MACA Art Center",
+              "publisher_categories": [
+                "e-flux"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "30th anniversary",
+              "url": "https://www.e-flux.com/announcements/6788949/30th-anniversary",
+              "published_at": "2026-12-23T00:00:00Z",
+              "author": "Bureau des arts visuels | Institut francais Deutschland",
+              "publisher_categories": [
+                "e-flux"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "And Still, Another After",
+              "url": "https://www.e-flux.com/announcements/6788954/and-still-another-after",
+              "published_at": "2026-12-23T00:00:00Z",
+              "author": "The Jim Thompson Art Center",
+              "publisher_categories": [
+                "e-flux"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emergence",
+      "name": "Emergence Magazine",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://emergencemagazine.org/",
+          "final_url": "https://emergencemagazine.org/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 18,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 18,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "Engage",
+              "url": "https://emergencemagazine.org/engage/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Print",
+              "url": "https://emergencemagazine.org/print/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Podcast",
+              "url": "https://emergencemagazine.org/podcast/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Grief",
+              "url": "https://emergencemagazine.org/essay/grief/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Serotiny, Seeds, and Seasons of Delay",
+              "url": "https://emergencemagazine.org/essay/serotiny-seeds-and-seasons-of-delay/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "free-trials",
+      "name": "Free Trials",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://pxxtry.com/",
+          "final_url": "https://pxxtry.com/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 16,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 16,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "Caitlin Doherty",
+              "url": "https://pxxtry.com/caitlin-doherty/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Aurelia Guo",
+              "url": "https://pxxtry.com/aurelia-guo/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Jeremy Hardingham",
+              "url": "https://pxxtry.com/jeremy-hardingham/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Mendoza and Peter Manson",
+              "url": "https://pxxtry.com/mendoza-and-peter-manson/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Marianne Morris",
+              "url": "https://pxxtry.com/marianne-morris/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freedom",
+      "name": "Freedom News",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://freedompress.org.uk/feed/",
+          "final_url": "https://freedompress.org.uk/feed/",
+          "result": "error",
+          "error": "URL host is not allowlisted",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "frieze",
+      "name": "Frieze",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.frieze.com/magazines/frieze-magazine",
+          "final_url": "https://www.frieze.com/magazines/frieze-magazine",
+          "result": "error",
+          "error": "HTTP 403",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "frustration",
+      "name": "Frustration",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:26:41Z",
+      "checks": [
+        {
+          "url": "https://frustrationmagazine.fr/feed.xml",
+          "final_url": "https://frustrationmagazine.fr/feed.xml",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 25,
+          "latest_date": "2026-12-21T14:43:15Z",
+          "metadata": {
+            "titles": 25,
+            "authors": 25,
+            "dated": 25,
+            "classified": 0,
+            "with_publisher_categories": 25,
+            "publisher_category_counts": {
+              "Queer": 1,
+              "On a vu, lu, joué": 7,
+              "Travail": 3,
+              "Entretien": 4,
+              "Vidéo": 6,
+              "Économie": 5,
+              "Politique politicienne": 3,
+              "International": 8,
+              "Antiracisme": 2,
+              "Désintox": 1,
+              "Médias": 1,
+              "Santé & Psycho": 2,
+              "Contre-portraits": 1,
+              "Écologie": 1,
+              "Éducation": 1,
+              "Édito": 1,
+              "Vos frustrations": 1
+            },
+            "section_counts": {}
+          },
+          "sample_items": [
+            {
+              "title": "Du fioul dans les artères et le problème du cinéma social",
+              "url": "https://frustrationmagazine.fr/articles/du-fioul-dans-les-arteres-et-le-probleme-du-cinema-social",
+              "published_at": "2026-12-21T14:43:15Z",
+              "author": "Nicolas Framont",
+              "publisher_categories": [
+                "Queer",
+                "On a vu, lu, joué",
+                "Travail"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Où sont les classes populaires au cinéma ? Feat. ROB GRAMS - La Gazelle",
+              "url": "https://frustrationmagazine.fr/articles/ou-sont-les-classes-populaires-au-cinema-feat-rob-grams-la-gazelle",
+              "published_at": "2026-12-21T13:36:37Z",
+              "author": "Rob Grams",
+              "publisher_categories": [
+                "Entretien",
+                "On a vu, lu, joué",
+                "Vidéo"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "A qui profite la dette publique, et comment les renverser ?",
+              "url": "https://frustrationmagazine.fr/articles/a-qui-profite-la-dette-publique-et-comment-les-renverser",
+              "published_at": "2026-12-18T10:38:51Z",
+              "author": "Guillaume Étievant",
+              "publisher_categories": [
+                "Économie"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Les braves : la tendresse et la Nation",
+              "url": "https://frustrationmagazine.fr/articles/les-braves-la-tendresse-et-la-nation",
+              "published_at": "2026-12-15T07:34:42Z",
+              "author": "Nicolas Framont",
+              "publisher_categories": [
+                "On a vu, lu, joué"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Un sociologue analyse des films sur les secrets d’ultra riches - LIMIT",
+              "url": "https://frustrationmagazine.fr/articles/un-sociologue-analyse-des-films-sur-les-secrets-d-ultra-riches-limit",
+              "published_at": "2026-12-14T12:04:20Z",
+              "author": "Nicolas Framont",
+              "publisher_categories": [
+                "Entretien",
+                "On a vu, lu, joué",
+                "Économie",
+                "Vidéo"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        },
+        {
+          "url": "https://www.frustrationmagazine.fr/feed/",
+          "final_url": "https://www.frustrationmagazine.fr/feed/",
+          "result": "error",
+          "error": "URL host is not allowlisted",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "future-feed",
+      "name": "Future Feed",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://future-feed.net/",
+          "final_url": "https://future-feed.net/",
+          "result": "error",
+          "error": "robots.txt redirected outside publisher host",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "granta",
+      "name": "Granta",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:26:41Z",
+      "checks": [
+        {
+          "url": "https://granta.com/feed/",
+          "final_url": "https://granta.com/feed/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 10,
+          "latest_date": "2026-12-18T15:10:19Z",
+          "metadata": {
+            "titles": 10,
+            "authors": 10,
+            "dated": 10,
+            "classified": 0,
+            "with_publisher_categories": 10,
+            "publisher_category_counts": {
+              "Fiction": 3,
+              "football": 1,
+              "nigeria": 6,
+              "nigerian fiction": 3,
+              "Poetry": 1,
+              "asta olivia nordenhof": 1,
+              "frederick seidel": 1,
+              "maggie millner": 1,
+              "michael robbins": 1,
+              "natalie shapero": 1,
+              "olive franklin": 1,
+              "osdany morales": 1,
+              "patricia lockwood": 1,
+              "rae armantrout": 1,
+              "robert hass": 1,
+              "Essays & Memoir": 6,
+              "American Berserk": 1,
+              "christian lorentzen": 1,
+              "christopher bollas": 1,
+              "jesse barron": 1,
+              "Jon Fosse": 2,
+              "jonathan lear": 1,
+              "karl ove knausgard": 1,
+              "marilynne robinson": 1,
+              "merve emre": 1,
+              "phil neel": 1,
+              "Scandinavia": 1,
+              "Sheila Heti": 1,
+              "sophie kemp": 1,
+              "stephanie wambugu": 1,
+              "therapy": 1,
+              "Anne Serre": 1,
+              "benjamin kunkel": 1,
+              "Camilla Grudova": 1,
+              "hansen shi": 1,
+              "mary gaitskill": 1,
+              "olakunle ologunro": 1,
+              "Olga Ravn": 1,
+              "rebecca curtis": 1,
+              "vivek shanbhag": 1,
+              "granta 177": 5,
+              "Hausa": 2,
+              "oral storytelling": 1,
+              "storytelling traditions": 1,
+              "tradition": 2,
+              "accountability": 1,
+              "community": 1,
+              "igbo": 2,
+              "vernacular": 1,
+              "manners": 1,
+              "Northern Nigeria": 1,
+              "shame": 1,
+              "African literature": 1,
+              "chimamanda ngozi adichie": 1,
+              "chinua achebe": 1,
+              "Dangote": 1,
+              "Lagos": 1,
+              "nigerian military": 1,
+              "west africa": 1,
+              "wole soyinka": 1,
+              "adolescence": 1,
+              "girlhood": 1,
+              "girls": 1
+            },
+            "section_counts": {}
+          },
+          "sample_items": [
+            {
+              "title": "Dinho",
+              "url": "https://granta.com/dinho/",
+              "published_at": "2026-12-18T15:10:19Z",
+              "author": "Josie Mitchell",
+              "publisher_categories": [
+                "Fiction",
+                "football",
+                "nigeria",
+                "nigerian fiction"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Top Reads | 2026 | Poetry",
+              "url": "https://granta.com/top-reads-2026-poetry/",
+              "published_at": "2026-12-16T16:51:29Z",
+              "author": "Aea Varfis-van Warmelo",
+              "publisher_categories": [
+                "Poetry",
+                "asta olivia nordenhof",
+                "frederick seidel",
+                "maggie millner",
+                "michael robbins",
+                "natalie shapero",
+                "olive franklin",
+                "osdany morales",
+                "patricia lockwood",
+                "rae armantrout",
+                "robert hass"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Top Reads | 2026 | Essays",
+              "url": "https://granta.com/top-reads-2026-essays/",
+              "published_at": "2026-12-16T14:39:20Z",
+              "author": "Aea Varfis-van Warmelo",
+              "publisher_categories": [
+                "Essays & Memoir",
+                "American Berserk",
+                "christian lorentzen",
+                "christopher bollas",
+                "jesse barron",
+                "Jon Fosse",
+                "jonathan lear",
+                "karl ove knausgard",
+                "marilynne robinson",
+                "merve emre",
+                "phil neel",
+                "Scandinavia",
+                "Sheila Heti",
+                "sophie kemp",
+                "stephanie wambugu",
+                "therapy"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Top Reads | 2026 | Fiction",
+              "url": "https://granta.com/top-reads-2026-fiction/",
+              "published_at": "2026-12-16T12:01:55Z",
+              "author": "Aea Varfis-van Warmelo",
+              "publisher_categories": [
+                "Fiction",
+                "Anne Serre",
+                "benjamin kunkel",
+                "Camilla Grudova",
+                "hansen shi",
+                "Jon Fosse",
+                "mary gaitskill",
+                "olakunle ologunro",
+                "Olga Ravn",
+                "rebecca curtis",
+                "vivek shanbhag"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Ga Ta Nan, Ga Ta Nan Ku",
+              "url": "https://granta.com/ga-ta-nan-ga-ta-nan-ku/",
+              "published_at": "2026-12-14T17:34:38Z",
+              "author": "Aea Varfis-van Warmelo",
+              "publisher_categories": [
+                "Essays & Memoir",
+                "granta 177",
+                "Hausa",
+                "nigeria",
+                "oral storytelling",
+                "storytelling traditions",
+                "tradition"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grey-room",
+      "name": "Grey Room",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://greyroom.org/",
+          "final_url": "https://greyroom.org/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 20,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 20,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "Architecture",
+              "url": "https://greyroom.org/filed-under/architecture",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Art",
+              "url": "https://greyroom.org/filed-under/art",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Media",
+              "url": "https://greyroom.org/filed-under/media",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Politics",
+              "url": "https://greyroom.org/filed-under/politics",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Issues",
+              "url": "https://greyroom.org/issues/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interlude-docs",
+      "name": "Interlude Docs",
+      "adapter": "collection_index",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://interludedocs.com/home/documents/",
+          "final_url": "https://interludedocs.com/home/documents/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 177,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 177,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "Doc 026: Ed Schad",
+              "url": "https://interludedocs.com/2021/10/doc-026-ed-schad/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Doc 089: Olivia Erlanger",
+              "url": "https://interludedocs.com/2023/01/doc-089-olivia-erlanger/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Doc 078: John Tottenham",
+              "url": "https://interludedocs.com/2022/08/doc-078-john-tottenham/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Doc 098: Lawrence Lek",
+              "url": "https://interludedocs.com/2023/06/doc-098-lawrence-lek/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Doc 085: Diana Hamilton",
+              "url": "https://interludedocs.com/2023/01/doc-085-diana-hamilton/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jacket2",
+      "name": "Jacket2",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:26:41Z",
+      "checks": [
+        {
+          "url": "https://jacket2.org/rss.xml",
+          "final_url": "https://jacket2.org/rss.xml",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 10,
+          "latest_date": "2026-12-15T20:38:02Z",
+          "metadata": {
+            "titles": 10,
+            "authors": 10,
+            "dated": 10,
+            "classified": 0,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {}
+          },
+          "sample_items": [
+            {
+              "title": "On PennSound pedagogy",
+              "url": "https://jacket2.org/interviews/pennsound-pedagogy",
+              "published_at": "2026-12-15T20:38:02Z",
+              "author": "mahoke@upenn.edu",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Ol’ Bunk’s Band",
+              "url": "https://jacket2.org/article/ol-bunks-band-0",
+              "published_at": "2026-12-14T19:50:25Z",
+              "author": "mahoke@upenn.edu",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "We are feeding each other (PoemTalk #223)",
+              "url": "https://jacket2.org/podcasts/we-are-feeding-each-other-poemtalk-223",
+              "published_at": "2026-12-02T23:42:58Z",
+              "author": "afilreis@upenn.edu",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "When “what will become of the avant-garde?” becomes the avant-garde",
+              "url": "https://jacket2.org/reviews/when-what-will-become-avant-garde-becomes-avant-garde",
+              "published_at": "2026-12-01T16:42:55Z",
+              "author": "mahoke@upenn.edu",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Remembering Rachel",
+              "url": "https://jacket2.org/article/remembering-rachel",
+              "published_at": "2026-11-09T20:41:29Z",
+              "author": "mahoke@upenn.edu",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "labor-notes",
+      "name": "Labor Notes",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:26:41Z",
+      "checks": [
+        {
+          "url": "https://labornotes.org/feed",
+          "final_url": "https://labornotes.org/feed",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 10,
+          "latest_date": "2026-12-22T19:01:50Z",
+          "metadata": {
+            "titles": 10,
+            "authors": 9,
+            "dated": 10,
+            "classified": 0,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {}
+          },
+          "sample_items": [
+            {
+              "title": "Toledo Strikers Upgrade the Burn Barrel: 'It's a Legit Stove'",
+              "url": "https://labornotes.org/blogs/2026/12/toledo-strikers-upgrade-burn-barrel-its-legit-stove",
+              "published_at": "2026-12-22T19:01:50Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "2026 in Review: Workers Took On ICE, Walked Off the Job, and Fought for Their Unions' Future",
+              "url": "https://labornotes.org/2026/12/2026-review-workers-took-ice-walked-job-and-fought-their-unions-future",
+              "published_at": "2026-12-22T14:15:58Z",
+              "author": "Sindhu Sundar",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Pittsburgh Wins Countywide Paid Parental Leave Law After Push by Unions and Community Groups",
+              "url": "https://labornotes.org/2026/12/pittsburgh-wins-countywide-paid-parental-leave-law-after-push-unions-and-community-groups",
+              "published_at": "2026-12-21T15:15:32Z",
+              "author": "Kari Thompson",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Elves and Reindeer Fight A.I. at Santa’s North Pole Complex",
+              "url": "https://labornotes.org/blogs/2026/12/fighting-ai-santas-north-pole-complex",
+              "published_at": "2026-12-21T09:09:48Z",
+              "author": "Alexandra Bradbury",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Ken Paff, 1946-2026: Long-Distance Runner of the Teamsters Reform Movement",
+              "url": "https://labornotes.org/2026/12/ken-paff-1946-2026-long-distance-runner-teamsters-reform-movement",
+              "published_at": "2026-12-18T18:42:17Z",
+              "author": "Alexandra Bradbury, Dan DiMaggio",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lrb-blog",
+      "name": "LRB Blog",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.lrb.co.uk/blog/feed",
+          "final_url": "https://www.lrb.co.uk/blog/feed",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 5,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 5,
+            "authors": 5,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "At the Arnold Arboretum",
+              "url": "https://www.lrb.co.uk/blog/2026/december/at-the-arnold-arboretum",
+              "published_at": null,
+              "author": "Harriet Rix",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Blurred Vision",
+              "url": "https://www.lrb.co.uk/blog/2026/december/blurred-vision",
+              "published_at": null,
+              "author": "Hassan Ayman Herzallah",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Peter Riley 1940-2026",
+              "url": "https://www.lrb.co.uk/blog/2026/december/peter-riley-1940-2026",
+              "published_at": null,
+              "author": "Jeremy Harding",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Nigeria’s Pension Scandal",
+              "url": "https://www.lrb.co.uk/blog/2026/december/nigeria-s-pension-scandal",
+              "published_at": null,
+              "author": "Obongodu Paul Unanam",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Don’t ask",
+              "url": "https://www.lrb.co.uk/blog/2026/december/don-t-ask",
+              "published_at": null,
+              "author": "Eliane Glaser",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lundimatin",
+      "name": "lundimatin",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://lundi.am/spip.php?page=backend",
+          "final_url": "https://lundi.am/spip.php?page=backend",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 10,
+          "latest_date": "2026-12-21T21:23:36Z",
+          "metadata": {
+            "titles": 10,
+            "authors": 10,
+            "dated": 10,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "Le plus beau métier du monde",
+              "url": "https://lundi.am/Le-plus-beau-metier-du-monde",
+              "published_at": "2026-12-21T21:23:36Z",
+              "author": "dev",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "La main invisible est un miasme",
+              "url": "https://lundi.am/La-main-invisible-est-un-miasme",
+              "published_at": "2026-12-21T18:11:51Z",
+              "author": "dev",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Le peintre et les banquiers",
+              "url": "https://lundi.am/Le-peintre-et-les-banquiers",
+              "published_at": "2026-12-21T18:07:15Z",
+              "author": "dev",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Technique et Fétichisme de Alfy George",
+              "url": "https://lundi.am/Technique-et-Fetichisme",
+              "published_at": "2026-12-21T16:51:50Z",
+              "author": "dev",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "L'exigence du rêve",
+              "url": "https://lundi.am/L-exigence-du-reve",
+              "published_at": "2026-12-21T16:36:24Z",
+              "author": "dev",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia",
+      "name": "Marseille Infos Autonomes",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://mars-infos.org/spip.php?page=backend",
+          "final_url": "https://mars-infos.org/spip.php?page=backend",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 10,
+          "latest_date": "2026-12-28T05:30:00Z",
+          "metadata": {
+            "titles": 10,
+            "authors": 0,
+            "dated": 10,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "Ephéméride des luttes : 28 décembre",
+              "url": "https://mars-infos.org/ephemeride-des-luttes-28-decembre-4610",
+              "published_at": "2026-12-28T05:30:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Plus de 150 blessé-es graves en 90 jours, le lourd bilan d'un mouvement social baillonné",
+              "url": "https://mars-infos.org/plus-de-150-blesse-es-graves-en-90-8859",
+              "published_at": "2026-12-27T11:11:14Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Ici, on ne pleure pas les nazis ! Les 13 et 14 février, organisons-nous contre la parade fasciste à Lyon",
+              "url": "https://mars-infos.org/ici-on-ne-pleure-pas-les-nazis-les-8857",
+              "published_at": "2026-12-27T10:54:24Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Ephéméride des luttes : 27 décembre",
+              "url": "https://mars-infos.org/ephemeride-des-luttes-27-decembre-4608",
+              "published_at": "2026-12-27T05:30:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Ephéméride des luttes : 26 décembre",
+              "url": "https://mars-infos.org/ephemeride-des-luttes-26-decembre-4604",
+              "published_at": "2026-12-26T05:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monde-diplo",
+      "name": "Le Monde diplomatique",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://mondediplo.com/rss/",
+          "final_url": "https://mondediplo.com/rss/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 10,
+          "latest_date": "2026-12-15T11:19:04Z",
+          "metadata": {
+            "titles": 10,
+            "authors": 8,
+            "dated": 10,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "December: the longer view",
+              "url": "https://mondediplo.com/2026/12/01zlonger-view",
+              "published_at": "2026-12-15T11:19:04Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Fault lines in Spain",
+              "url": "https://mondediplo.com/2026/12/13spain",
+              "published_at": "2026-12-07T16:27:49Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "How things (really) change",
+              "url": "https://mondediplo.com/2026/12/01edito",
+              "published_at": "2026-12-02T09:30:01Z",
+              "author": "Benoît Bréville",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Brazil 2026: how Lula achieved his electoral victory",
+              "url": "https://mondediplo.com/2026/12/02brazil",
+              "published_at": "2026-12-02T09:29:58Z",
+              "author": "Armèle Cloteau & Remy Ponge",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Guatemala's lost generation traces its roots",
+              "url": "https://mondediplo.com/2026/12/03guatemala",
+              "published_at": "2026-12-02T09:29:57Z",
+              "author": "Maurice Lemoine",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        },
+        {
+          "url": "https://www.monde-diplomatique.fr/rss/",
+          "final_url": "https://www.monde-diplomatique.fr/rss/",
+          "result": "error",
+          "error": "URL host is not allowlisted",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "new-socialist",
+      "name": "New Socialist",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://newsocialist.org.uk/rss",
+          "final_url": "https://newsocialist.org.uk/rss/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 5,
+          "latest_date": "2026-05-27T23:00:00Z",
+          "metadata": {
+            "titles": 5,
+            "authors": 5,
+            "dated": 5,
+            "classified": 0,
+            "with_publisher_categories": 5
+          },
+          "sample_items": [
+            {
+              "title": "Missing the Wood for the Palms",
+              "url": "https://newsocialist.org.uk/missing-the-wood-for-the-palms/",
+              "published_at": "2026-05-27T23:00:00Z",
+              "author": "Justin Davis",
+              "publisher_categories": [
+                "Books"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "The Last Social Democrat",
+              "url": "https://newsocialist.org.uk/the-last-social-democrat/",
+              "published_at": "2025-03-14T00:00:00Z",
+              "author": "Tom Blackburn",
+              "publisher_categories": [
+                "Books"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Is the Working Class Back?",
+              "url": "https://newsocialist.org.uk/is-the-working-class-back/",
+              "published_at": "2024-11-20T00:00:00Z",
+              "author": "Dan Evans",
+              "publisher_categories": [
+                "Essays"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "“The lifesource of the ‘Israeli’ war machine”",
+              "url": "https://newsocialist.org.uk/interview-with-energy-embargo-for-palestine/",
+              "published_at": "2024-11-09T00:00:00Z",
+              "author": "Energy Embargo for Palestine",
+              "publisher_categories": [
+                "From the River to the Sea"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "The Production of Death",
+              "url": "https://newsocialist.org.uk/the-production-of-death/",
+              "published_at": "2024-11-08T00:00:00Z",
+              "author": "josie sparrow",
+              "publisher_categories": [
+                "From the River to the Sea"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "nlr-sidecar",
       "name": "NLR Sidecar",
@@ -60,28 +2989,280 @@
       ]
     },
     {
-      "id": "diagram",
-      "name": "DIAGRAM",
-      "adapter": "issue_index",
+      "id": "nplusone",
+      "name": "n+1",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
       "checks": [
         {
-          "url": "https://thediagram.com/",
-          "final_url": "https://thediagram.com/",
+          "url": "https://nplusonemag.com/feed/",
+          "final_url": "https://nplusonemag.com/feed/",
+          "result": "error",
+          "error": "robots.txt redirected outside publisher host",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "peoples-dispatch",
+      "name": "Peoples Dispatch",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://peoplesdispatch.org/feed/",
+          "final_url": "https://peoplesdispatch.org/feed/",
           "result": "ok",
           "error": null,
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
           "parse": "ok",
-          "items": 1,
+          "items": 12,
+          "latest_date": "2026-05-30T18:16:37Z",
+          "metadata": {
+            "titles": 12,
+            "authors": 12,
+            "dated": 12,
+            "classified": 0,
+            "with_publisher_categories": 12
+          },
+          "sample_items": [
+            {
+              "title": "South Africa’s Conference of the Left issues a bold call for working-class unity",
+              "url": "https://peoplesdispatch.org/2026/05/30/south-africas-conference-of-the-left-issues-a-bold-call-for-working-class-unity/",
+              "published_at": "2026-05-30T18:16:37Z",
+              "author": "Nicholas Mwangi",
+              "publisher_categories": [
+                "South Africa",
+                "Apartheid in South Africa",
+                "Economic crisis in South Africa",
+                "Julius Malema",
+                "South African Communist Party (SACP)",
+                "Umkhonto we Sizwe (MK)"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "US imposes fresh sanctions on Iran amid speculation of interim deal over Strait of Hormuz",
+              "url": "https://peoplesdispatch.org/2026/05/30/us-imposes-fresh-sanctions-on-iran-amid-speculation-of-interim-deal-over-strait-of-hormuz/",
+              "published_at": "2026-05-30T17:39:20Z",
+              "author": "Abdul Rahman",
+              "publisher_categories": [
+                "Iran",
+                "United States",
+                "Donald Trump",
+                "Gulf Cooperation Council (GCC)",
+                "Oman",
+                "Strait of Hormuz",
+                "US-Israeli war on Iran"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Could the left continue in power in Colombia?",
+              "url": "https://peoplesdispatch.org/2026/05/30/could-the-left-continue-in-power-in-colombia/",
+              "published_at": "2026-05-30T17:29:43Z",
+              "author": "Pablo Meriguet",
+              "publisher_categories": [
+                "Colombia",
+                "Gustavo Petro",
+                "Historic Pact",
+                "Ivan Cepeda",
+                "Right wing"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Bolivian president consolidates power as protests continue to grow",
+              "url": "https://peoplesdispatch.org/2026/05/29/bolivian-president-consolidates-power-as-protests-continue-to-grow/",
+              "published_at": "2026-05-29T22:43:39Z",
+              "author": "Pablo Meriguet",
+              "publisher_categories": [
+                "Bolivia",
+                "government repression",
+                "Movimiento al Socialismo",
+                "Neoliberalism",
+                "Rodrigo Paz"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "US Army drills in Venezuela met with protests",
+              "url": "https://peoplesdispatch.org/2026/05/29/us-army-drills-in-venezuela-met-with-protests/",
+              "published_at": "2026-05-29T21:48:01Z",
+              "author": "Pablo Meriguet",
+              "publisher_categories": [
+                "United States",
+                "Venezuela",
+                "Bolivarian Venezuela",
+                "Delcy Rodriguez",
+                "Donald Trump",
+                "Nicolás Maduro"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "permeable-barrier",
+      "name": "Permeable Barrier",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.permeablebarrier.com/",
+          "final_url": "https://www.permeablebarrier.com/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 12,
           "latest_date": "undated",
           "metadata": {
-            "titles": 1,
+            "titles": 12,
             "authors": 0,
             "dated": 0,
-            "classified": 0
+            "classified": 0,
+            "with_publisher_categories": 0
           },
-          "sample_titles": [
-            "DIAGRAM issue 26.3"
+          "sample_items": [
+            {
+              "title": "ONE",
+              "url": "https://www.permeablebarrier.com/one",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "TWO",
+              "url": "https://www.permeablebarrier.com/two",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "THREE",
+              "url": "https://www.permeablebarrier.com/three",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "FOUR",
+              "url": "https://www.permeablebarrier.com/four",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "FIVE",
+              "url": "https://www.permeablebarrier.com/lurking",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poetry-foundation",
+      "name": "Poetry Foundation / Poetry magazine",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:26:41Z",
+      "checks": [
+        {
+          "url": "https://www.poetryfoundation.org/rss/poemoftheday",
+          "final_url": "https://www.poetryfoundation.org/rss/poemoftheday",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 30,
+          "latest_date": "2026-12-28T06:00:00Z",
+          "metadata": {
+            "titles": 30,
+            "authors": 0,
+            "dated": 30,
+            "classified": 0,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {}
+          },
+          "sample_items": [
+            {
+              "title": "[Let Us Gather in a Flourishing Way] by Juan Felipe Herrera",
+              "url": "https://www.poetryfoundation.org/poems/52283/let-us-gather-in-a-flourishing-way",
+              "published_at": "2026-12-28T06:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            },
+            {
+              "title": "Sabbath, Cumloden Deer Park by G.C. Waldrep",
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1837019/sabbath-cumloden-deer-park",
+              "published_at": "2026-12-27T06:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            },
+            {
+              "title": "Prayer by Jean Toomer",
+              "url": "https://www.poetryfoundation.org/poems/148497/prayer-5bf301676d2e1",
+              "published_at": "2026-12-26T06:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            },
+            {
+              "title": "Christmas, 1970 by Sandra M. Castillo",
+              "url": "https://www.poetryfoundation.org/poems/53741/christmas-1970",
+              "published_at": "2026-12-25T06:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            },
+            {
+              "title": "Advent by Rae Armantrout",
+              "url": "https://www.poetryfoundation.org/poetrymagazine/poems/52593/advent-56d231303d41f",
+              "published_at": "2026-12-24T06:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": "poetry"
+            }
           ]
         }
       ]
@@ -116,30 +3297,677 @@
       ]
     },
     {
-      "id": "interlude-docs",
-      "name": "Interlude Docs",
-      "adapter": "collection_index",
+      "id": "red-pepper",
+      "name": "Red Pepper",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:26:41Z",
       "checks": [
         {
-          "url": "https://interludedocs.com/home/documents/",
-          "final_url": "https://interludedocs.com/home/documents/",
+          "url": "https://www.redpepper.org.uk/feed/",
+          "final_url": "https://www.redpepper.org.uk/feed/",
           "result": "ok",
           "error": null,
           "robots": "allowed (fetch proceeded)",
           "access": "unknown",
           "parse": "ok",
-          "items": 177,
+          "items": 10,
+          "latest_date": "2026-12-18T12:11:45Z",
+          "metadata": {
+            "titles": 10,
+            "authors": 10,
+            "dated": 10,
+            "classified": 0,
+            "with_publisher_categories": 10,
+            "publisher_category_counts": {
+              "Europe": 2,
+              "Human rights": 1,
+              "Migration": 1,
+              "Estrella Galán": 1,
+              "Jaume Asens": 1,
+              "Mélissa Camara": 1,
+              "Corporations": 1,
+              "Media": 2,
+              "Cairsti Russell": 1,
+              "Catherine Happer": 1,
+              "Alternative economies": 1,
+              "Books": 3,
+              "Ryan Breeden": 1,
+              "Work and Unions": 1,
+              "Debora Del Pistoia": 1,
+              "Marco Perolini": 1,
+              "Democracy": 1,
+              "Technology": 2,
+              "Darcy White": 1,
+              "War": 2,
+              "Corporate Watch": 1,
+              "Middle East": 1,
+              "Stage and screen": 1,
+              "Graham MacPhee": 1,
+              "Hank Kennedy": 1,
+              "Africa": 1,
+              "Art": 1,
+              "Imperialism": 1,
+              "Obongodu Paul Unanam": 1
+            },
+            "section_counts": {}
+          },
+          "sample_items": [
+            {
+              "title": "Ceuta: the sharp edge of Fortress Europe",
+              "url": "https://www.redpepper.org.uk/global-politics/europe/ceuta-and-the-politics-of-fortress-europe/",
+              "published_at": "2026-12-18T12:11:45Z",
+              "author": "Rhian Jones",
+              "publisher_categories": [
+                "Europe",
+                "Human rights",
+                "Migration",
+                "Estrella Galán",
+                "Jaume Asens",
+                "Mélissa Camara"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Bias and the Beeb",
+              "url": "https://www.redpepper.org.uk/culture-media/media/bias-and-the-beeb/",
+              "published_at": "2026-12-16T08:00:00Z",
+              "author": "Gerry Hart",
+              "publisher_categories": [
+                "Corporations",
+                "Media",
+                "Cairsti Russell",
+                "Catherine Happer"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Join the RPM Board!",
+              "url": "https://www.redpepper.org.uk/culture-media/media/red-pepper-media-is-recruiting/",
+              "published_at": "2026-12-14T17:57:40Z",
+              "author": "Rhian Jones",
+              "publisher_categories": [
+                "Media"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Anti-fascist Economics – review",
+              "url": "https://www.redpepper.org.uk/culture-media/books/anti-fascist-economics-review/",
+              "published_at": "2026-12-09T08:00:00Z",
+              "author": "Siobhan McGuirk",
+              "publisher_categories": [
+                "Alternative economies",
+                "Books",
+                "Ryan Breeden"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Striking new alliances in Italy",
+              "url": "https://www.redpepper.org.uk/economics-unions-work/work-trade-unions/striking-new-alliances-in-italy/",
+              "published_at": "2026-12-04T08:00:00Z",
+              "author": "Gerry Hart",
+              "publisher_categories": [
+                "Europe",
+                "Work and Unions",
+                "Debora Del Pistoia",
+                "Marco Perolini"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reporterre",
+      "name": "Reporterre",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://reporterre.net/spip.php?page=backend-simple",
+          "final_url": "https://reporterre.net/spip.php?page=backend-simple",
+          "result": "error",
+          "error": "robots.txt denies access (HTTP 403)",
+          "robots": "not confirmed; see error",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "shitwonder",
+      "name": "Shitwonder",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://wonder-publishing.com/shitwonder",
+          "final_url": "https://wonder-publishing.com/shitwonder",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 5,
           "latest_date": "undated",
           "metadata": {
-            "titles": 177,
+            "titles": 5,
             "authors": 0,
             "dated": 0,
-            "classified": 0
+            "classified": 0,
+            "with_publisher_categories": 0
           },
-          "sample_titles": [
-            "Doc 026: Ed Schad",
-            "Doc 089: Olivia Erlanger",
-            "Doc 078: John Tottenham"
+          "sample_items": [
+            {
+              "title": "wonder",
+              "url": "https://wonder-publishing.com/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "books",
+              "url": "https://wonder-publishing.com/catalog/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "shitwonder",
+              "url": "https://wonder-publishing.com/shitwonder/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "events",
+              "url": "https://wonder-publishing.com/events/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "merch",
+              "url": "https://wonder-publishing.com/shop/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "slub-press",
+      "name": "Slub Press",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://slubpress.cargo.site/",
+          "final_url": "https://slubpress.cargo.site/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 4,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 4,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "[info/purchase]",
+              "url": "https://slubpress.cargo.site/Little-Black-Engine",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "[info/purchase]",
+              "url": "https://slubpress.cargo.site/Angel-s-Heart-Arrythmia",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "[info/purchase]",
+              "url": "https://slubpress.cargo.site/The-Tired-Angel",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "[info/purchase]",
+              "url": "https://slubpress.cargo.site/First-Blood",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spam",
+      "name": "SPAM (including Plaza)",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.spamzine.co.uk/blog-feed.xml",
+          "final_url": "https://www.spamzine.co.uk/blog-feed.xml",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 20,
+          "latest_date": "2026-12-21T20:48:12Z",
+          "metadata": {
+            "titles": 20,
+            "authors": 20,
+            "dated": 20,
+            "classified": 0,
+            "with_publisher_categories": 17
+          },
+          "sample_items": [
+            {
+              "title": "SPAM DEEP CUTS 2026",
+              "url": "https://www.spamzine.co.uk/post/spam-deep-cuts-2026",
+              "published_at": "2026-12-21T20:48:12Z",
+              "author": "SPAM",
+              "publisher_categories": [
+                "SPAM Cuts",
+                "Essays",
+                "Reviews"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "(ANNOUNCEMENT) AFK #13: A SPAM Press Poetry Reading and Book Launch",
+              "url": "https://www.spamzine.co.uk/post/announcement-afk-13-a-spam-press-poetry-reading-and-book-launch",
+              "published_at": "2026-11-08T15:47:31Z",
+              "author": "SPAM",
+              "publisher_categories": [
+                "Announcements"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "(ANNOUNCEMENT) FUSE BOX: Triple Sonnet Crown by Sam Rodilosso",
+              "url": "https://www.spamzine.co.uk/post/announcement-fuse-box-triple-sonnet-crown-by-sam-rodilosso",
+              "published_at": "2026-10-22T10:46:50Z",
+              "author": "SPAM",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "(ANNOUCEMENTS) A California special! AFK#12 this Monday",
+              "url": "https://www.spamzine.co.uk/post/annoucements-a-california-special-afk-12-this-monday",
+              "published_at": "2026-10-21T09:58:14Z",
+              "author": "SPAM",
+              "publisher_categories": [
+                "Announcements"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "(ANNOUNCEMENT) SPAM Plaza is open for submissions 5th October - 5th December 2026",
+              "url": "https://www.spamzine.co.uk/post/announcement-spam-plaza-is-open-for-submissions-5th-october-5th-december-2026",
+              "published_at": "2026-10-05T17:56:56Z",
+              "author": "SPAM",
+              "publisher_categories": [
+                "Announcements"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spike",
+      "name": "Spike",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:26:41Z",
+      "checks": [
+        {
+          "url": "https://spikeartmagazine.com/",
+          "final_url": "https://spikeartmagazine.com/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 6,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 6,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {}
+          },
+          "sample_items": [
+            {
+              "title": "About",
+              "url": "https://spikeartmagazine.com/about",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Spike Events",
+              "url": "https://spikeartmagazine.com/events",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Things We Like",
+              "url": "https://spikeartmagazine.com/search?v=things-we-like",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Get a print copy or an e-paper today!",
+              "url": "https://spikeartmagazine.com/articles/news-spike-year-in-review-2026-out-now",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Privacy Policy",
+              "url": "https://spikeartmagazine.com/privacy-policy",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tank",
+      "name": "Tank",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://tank.tv/magazine",
+          "final_url": "https://tank.tv/magazine",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 63,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 63,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "LIVE",
+              "url": "https://tank.tv/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Live Archive",
+              "url": "https://tank.tv/channel-guide",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Podcast",
+              "url": "https://tank.tv/podcast",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "NOW SHOWING",
+              "url": "https://tank.tv/now-showing",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Chantal Akerman Season",
+              "url": "https://tank.tv/now-showing/season-16-chantal-akerman-season",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tentacular",
+      "name": "Tentacular",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.tentacularmag.com/current-issue",
+          "final_url": "https://www.tentacularmag.com/current-issue",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 20,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 20,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "ABout",
+              "url": "https://www.tentacularmag.com/about",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Previous Issues",
+              "url": "https://www.tentacularmag.com/previous-issues",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Elsewhere",
+              "url": "https://www.tentacularmag.com/elsewhere",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "SuBmit",
+              "url": "https://www.tentacularmag.com/submit",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Nisha Ramayya & Rob Kiely",
+              "url": "https://www.tentacularmag.com/issue-12-a/nisha-ramayya-rob-kiely",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "texte-zur-kunst",
+      "name": "Texte zur Kunst",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://www.textezurkunst.de/en/",
+          "final_url": "https://www.textezurkunst.de/en/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 31,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 31,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "English",
+              "url": "https://www.textezurkunst.de/i18n/setlang/?language=en",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Deutsch",
+              "url": "https://www.textezurkunst.de/i18n/setlang/?language=de",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Issues",
+              "url": "https://www.textezurkunst.de/en/issues/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Web Archive",
+              "url": "https://www.textezurkunst.de/en/articles/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "All Artists' Editions …",
+              "url": "https://www.textezurkunst.de/en/artist-editions/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
           ]
         }
       ]
@@ -148,6 +3976,9 @@
       "id": "tolka",
       "name": "Tolka",
       "adapter": "rss",
+      "register_state": "validated-prototype",
+      "enabled": true,
+      "checked_at": "2026-12-28T10:13:11Z",
       "checks": [
         {
           "url": "https://tolkajournal.org/category/read-online/feed/",
@@ -163,12 +3994,296 @@
             "titles": 10,
             "authors": 10,
             "dated": 10,
-            "classified": 3
+            "classified": 3,
+            "with_publisher_categories": 10
           },
-          "sample_titles": [
-            "Simulations",
-            "An Interview with Doireann Ní Ghríofa",
-            "A Personal History of Pyromania"
+          "sample_items": [
+            {
+              "title": "Simulations",
+              "url": "https://tolkajournal.org/featured/simulations-anna-savchenko/",
+              "published_at": "2026-12-18T13:15:57Z",
+              "author": "Liam Harrison",
+              "publisher_categories": [
+                "Featured",
+                "read-online"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "An Interview with Doireann Ní Ghríofa",
+              "url": "https://tolkajournal.org/featured/an-interview-with-doireann-ni-ghriofa/",
+              "published_at": "2026-12-04T15:35:39Z",
+              "author": "Liam Harrison",
+              "publisher_categories": [
+                "Featured",
+                "read-online"
+              ],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "A Personal History of Pyromania",
+              "url": "https://tolkajournal.org/read-online/pyromania/",
+              "published_at": "2026-10-26T15:44:33Z",
+              "author": "Liam Harrison",
+              "publisher_categories": [
+                "read-online"
+              ],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "An Interview with Jon Fosse",
+              "url": "https://tolkajournal.org/read-online/an-interview-with-jon-fosse-ronan-hession/",
+              "published_at": "2026-10-22T08:55:38Z",
+              "author": "Liam Harrison",
+              "publisher_categories": [
+                "read-online"
+              ],
+              "section": "culture",
+              "kind": null
+            },
+            {
+              "title": "Fumbling in the Dark",
+              "url": "https://tolkajournal.org/read-online/fumbling-in-the-dark-gustav-parker-hibbett/",
+              "published_at": "2026-10-21T12:28:48Z",
+              "author": "Liam Harrison",
+              "publisher_categories": [
+                "read-online"
+              ],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tribune",
+      "name": "Tribune",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:26:41Z",
+      "checks": [
+        {
+          "url": "https://tribunemag.co.uk/feed/",
+          "final_url": "https://tribunemag.co.uk/feed/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 20,
+          "latest_date": "2026-12-22T12:00:18Z",
+          "metadata": {
+            "titles": 20,
+            "authors": 20,
+            "dated": 20,
+            "classified": 0,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {}
+          },
+          "sample_items": [
+            {
+              "title": "Remembering Ian Bone",
+              "url": "https://tribunemag.co.uk/2026/12/remembering-ian-bone",
+              "published_at": "2026-12-22T12:00:18Z",
+              "author": "Bryony Beynon",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Can Andy Burnham End Rough Sleeping?",
+              "url": "https://tribunemag.co.uk/2026/12/can-andy-burnham-end-rough-sleeping",
+              "published_at": "2026-12-22T11:45:30Z",
+              "author": "Isaac Rose",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "During Genocide, Neutrality Equals Complicity",
+              "url": "https://tribunemag.co.uk/2026/12/during-genocide-neutrality-equals-complicity",
+              "published_at": "2026-12-21T15:32:45Z",
+              "author": "Katie Tobin",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Royal Mail’s Privatisation Was A National Disaster",
+              "url": "https://tribunemag.co.uk/2026/12/royal-mails-privatisation-was-a-national-disaster",
+              "published_at": "2026-12-21T14:36:13Z",
+              "author": "Dave Ward",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Veteran Politics",
+              "url": "https://tribunemag.co.uk/2026/12/veteran-politics",
+              "published_at": "2026-12-18T12:46:09Z",
+              "author": "Joe Glenton",
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "triple-ampersand",
+      "name": "&&&",
+      "adapter": "listing",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:14:31Z",
+      "checks": [
+        {
+          "url": "https://tripleampersand.org/",
+          "final_url": "https://tripleampersand.org/",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 169,
+          "latest_date": "undated",
+          "metadata": {
+            "titles": 169,
+            "authors": 0,
+            "dated": 0,
+            "classified": 0,
+            "with_publisher_categories": 0
+          },
+          "sample_items": [
+            {
+              "title": "Books",
+              "url": "https://tripleampersand.org/books",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "About",
+              "url": "https://tripleampersand.org/about/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "“I am I” for a Bastard Rhetoric",
+              "url": "https://tripleampersand.org/i-am-i-for-a-bastard-rhetoric/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Michael Templeton",
+              "url": "https://tripleampersand.org/contributers/michael-templeton/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "A Poetic Agent in a Foreign Land",
+              "url": "https://tripleampersand.org/poetic-agent-foreign-land/",
+              "published_at": null,
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wire",
+      "name": "The Wire",
+      "adapter": "rss",
+      "register_state": "planned",
+      "enabled": false,
+      "checked_at": "2026-12-28T10:26:41Z",
+      "checks": [
+        {
+          "url": "https://www.thewire.co.uk/home/rss",
+          "final_url": "https://www.thewire.co.uk/home/rss",
+          "result": "ok",
+          "error": null,
+          "robots": "allowed (fetch proceeded)",
+          "access": "unknown",
+          "parse": "ok",
+          "items": 92,
+          "latest_date": "2026-12-17T00:00:00Z",
+          "metadata": {
+            "titles": 92,
+            "authors": 0,
+            "dated": 92,
+            "classified": 0,
+            "with_publisher_categories": 0,
+            "publisher_category_counts": {},
+            "section_counts": {}
+          },
+          "sample_items": [
+            {
+              "title": "Genre Rebels",
+              "url": "https://www.thewire.co.uk/in-writing/essays/genre-rebels",
+              "published_at": "2026-12-11T00:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Joseph Stannard presents Adventures In Sound And Music",
+              "url": "https://www.thewire.co.uk/audio/on-air/joseph-stannard-presents-adventures-in-sound-and-music-80319",
+              "published_at": "2026-12-17T00:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "New Folkways",
+              "url": "https://www.thewire.co.uk/in-writing/essays/new-folkways",
+              "published_at": "2026-12-11T00:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "The Wire ’s Releases of the Year 2026 playlist",
+              "url": "https://www.thewire.co.uk/audio/tracks/the-wire-s-releases-of-the-year-2026-playlist",
+              "published_at": "2026-12-08T00:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            },
+            {
+              "title": "Ebb And Flow",
+              "url": "https://www.thewire.co.uk/in-writing/essays/ebb-and-flow",
+              "published_at": "2026-12-11T00:00:00Z",
+              "author": null,
+              "publisher_categories": [],
+              "section": null,
+              "kind": null
+            }
           ]
         }
       ]

@@ -1,21 +1,63 @@
-"""Run a live fetch/parse evidence pass for enabled publisher sources."""
+"""Run a robots-honoring live evidence pass for enabled/planned sources."""
+from __future__ import annotations
+
+import argparse
 import datetime as dt
 import json
+from collections import Counter
+import time
 from pathlib import Path
 
 from aggregator.core import fetch, parse_collection_index, parse_feed, parse_issue_index, parse_listing
 
 root = Path(__file__).parent
 config = json.loads((root / "sources.json").read_text(encoding="utf-8"))
-evidence = []
-for source in config["sources"]:
-    if not source.get("enabled") and not source.get("prototype_check"):
-        continue
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--source", action="append", default=[], help="check one planned or already-enabled source ID; repeat as needed")
+parser.add_argument("--all-planned", action="store_true", help="check every planned source candidate (never enables it)")
+parser.add_argument("--delay", type=float, default=0.4, help="seconds between endpoints (default: 0.4; minimum: 0.2)")
+args = parser.parse_args()
+if args.source and args.all_planned:
+    parser.error("choose --source or --all-planned, not both")
+if args.delay < 0.2:
+    parser.error("--delay cannot be below 0.2 seconds")
+
+requested = set(args.source)
+known = {source["id"] for source in config["sources"]}
+unknown = requested - known
+if unknown:
+    parser.error("unknown source ID(s): " + ", ".join(sorted(unknown)))
+
+if requested:
+    targets = [source for source in config["sources"] if source["id"] in requested]
+elif args.all_planned:
+    targets = [source for source in config["sources"] if source.get("register_state") == "planned"]
+else:
+    targets = [source for source in config["sources"] if source.get("enabled") or source.get("prototype_check")]
+
+targets = [source for source in targets
+           if source.get("register_state") not in ("inactive", "deferred_other_works", "discovery_required")]
+
+previous_path = root / "evidence.json"
+previous = json.loads(previous_path.read_text(encoding="utf-8")) if previous_path.exists() else {"results": []}
+merged = {row["id"]: row for row in previous.get("results", []) if row.get("id")}
+checked_at = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+for source in targets:
     urls = source.get("feed_urls", []) if source.get("adapter") == "rss" else [source.get("listing_url", "")]
-    row = {"id": source["id"], "name": source["name"], "adapter": source.get("adapter"), "checks": []}
-    for url in urls:
+    row = {
+        "id": source["id"], "name": source["name"], "adapter": source.get("adapter"),
+        "register_state": source.get("register_state"), "enabled": bool(source.get("enabled")),
+        "checked_at": checked_at, "checks": [],
+    }
+    for index, url in enumerate(url for url in urls if url):
         result = fetch(url, source, {})
-        check = {"url": url, "final_url": result.final_url, "result": result.status, "error": result.error, "robots": "allowed (fetch proceeded)" if result.status in ("ok", "not_modified") else "not confirmed; see error", "access": "unknown"}
+        check = {
+            "url": url, "final_url": result.final_url, "result": result.status,
+            "error": result.error,
+            "robots": "allowed (fetch proceeded)" if result.status in ("ok", "not_modified") else "not confirmed; see error",
+            "access": "unknown",
+        }
         if result.body is not None:
             try:
                 adapter = source.get("adapter")
@@ -27,13 +69,39 @@ for source in config["sources"]:
                     parsed = parse_collection_index(result.body, source)
                 else:
                     parsed = parse_listing(result.body, source)
-                dates = [x.get("published_at") for x in parsed if x.get("published_at")]
-                check.update({"parse": "ok", "items": len(parsed), "latest_date": max(dates, default="undated"), "metadata": {"titles": sum(bool(x.get("title")) for x in parsed), "authors": sum(bool(x.get("author")) for x in parsed), "dated": len(dates), "classified": sum(bool(x.get("section")) for x in parsed)}, "sample_titles": [x["title"] for x in parsed[:3]]})
-                if not parsed:
-                    check["parse"] = "valid response but no eligible items"
+                dates = [item.get("published_at") for item in parsed if item.get("published_at")]
+                samples = [{
+                    "title": item["title"], "url": item["url"],
+                    "published_at": item.get("published_at"), "author": item.get("author"),
+                    "publisher_categories": item.get("publisher_categories", []),
+                    "section": item.get("section"), "kind": item.get("kind"),
+                } for item in parsed[:5]]
+                check.update({
+                    "parse": "ok" if parsed else "valid response but no eligible items",
+                    "items": len(parsed),
+                    "latest_date": max(dates, default="undated"),
+                    "metadata": {
+                        "titles": sum(bool(item.get("title")) for item in parsed),
+                        "authors": sum(bool(item.get("author")) for item in parsed),
+                        "dated": len(dates),
+                        "classified": sum(bool(item.get("section")) for item in parsed),
+                        "with_publisher_categories": sum(bool(item.get("publisher_categories")) for item in parsed),
+                        "publisher_category_counts": dict(Counter(category for item in parsed for category in item.get("publisher_categories", []) if isinstance(category, str))),
+                        "section_counts": dict(Counter(item["section"] for item in parsed if item.get("section"))),
+                    },
+                    "sample_items": samples,
+                })
             except Exception as exc:
                 check.update({"parse": "failed", "error": f"{type(exc).__name__}: {exc}"})
         row["checks"].append(check)
-    evidence.append(row)
+        if index + 1 < len(urls):
+            time.sleep(args.delay)
+    merged[source["id"]] = row
     print(json.dumps(row, ensure_ascii=False))
-(root / "evidence.json").write_text(json.dumps({"checked_at": dt.datetime.now(dt.timezone.utc).isoformat(), "results": evidence}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+snapshot = {
+    "checked_at": checked_at,
+    "selection": "explicit IDs" if requested else ("all planned register entries" if args.all_planned else "enabled/prototype sources"),
+    "results": sorted(merged.values(), key=lambda row: row.get("id", "")),
+}
+previous_path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
