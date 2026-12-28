@@ -8,6 +8,12 @@
 - `python -m aggregator.run --offline` rebuilt the cached 244-item snapshot and weekly edition without network calls: 139 Politics, 70 Culture, 9 Literature, 26 unclassified; weekly selection 4/3/2. `python -m unittest aggregator.test_core` passed 18 tests including provenance/overrides, cached reclassification, and canonical-URL duplicate handling.
 - Next: redesign both pages and verify in Chrome (screenshots) **before** broad onboarding. Then audit prior evidence, batch confirmed feed/listing work, revisit literary issue metadata, and prepare (do not activate) production automation. No push/merge/deploy.
 
+## Phase 3 · design implementation
+
+- Replaced the reading panels and controls with transparent headings and compact metadata lists in the original homepage green (`#39FF14`), pink (`#d7b3e6`), and font stack. The linked `reading corner` heading is the only homepage aggregator navigation. The homepage renders the saved weekly selection (not old local replacements); the desk reads only the item snapshot and shows all classified items in Culture / Literature / Politics order. Unclassified metadata is retained in the archive but not rendered in a section. `publication-state.js` remains intact, with unobtrusive passive open marks.
+- The directory flows in three columns on desktop (four above 1450px), with named groups kept unbroken and only the untitled first group free to flow. All groups/links remain driven by the editor's unchanged `sites.js`; bare external hostnames are rendered as HTTPS links rather than local paths. Quick and advanced search sit above the directory, and the flower/parallax behaviors and original background remain. At 760px and below, both pages and the directory collapse to single-column scrolling.
+- Replaced the old control-oriented browser harness with snapshot-driven layout, navigation, provenance, opening, directory/feature, and failure/empty-data assertions. Browser validation and saved reference screenshots follow in a separate checkpoint before source expansion.
+
 ## Historical phase 2 record
 
 ## Baseline and branch

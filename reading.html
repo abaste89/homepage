@@ -3,80 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>reading desk — adam's homepage</title>
+  <title>reading corner — adam's homepage</title>
   <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
-  <style>
-    :root { color-scheme: light; --ink:#1743a6; --green:#39d81c; --paper:rgba(255,255,255,.88); }
-    * { box-sizing:border-box; }
-    body { margin:0; padding:18px 22px 40px; color:var(--ink); font:1.25rem/1.35 "Comic Sans MS","Comic Sans","Patrick Hand",cursive; background:#8796ad url("archway.jpg") center/cover fixed no-repeat; }
-    main { width:min(920px,100%); margin:0 auto; }
-    h1 { margin:.2em 0; color:#fff3a6; font-size:2.5rem; text-shadow:2px 2px 4px rgba(255,90,95,.9),4px 4px 8px rgba(255,90,95,.65); }
-    a { color:#087a03; overflow-wrap:anywhere; }
-    .topline,.toolbar,.filters,.item-meta,.item-actions { display:flex; align-items:center; flex-wrap:wrap; gap:.45rem .8rem; }
-    .topline { justify-content:space-between; }
-    .tabs { display:flex; gap:.55rem; margin:1rem 0 .55rem; }
-    button,select { font:inherit; color:var(--ink); border:1px solid #8192aa; border-radius:9px; padding:.32rem .65rem; background:rgba(255,255,255,.94); }
-    button { cursor:pointer; }
-    button:focus-visible,a:focus-visible,select:focus-visible { outline:3px solid #ed4e91; outline-offset:2px; }
-    button[aria-pressed="true"] { background:#d8f4d2; border-color:#238819; }
-    .panel { padding:.7rem .85rem; background:var(--paper); border:1px solid rgba(24,67,166,.22); border-radius:12px; box-shadow:0 2px 9px rgba(25,40,80,.12); }
-    .edition-title { font-weight:bold; }
-    .filters { margin:.6rem 0; }
-    .filters label { display:flex; align-items:center; gap:.25rem; }
-    .filters select { max-width:13rem; }
-    .status { min-height:1.5em; color:#354c83; }
-    .items { list-style:none; margin:.55rem 0; padding:0; }
-    .section-heading { margin:1rem 0 .25rem; padding:0 0 .2rem; border-bottom:1px solid rgba(23,67,166,.2); color:#1743a6; font-size:1.18rem; text-transform:capitalize; }
-    .item { padding:.65rem .75rem; margin:.5rem 0; border-radius:10px; background:rgba(255,255,255,.9); border-left:4px solid #88b865; }
-    .item.is-read { opacity:.68; border-left-color:#9ba4b2; }
-    .item h3 { margin:0; font-size:1.18rem; font-weight:600; }
-    .item h3 a { text-decoration-thickness:1px; text-underline-offset:2px; }
-    .item-meta { color:#37466d; font-size:.92rem; }
-    .item-actions { margin-top:.4rem; }
-    .tiny { font-size:.88rem; }
-    .lock { color:#8b3b00; font-weight:bold; }
-    .empty { padding:.7rem; background:var(--paper); border-radius:9px; }
-    .error { color:#8c1f39; font-weight:bold; }
-    .site-nav { margin-top:.4rem; }
-    @media(max-width:600px) {
-      body { padding:10px 12px 30px; font-size:1.08rem; background-attachment:scroll; }
-      h1 { font-size:2rem; }
-      .filters { display:grid; grid-template-columns:1fr; }
-      .filters select { width:100%; max-width:none; }
-      .tabs { gap:.35rem; }
-      .tabs button { flex:1 1 0; min-width:0; padding:.32rem .4rem; overflow-wrap:anywhere; }
-      .toolbar > * { min-width:0; }
-      .toolbar button { max-width:100%; white-space:normal; }
-      .item { padding:.6rem; }
-      .item-meta > * { min-width:0; max-width:100%; overflow-wrap:anywhere; }
-    }
-  </style>
+  <link rel="stylesheet" href="publication.css">
 </head>
-<body>
+<body class="reading-desk">
 <main>
-  <div class="topline"><h1>reading desk</h1><a href="index.html">back home</a></div>
-  <p class="tiny">Publisher links and titles only. Access is marked only when publisher metadata verifies it.</p>
-  <div class="tabs" aria-label="Reading views">
-    <button id="editionTab" type="button" aria-pressed="true">this week's edition</button>
-    <button id="feedTab" type="button" aria-pressed="false">full feeds</button>
-  </div>
-  <section id="editionPanel" class="panel" aria-labelledby="editionTab">
-    <div class="toolbar"><span class="edition-title" id="editionLabel">Loading edition…</span><button id="undoButton" type="button" disabled>undo last replacement</button><button id="resetButton" type="button">reset reading marks</button></div>
-    <p class="tiny">A read mark stays in your browser and does not remove an edition item. Replace hides an item only for this edition and draws from its reserve.</p>
-  </section>
-  <section id="feedPanel" class="panel" aria-labelledby="feedTab" hidden>
-    <div class="filters">
-      <label>section <select id="sectionFilter"><option value="all">all, including unclassified</option><option value="politics">politics</option><option value="culture">culture</option><option value="literature">literature</option><option value="unclassified">unclassified</option></select></label>
-      <label>publication <select id="sourceFilter"><option value="all">all publications</option></select></label>
-      <label>form <select id="kindFilter"><option value="all">all forms</option></select></label>
-      <label>access <select id="accessFilter"><option value="all">all access states</option><option value="free">confirmed free</option><option value="restricted">confirmed restricted</option><option value="unknown">unknown</option></select></label>
-      <label><input id="unreadOnly" type="checkbox"> unread only</label>
-    </div>
-  </section>
-  <div id="status" class="status" role="status" aria-live="polite"></div>
-  <ul id="items" class="items" aria-label="Publication titles"></ul>
+  <header class="reading-desk-header">
+    <h1 class="reading-title">reading corner</h1>
+    <a href="index.html">back home</a>
+  </header>
+  <div id="readingFeeds" class="reading-columns"></div>
 </main>
 <script src="publication-state.js"></script>
+<script src="publication-view.js"></script>
 <script src="reading.js"></script>
 </body>
 </html>

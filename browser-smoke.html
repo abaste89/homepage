@@ -2,117 +2,143 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Homepage publication smoke test</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Homepage smoke test</title>
   <style>
-    body { font: 16px/1.45 system-ui, sans-serif; margin: 20px; color: #123; }
-    #result { white-space: pre-wrap; padding: 12px; background: #eef4ff; border-radius: 8px; }
-    iframe { position: absolute; left: -10000px; width: 1280px; height: 900px; border: 0; }
-    iframe.mobile { width: 390px; height: 844px; }
+    body { font: 16px/1.45 system-ui, sans-serif; margin: 20px; }
+    #result { white-space: pre-wrap; }
+    iframe { position: absolute; left: -10000px; border: 0; height: 900px; }
   </style>
 </head>
 <body>
-  <h1>Homepage / reading desk smoke test</h1>
+  <h1>Homepage and aggregator smoke test</h1>
   <p id="result" role="status">Running…</p>
-  <iframe id="home" title="Homepage" src="index.html"></iframe>
-  <iframe id="desk" title="Reading desk" src="reading.html"></iframe>
-  <iframe id="mobile" class="mobile" title="Mobile homepage" src="index.html"></iframe>
-  <iframe id="mobileDesk" class="mobile" title="Mobile reading desk" src="reading.html"></iframe>
   <script>
     (async () => {
       const output = document.getElementById("result");
       const key = "adam_publication_aggregator_v1";
-      localStorage.removeItem(key);
-      const homeFrame = document.getElementById("home");
-      const deskFrame = document.getElementById("desk");
-      const mobileFrame = document.getElementById("mobile");
-      const mobileDeskFrame = document.getElementById("mobileDesk");
-      const waitFor = async (predicate, label, timeout = 12000) => {
-        const end = Date.now() + timeout;
+      const searchKey = "adam_search_terms_v1";
+      const saved = [key, searchKey].map((k) => [k, localStorage.getItem(k)]);
+      const readJSON = async (path) => (await fetch(path)).json();
+      const assert = (ok, description) => { if (!ok) throw new Error(description); };
+      const checks = [];
+      const wait = async (test, label) => {
+        const end = Date.now() + 12000;
         while (Date.now() < end) {
-          try { if (predicate()) return; } catch (_) {}
-          await new Promise((resolve) => setTimeout(resolve, 50));
+          if (test()) return;
+          await new Promise((resolve) => setTimeout(resolve, 40));
         }
         throw new Error(`Timed out waiting for ${label}`);
       };
-      const doc = (frame) => frame.contentDocument;
-      const readState = () => JSON.parse(localStorage.getItem(key) || "{}");
-      const assert = (condition, message) => { if (!condition) throw new Error(message); };
-      const checks = [];
-      try {
-        await waitFor(() => doc(homeFrame)?.querySelectorAll("#publicationSections .publication-item").length === 10, "homepage edition");
-        await waitFor(() => doc(deskFrame)?.querySelector("#items .item"), "reading desk edition");
-        await waitFor(() => doc(mobileFrame)?.querySelectorAll("#publicationSections .publication-item").length === 10, "mobile homepage edition");
-        await waitFor(() => doc(mobileDeskFrame)?.querySelector("#items .item"), "mobile reading desk edition");
-        const home = doc(homeFrame);
-        const desk = doc(deskFrame);
-        const mobile = doc(mobileFrame);
-        const mobileDesk = doc(mobileDeskFrame);
-        const id = home.querySelector("#publicationSections .publication-section:first-child button[data-action=read]").dataset.id;
-        const edition = "2026-12-28";
-        const listsAreSemantic = [...home.querySelectorAll("#publicationSections ul")].every((list) => [...list.children].every((node) => node.tagName === "LI"));
-        assert(listsAreSemantic, "Homepage edition lists must contain list items.");
-        checks.push("homepage renders 10 edition slots with semantic lists");
-
-        home.querySelector(`#publicationSections button[data-action=read][data-id="${id}"]`).click();
-        await waitFor(() => readState().read?.[id] === true, "read mark persistence");
-        await waitFor(() => desk.querySelector(`#items button[data-action=read][data-id="${id}"]`)?.getAttribute("aria-pressed") === "true", "shared read mark");
-        checks.push("read mark persists and appears on the reading desk");
-
-        home.querySelector(`#publicationSections button[data-action=replace][data-id="${id}"]`).click();
-        await waitFor(() => readState().hidden?.[edition]?.includes(id), "edition hide");
-        await waitFor(() => !desk.querySelector(`#items button[data-action=replace][data-id="${id}"]`), "shared replacement");
-        const replacementState = readState();
-        assert(home.querySelector("#publicationUndo") && !home.querySelector("#publicationUndo").disabled, "Homepage undo should be enabled after replacement.");
-        checks.push(`hide & replace updates shared edition state (${Object.keys(replacementState.replacements?.[edition]?.politics || {}).length ? "reserve used" : "no unused reserve; slot hidden"})`);
-
-        home.querySelector("#publicationUndo").click();
-        await waitFor(() => !readState().hidden?.[edition]?.includes(id), "undo replacement");
-        await waitFor(() => desk.querySelector(`#items button[data-action=replace][data-id="${id}"]`), "restored reading desk item");
-        checks.push("undo restores the hidden slot across both pages");
-
-        desk.querySelector("#feedTab").click();
-        await waitFor(() => desk.querySelector("#feedTab")?.getAttribute("aria-pressed") === "true" && desk.querySelectorAll("#items .item").length > 50, "full-feed rendering");
-        assert(desk.querySelector(`#items button[data-action=read][data-id="${id}"]`)?.getAttribute("aria-pressed") === "true", "Full feed should retain the shared read mark.");
-        checks.push(`full feed renders ${desk.querySelectorAll("#items .item").length} records and retains read state`);
-
-        const mobileWidth = mobile.documentElement.scrollWidth;
-        const mobileViewport = mobile.defaultView.innerWidth;
-        const mobileOverflow = [...mobile.querySelectorAll("body *")]
-          .map((node) => ({ tag: node.tagName.toLowerCase(), className: String(node.className || ""), right: Math.ceil(node.getBoundingClientRect().right) }))
-          .filter((node) => node.right > mobileViewport + 1).slice(0, 5);
-        assert(mobileWidth <= mobileViewport + 1, `Mobile layout overflows by ${mobileWidth - mobileViewport}px: ${JSON.stringify(mobileOverflow)}`);
-        checks.push(`mobile homepage fits a ${mobileViewport}px viewport`);
-        const mobileControls = ["#editionTab", "#feedTab", "#undoButton", "#resetButton"].map((selector) => {
-          const node = mobileDesk.querySelector(selector);
-          return { selector, right: Math.ceil(node.getBoundingClientRect().right) };
+      function page(url, width, html) {
+        return new Promise((resolve, reject) => {
+          const frame = document.createElement("iframe");
+          frame.style.width = width + "px";
+          frame.title = url;
+          frame.onload = () => resolve(frame.contentDocument);
+          frame.onerror = reject;
+          if (html !== undefined) frame.srcdoc = html; else frame.src = url;
+          document.body.append(frame);
         });
-        assert(mobileControls.every((control) => control.right <= mobileDesk.defaultView.innerWidth + 1), `Mobile reading controls exceed viewport: ${JSON.stringify(mobileControls)}`);
-        checks.push("mobile reading controls remain within the viewport");
-        mobileDesk.querySelector("#feedTab").click();
-        await waitFor(() => mobileDesk.querySelector("#feedTab")?.getAttribute("aria-pressed") === "true" && mobileDesk.querySelectorAll("#items .item").length > 50, "mobile full-feed rendering");
-        const mobileDeskWidth = mobileDesk.documentElement.scrollWidth;
-        const mobileDeskViewport = mobileDesk.defaultView.innerWidth;
-        const deskOverflow = [...mobileDesk.querySelectorAll("body *")]
-          .map((node) => ({ tag: node.tagName.toLowerCase(), id: node.id, className: String(node.className || ""), right: Math.ceil(node.getBoundingClientRect().right) }))
-          .filter((node) => node.right > mobileDeskViewport + 1).slice(0, 5);
-        assert(mobileDeskWidth <= mobileDeskViewport + 1, `Mobile reading desk overflows by ${mobileDeskWidth - mobileDeskViewport}px: ${JSON.stringify(deskOverflow)}`);
-        checks.push(`mobile reading desk fits a ${mobileDeskViewport}px viewport`);
-
-        desk.querySelector("#editionTab").click();
-        await waitFor(() => desk.querySelector("#editionTab")?.getAttribute("aria-pressed") === "true", "edition view before reset");
-        deskFrame.contentWindow.confirm = () => true;
-        desk.querySelector("#resetButton").click();
-        await waitFor(() => {
-          const state = readState();
-          return Object.keys(state.read || {}).length === 0 && Object.keys(state.hidden || {}).length === 0 && Object.keys(state.replacements || {}).length === 0 && state.undo === null;
-        }, "reset");
-        checks.push("reading-desk reset clears shared read/replacement/undo state");
+      }
+      const cols = (doc, selector) => doc.defaultView.getComputedStyle(doc.querySelector(selector)).gridTemplateColumns.split(" ").length;
+      const items = (doc) => [...doc.querySelectorAll(".reading-item")];
+      const sections = (doc) => [...doc.querySelectorAll(".reading-column")];
+      try {
+        localStorage.removeItem(key);
+        const [data, edition, catalog] = await Promise.all([
+          readJSON("aggregator/data/items.json"), readJSON("aggregator/data/latest-edition.json"), readJSON("aggregator/sources.json"),
+        ]);
+        const eligible = data.items.filter((item) => item.section);
+        const byId = new Map(eligible.map((item) => [item.id, item]));
+        const allowed = new Map(catalog.sources.map((source) => [source.id, source.permitted_sections]));
+        const [home, desk, mediumHome, mediumDesk, narrowHome, narrowDesk] = await Promise.all(
+          [1440, 960, 390].flatMap((width) => [page("index.html", width), page("reading.html", width)]));
+        await wait(() => [home, desk, mediumHome, mediumDesk, narrowHome, narrowDesk].every((doc) => sections(doc).length === 3), "all six layouts");
+        for (const [h, d, columns] of [[home, desk, 3], [mediumHome, mediumDesk, 3], [narrowHome, narrowDesk, 1]]) {
+          assert(cols(h, "#publicationSections") === columns && cols(d, "#readingFeeds") === columns, "Unexpected column count");
+          assert([h, d].every((doc) => doc.documentElement.scrollWidth <= doc.defaultView.innerWidth), "Horizontal overflow");
+          assert(h.defaultView.getComputedStyle(h.querySelector("#homeLinks")).columnCount === String(columns), "Unexpected directory columns");
+        }
+        checks.push("1440px and 960px desktop columns; 390px single-column fallback without overflow");
+        assert(home.querySelector("#publicationHeading").textContent === "reading corner", "Homepage heading changed");
+        assert(home.querySelector("#publicationHeading a").pathname.endsWith("/reading.html") && desk.querySelector("header a").pathname.endsWith("/index.html"), "Broken local navigation");
+        assert(items(home).map((row) => row.dataset.id).join() === edition.selected_ids.join(), "Homepage does not show saved weekly selection");
+        assert(sections(desk).map((col) => col.dataset.section).join() === "culture,literature,politics", "Full-feed order is incorrect");
+        assert(items(desk).length === eligible.length, "Full feeds omit classified items");
+        assert(!home.querySelector("#publicationHome button") && !desk.querySelector("button,select"), "Retired controls are visible");
+        checks.push(`Weekly and full views are independent, with working navigation and ${eligible.length} full-feed entries`);
+        const urls = new Set();
+        for (const col of sections(desk)) {
+          let last = Infinity;
+          for (const row of col.querySelectorAll(".reading-item")) {
+            const item = byId.get(row.dataset.id);
+            assert(allowed.get(item.source_id).includes(col.dataset.section), "Article violates publication provenance");
+            const link = row.querySelector("a");
+            assert(link.href === new URL(item.url).href && !urls.has(link.href) && link.target === "_blank", "Broken or duplicate article link");
+            assert(Boolean(row.querySelector(".reading-lock")) === (item.access === "restricted"), "Incorrect access indicator");
+            urls.add(link.href);
+            const time = row.dataset.published ? Date.parse(row.dataset.published) : -Infinity;
+            assert(time <= last, "Chronology is out of order");
+            last = time;
+          }
+        }
+        assert(!desk.querySelector('.reading-column:not([data-section="politics"]) [data-source="aiac"]'), "AIAC escaped Politics");
+        checks.push("Provenance, deduplication, link destinations, access indicators, and descending dates verified");
+        const entry = items(home)[0];
+        const anchor = entry.querySelector("a");
+        anchor.addEventListener("click", (event) => event.preventDefault());
+        anchor.click();
+        await wait(() => items(desk).find((row) => row.dataset.id === entry.dataset.id)?.classList.contains("is-read"), "passive opening state");
+        checks.push("Opening a headline passively marks it in both views");
+        const sb = home.defaultView.SITEBOOK;
+        const expected = sb.homeSections.flatMap((group) => group.items.map((id) => [id, sb.sites[id]])).filter(([, site]) => site && site.onHomepage !== false);
+        const links = [...home.querySelectorAll("#homeLinks a")];
+        assert(links.length === expected.length && links.every((link, i) => link.textContent === (expected[i][1].label || expected[i][0])), "Directory content/order changed");
+        assert(links.every((link) => ["http:", "https:"].includes(link.protocol) && link.origin !== location.origin), "Directory has a broken relative link");
+        assert([...home.querySelectorAll("#homeLinks .subhead")].map((node) => node.textContent).join() === sb.homeSections.map((group) => group.label).filter((label) => label && label !== "(top)").join(), "Original headings changed");
+        checks.push(`${links.length} original directory links and all headings preserved in order`);
+        const opened = [];
+        home.defaultView.openInNewTab = (url) => opened.push(url);
+        home.querySelector("#quickTerm").value = "homepage test";
+        home.querySelector("#quickGo").click();
+        const flower = home.querySelector("#randomFlower");
+        flower.dispatchEvent(new PointerEvent("pointerdown"));
+        await wait(() => opened.length > 1, "flower long press");
+        flower.dispatchEvent(new PointerEvent("pointerup"));
+        flower.dispatchEvent(new PointerEvent("pointerdown"));
+        flower.dispatchEvent(new PointerEvent("pointerup"));
+        assert(new URL(opened[0]).searchParams.get("q").includes("homepage test site:") || new URL(opened[0]).searchParams.get("q").includes("homepage test (site:"), "Quick search query not formed");
+        assert(links.some((link) => link.href === opened[1]) && opened[2]?.startsWith("https://www.google.com/search?"), "Flower interactions failed");
+        const advanced = await page(home.querySelector("a.advanced-search").href, 960);
+        assert(advanced.querySelector("#groups input") && advanced.querySelector("#searchBtn"), "Advanced search did not load");
+        const editor = await page("editor.html", 960);
+        editor.querySelector("#btnAutoLoad").click();
+        await wait(() => editor.querySelector("#sections").children.length > 1, "editor load");
+        editor.querySelector("#btnPreview").click();
+        assert(editor.querySelector("#codepreview").textContent.includes("window.SITEBOOK"), "Editor preview did not render");
+        checks.push("Quick search, both flower interactions, advanced search, and editor load/preview work");
+        const markup = await (await fetch("index.html")).text();
+        const withFixture = (response) => markup.replace("<head>", `<head><base href="${location.href}"><script>
+          const originalFetch = window.fetch;
+          window.fetch = (input, options) => String(input).startsWith('aggregator/data/') ? Promise.resolve(${response}) : originalFetch(input, options);
+          <` + `/script>`);
+        const [missing, empty] = await Promise.all([
+          page("missing data", 960, withFixture("new Response('', {status:404})")),
+          page("empty data", 960, withFixture("Response.json({items:[],selected_by_section:{}})")),
+        ]);
+        for (const doc of [missing, empty]) {
+          await wait(() => sections(doc).length === 3, "empty section fallback");
+          assert(!items(doc).length && doc.querySelectorAll("#homeLinks a").length === links.length && doc.querySelector("#publicationHeading a"), "Missing or empty data broke the homepage");
+        }
+        checks.push("Missing and empty aggregator data leave the homepage directory and navigation intact");
         output.dataset.result = "passed";
-        output.textContent = `PASS\n${checks.map((check) => `✓ ${check}`).join("\n")}`;
+        output.textContent = "PASS\n" + checks.join("\n");
       } catch (error) {
         output.dataset.result = "failed";
-        output.textContent = `FAIL\n${checks.map((check) => `✓ ${check}`).join("\n")}\n✗ ${error.message}`;
+        output.textContent = "FAIL\n" + checks.join("\n") + "\n" + error.message;
+      } finally {
+        for (const [k, value] of saved) if (value === null) localStorage.removeItem(k); else localStorage.setItem(k, value);
       }
     })();
   </script>
