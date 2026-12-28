@@ -21,7 +21,12 @@
 
 ## Phase 6 · scheduled-mode staging (gate OFF)
 
-- After the verified manual deploy, installed four UTC cron slots (00:17, 06:17, 12:17, 18:17) in the production workflow. A scheduled run requires `PUBLICATION_SCHEDULE_ENABLED=true` and the `main` ref; the variable remains absent/off at this staging checkpoint. Concurrency prevents overlapping production updates, and `due_only` manual dispatch can exercise the same cadence before activating the gate.
+- After the verified manual deploy, installed four UTC cron slots (00:17, 06:17, 12:17, 18:17) in the production workflow. A scheduled run requires `PUBLICATION_SCHEDULE_ENABLED=true` and the `main` ref; the variable remained absent/off at this staging checkpoint. Concurrency prevents overlapping production updates, and `due_only` manual dispatch can exercise the same cadence before activating the gate.
+
+## Phase 6 · hosted schedule ACTIVATED (configuration verified)
+
+- With the gate still absent, exercised the exact scheduled publisher mode via `due_only=true` manual run [52382729193](https://github.com/abaste89/homepage/actions/runs/52382729193) on `main` commit `ef1d81c`: both jobs succeeded. The run log showed `attempted: []` under the due-source interval, preserving the 680-item/650-classified snapshot and 12 selected edition entries. `publication-data` advanced normally from `1113476a` to `6e1b4a1318e1e9e54842b5900ff0efe0596010df`; the live public JSON still serves 680 items / the 2026-12-28 edition.
+- Created repository Actions variable `PUBLICATION_SCHEDULE_ENABLED=true` at **2026-12-28 20:51:46 UTC**, strictly after both the full production refresh and due-only rehearsal. Audited GitHub's actual default-branch workflow YAML (four UTC crons and variable gate), workflow `active`, Pages `build_type: workflow`, and the `github-pages` main-only environment branch policy. The first real scheduled trigger is no earlier than **2026-12-29 00:17 UTC / 01:17 Paris**; it had not fired at activation, so check its run after that slot and halt the gate on failure. This is verified configuration and scheduled-mode behavior, not a claim to have observed a future cron trigger. Disable the variable before any repair; see [operations](ops/PUBLICATION-UPDATES.md).
 
 ## Phase 5 · issue-aware literature, expanded coverage and diversified feeds
 
