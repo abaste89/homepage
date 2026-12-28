@@ -3,12 +3,12 @@
 ## Baseline and branch
 - Starting commit: `4b12a413c7743e3241d5223f2b192182fa4c75eb` (`origin/main`, 2026-02-04 tree snapshot).
 - Development branch: `feature/publication-aggregator`.
-- Current checkpoint commit: ingestion milestone `c3a4456`; UI integration checkpoint pending.
+- Current checkpoint commit: `c8871e7` (UI integration; ingestion milestone `c3a4456`).
 - Working repository: `C:\Users\Epitech\Documents\Coding\homepage-live` (authoritative Git clone).
 - The separate `C:\Users\Epitech\Documents\Coding\homepage` directory is an older, non-Git archive and is not being modified.
 
 ## Current stage
-Stage A ingestion foundation and initial data complete; Stage B static reading UI integrated and syntax/data-contract checked. No browser-level interaction test has been performed.
+Stage A ingestion foundation and initial data complete; Stage B static reading UI integrated and syntax/data-contract checked. Local prototype complete; browser interaction and safe deployment verification remain prerequisites for any publication.
 
 ## Completed
 - Read the user-provided handoff and source register; preserved their conservative metadata-only and publication-safety requirements.
@@ -32,7 +32,7 @@ Stage A ingestion foundation and initial data complete; Stage B static reading U
 - Static UI/data contract assertions: passed (83 unique records, all publisher URLs are HTTP(S), selected/reserve IDs resolve and are disjoint, correct Paris Monday ID, five enabled sources, Interlude disabled, frontend JSON paths and homepage link present).
 - `python -m aggregator.validate_sources`: latest live fetch/parse evidence pass succeeded for five enabled sources plus the disabled Interlude Docs prototype index; robots permission, final URLs, parse results, item counts, latest valid dates, metadata counts, access unknown and sample titles recorded.
 - `python -m aggregator.run`: generated the first normalized local data set and corrected Monday edition. Edition selected IDs resolve to records; no dangling selected IDs.
-- Public Pages API had previously returned unauthenticated 404 for settings; repository metadata indicated Pages enabled but deployment details remain unconfirmed. No workflow activated.
+- Public Pages API had previously returned unauthenticated 404 for settings; repository metadata indicated Pages enabled but deployment details remain unconfirmed. Remote `git ls-remote --heads origin` exposed only `main`; no feature branch has been pushed. No `.github` workflow files exist in the local checkout and no workflow was activated.
 
 ## Publication status
 - Implemented locally on `feature/publication-aggregator` only.
