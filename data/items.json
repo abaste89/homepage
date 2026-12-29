@@ -1,7 +1,341 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:00:46Z",
+  "generated_at": "2026-12-29T19:55:47Z",
   "items": [
+    {
+      "id": "28d69ce54db5e8fff0b8",
+      "source_id": "novara",
+      "source": "Novara Media",
+      "title": "Israeli Reserve Officer Caught Telling Trainees to Shoot Four-Year-Old Palestinians",
+      "url": "https://novaramedia.com/2026/12/29/israeli-reserve-officer-tells-trainees-to-shoot-palestinians-as-young-as-four/",
+      "author": "Simon Childs",
+      "published_at": "2026-12-29T16:50:58Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Articles",
+        "News",
+        "gaza",
+        "genocide",
+        "israel",
+        "palestine"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "356cd02d0b977103deb7",
+      "source_id": "novara",
+      "source": "Novara Media",
+      "title": "US Pressured Cuba to Give up Control of Industries for Sanctions Relief",
+      "url": "https://novaramedia.com/2026/12/29/us-pressured-cuba-to-give-up-control-of-industries-for-sanctions-relief/",
+      "author": "Simon Childs",
+      "published_at": "2026-12-29T14:38:05Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Articles",
+        "News",
+        "cuba",
+        "donald trump",
+        "United States"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "747fbfa5462ec6184ab8",
+      "source_id": "baffler",
+      "source": "The Baffler",
+      "title": "Dirty Work",
+      "url": "https://thebaffler.com/latest/dirty-work-milder",
+      "author": "Stephen Milder",
+      "published_at": "2026-12-29T12:59:00Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Politics",
+        "climate change",
+        "economic policy",
+        "electricity",
+        "energy",
+        "global warming",
+        "renewable energy",
+        "trump"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "741b8ff4aa67bd5fe73c",
+      "source_id": "lundimatin",
+      "source": "lundimatin",
+      "title": "Reportage : Cuba, année zéro",
+      "url": "https://lundi.am/Reportage-Cuba-annee-zero-7989",
+      "author": "dev",
+      "published_at": "2026-12-29T11:46:12Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "id": "ea52875f64a49c9aad0a",
+      "source_id": "novara",
+      "source": "Novara Media",
+      "title": "Thousands Protest Worldwide Against Illegal US Attack on Cuba",
+      "url": "https://novaramedia.com/2026/12/29/thousands-protest-worldwide-against-illegal-us-attack-on-cuba/",
+      "author": "Simon Childs",
+      "published_at": "2026-12-29T11:21:53Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Articles",
+        "News",
+        "cuba",
+        "paris",
+        "protest",
+        "United States"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "f16acf02af102dcbb1b4",
+      "source_id": "novara",
+      "source": "Novara Media",
+      "title": "Gaza Records More Than 6,500 Miscarriages in Nine Months",
+      "url": "https://novaramedia.com/2026/12/29/gaza-records-more-than-6500-miscarriages-in-nine-months/",
+      "author": "Ben Smoke",
+      "published_at": "2026-12-29T10:18:17Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Articles",
+        "News",
+        "gaza",
+        "genocide",
+        "israel"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "b67e36922caf1a1a2549",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "China: The Challenger",
+      "url": "https://tribunemag.co.uk/2026/12/china-the-challenger",
+      "author": "Benjamin Bürbaumer",
+      "published_at": "2026-12-29T09:46:09Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "id": "b0677b76da08b63e2707",
+      "source_id": "mia",
+      "source": "Marseille Infos Autonomes",
+      "title": "Ephéméride des luttes : 29 décembre",
+      "url": "https://mars-infos.org/ephemeride-des-luttes-29-decembre-4639",
+      "author": null,
+      "published_at": "2026-12-29T05:30:00Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
+      "id": "2a51c18c27a5858ad709",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "Au-delà du « capitalisme racial ». Vers une théorie unifiée du capitalisme et de l’oppression raciale",
+      "url": "https://www.contretemps.eu/critique-capitalisme-racial-theorie-unifiee-capitalisme-oppression-raciale-post/",
+      "author": "Charles Post",
+      "published_at": "2026-12-29T05:00:00Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Théorie",
+        "antiracisme",
+        "blanchité",
+        "capitalisme",
+        "capitalisme racial",
+        "origines du capitalisme",
+        "racisme"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "0b282b614fc34c21f293",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "La longue durée du capitalisme racialisé. Une réponse à Charles Post",
+      "url": "https://www.contretemps.eu/longue-duree-capitalisme-racialise-reponse-virdee-post/",
+      "author": "Satnam Virdee",
+      "published_at": "2026-12-29T05:00:00Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Stratégie",
+        "Théorie",
+        "Une principale",
+        "antiracisme",
+        "capitalisme",
+        "capitalisme racial",
+        "classe",
+        "race",
+        "racialisation",
+        "racisme"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "f09bea599a1d9009516b",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Speaker-Designate Jeffries Says New Congress Will Vote “Immediately” on Cuba War Powers Resolution",
+      "url": "https://www.democracynow.org/2026/12/29/headlines/speaker_designate_jeffries_says_new_congress_will_vote_immediately_on_cuba_war_powers_resolution",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-29T00:00:00Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-29T19:55:47Z"
+    },
+    {
+      "id": "cda0c97c532e31f7a5c9",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Israeli Authorities Jail Palestinian American U.S. Citizen Hatem Mohtaseb Without Charge",
+      "url": "https://www.democracynow.org/2026/12/29/headlines/israeli_authorities_jail_palestinian_american_us_citizen_hatem_mohtaseb_without_charge",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-29T00:00:00Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-29T19:55:47Z"
+    },
+    {
+      "id": "c5a69ae0eefb4370ff28",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "U.N. Security Council to Hold Emergency Talks on Cuba Amid Growing Condemnation of U.S. Attacks",
+      "url": "https://www.democracynow.org/2026/12/29/headlines/un_security_council_to_hold_emergency_talks_on_cuba_amid_growing_condemnation_of_us_attacks",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-29T00:00:00Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-29T19:55:47Z"
+    },
+    {
+      "id": "b5ebc41fdafa02047035",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "U.S. Says It Sank Iranian Mine-Laying Drone as More Ships Are Struck Near Strait of Hormuz",
+      "url": "https://www.democracynow.org/2026/12/29/headlines/us_says_it_sank_iranian_mine_laying_drone_as_more_ships_are_struck_near_strait_of_hormuz",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-29T00:00:00Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-29T19:55:47Z"
+    },
+    {
+      "id": "996012e071a1df18856c",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Cuba Suspends Diplomatic Relations with U.S. Following Trump’s Strikes on Havana",
+      "url": "https://www.democracynow.org/2026/12/29/headlines/cuba_suspends_diplomatic_relations_with_us_following_trumps_strikes_on_havana",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-29T00:00:00Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-29T19:55:47Z"
+    },
+    {
+      "id": "8462a710c5bbd24621d6",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "More Civilians Die as Saudi-Backed Forces Clash with Ansar Allah in Yemen",
+      "url": "https://www.democracynow.org/2026/12/29/headlines/more_civilians_die_as_saudi_backed_forces_clash_with_ansar_allah_in_yemen",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-29T00:00:00Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-29T19:55:47Z"
+    },
+    {
+      "id": "7dce75a29270c037e364",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Protesters Take to the Streets in Cities Worldwide in Solidarity with Cuba After U.S. Attacks",
+      "url": "https://www.democracynow.org/2026/12/29/headlines/protesters_take_to_the_streets_in_cities_worldwide_in_solidarity_with_cuba_after_us_attacks",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-29T00:00:00Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-29T19:55:47Z"
+    },
+    {
+      "id": "7cc516de65132d4984e9",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Russia Launches More Deadly Strikes on Ukraine as Putin Acknowledges Missile Strayed Over Finland",
+      "url": "https://www.democracynow.org/2026/12/29/headlines/russia_launches_more_deadly_strikes_on_ukraine_as_putin_acknowledges_missile_strayed_over_finland",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-29T00:00:00Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-29T19:55:47Z"
+    },
+    {
+      "id": "6a114e734b3953b692b9",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Israeli Forces Kill 10-Year-Old Palestinian Girl as Gaza Death Toll Passes 75,000",
+      "url": "https://www.democracynow.org/2026/12/29/headlines/israeli_forces_kill_10_year_old_palestinian_girl_as_gaza_death_toll_passes_75_000",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-29T00:00:00Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-29T19:55:47Z"
+    },
+    {
+      "id": "3ee716366425a37516f2",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Ebola Deaths Top 7,000 in DRC as Conflict Slows Efforts to Contain Outbreak",
+      "url": "https://www.democracynow.org/2026/12/29/headlines/ebola_deaths_top_7_000_in_drc_as_conflict_slows_efforts_to_contain_outbreak",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-29T00:00:00Z",
+      "first_seen_at": "2026-12-29T19:55:47Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-29T19:55:47Z"
+    },
     {
       "id": "4dff8e441f2606795e9c",
       "source_id": "artforum",
@@ -20,6 +354,8 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T20:42:12Z",
       "id": "4e959c6100c72c4229b7",
       "source_id": "lundimatin",
       "source": "lundimatin",
@@ -27,13 +363,13 @@
       "url": "https://lundi.am/Sabotages-de-Noel",
       "author": "dev",
       "published_at": "2026-12-28T18:13:51Z",
-      "first_seen_at": "2026-12-28T20:42:12Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [],
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T20:42:12Z",
       "id": "7a9db8d9abb1dd9a93f2",
       "source_id": "lundimatin",
       "source": "lundimatin",
@@ -41,13 +377,13 @@
       "url": "https://lundi.am/L-essentiel-c-est-d-etre-pret",
       "author": "dev",
       "published_at": "2026-12-28T17:28:23Z",
-      "first_seen_at": "2026-12-28T20:42:12Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [],
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T20:42:12Z",
       "id": "14a88a85e0f6214d8c8e",
       "source_id": "novara",
       "source": "Novara Media",
@@ -55,9 +391,7 @@
       "url": "https://novaramedia.com/2026/12/28/cuba-approves-homegrown-alzheimers-treatment/",
       "author": "Ben Smoke",
       "published_at": "2026-12-28T17:15:59Z",
-      "first_seen_at": "2026-12-28T20:42:12Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Articles",
         "News",
@@ -106,6 +440,8 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T20:42:12Z",
       "id": "dcad0a4cc18680a53a8d",
       "source_id": "frustration",
       "source": "Frustration",
@@ -113,9 +449,7 @@
       "url": "https://frustrationmagazine.fr/articles/dune-troisieme-partie-la-bonne-surprise",
       "author": "Rob Grams",
       "published_at": "2026-12-28T15:40:29Z",
-      "first_seen_at": "2026-12-28T20:42:12Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "On a vu, lu, joué"
       ],
@@ -142,6 +476,8 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T20:42:12Z",
       "id": "d3dbc1fa5fcc86adbd77",
       "source_id": "novara",
       "source": "Novara Media",
@@ -149,9 +485,7 @@
       "url": "https://novaramedia.com/2026/12/28/serbias-student-backed-movement-wins-election/",
       "author": "Ben Smoke",
       "published_at": "2026-12-28T15:26:35Z",
-      "first_seen_at": "2026-12-28T20:42:12Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Articles",
         "News",
@@ -162,6 +496,8 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T20:42:12Z",
       "id": "895cf7232c94d394440b",
       "source_id": "freedom",
       "source": "Freedom News",
@@ -169,9 +505,7 @@
       "url": "https://freedompress.org.uk/2026/12/28/were-no-fans-of-the-cuban-regime-but-this/",
       "author": "Rob Ray",
       "published_at": "2026-12-28T13:36:14Z",
-      "first_seen_at": "2026-12-28T20:42:12Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Analysis",
         "Comment",
@@ -299,7 +633,6 @@
       "publisher_categories": [
         "Histoire",
         "Stratégie",
-        "Une secondaire gauche",
         "Extrême-droite",
         "France",
         "gauche",
@@ -607,8 +940,7 @@
       "section": "politics",
       "publisher_categories": [
         "Conjoncture",
-        "Une du site",
-        "Une principale",
+        "Une secondaire gauche",
         "anti-impérialisme",
         "Cuba",
         "Etats-unis",
@@ -2479,7 +2811,6 @@
     },
     {
       "first_seen_at": "2026-12-28T10:38:28Z",
-      "kind": "fiction",
       "id": "f42228a7ebc0e76cb4b7",
       "source_id": "baffler",
       "source": "The Baffler",
@@ -2488,6 +2819,7 @@
       "author": "Paul Grimstad",
       "published_at": "2026-12-18T12:59:00Z",
       "section": "literature",
+      "kind": "fiction",
       "publisher_categories": [
         "Fiction",
         "fiction"
@@ -4037,7 +4369,6 @@
     },
     {
       "first_seen_at": "2026-12-28T10:38:28Z",
-      "kind": "fiction",
       "id": "69389cfaf2719c316484",
       "source_id": "baffler",
       "source": "The Baffler",
@@ -4046,6 +4377,7 @@
       "author": "Heather McCalden",
       "published_at": "2026-12-11T12:59:00Z",
       "section": "literature",
+      "kind": "fiction",
       "publisher_categories": [
         "Fiction",
         "fiction"
@@ -4230,7 +4562,6 @@
     {
       "section": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
-      "kind": "criticism",
       "id": "233b7a6a2aab04551134",
       "source_id": "baffler",
       "source": "The Baffler",
@@ -4238,6 +4569,7 @@
       "url": "https://thebaffler.com/latest/seeing-into-hell-tan",
       "author": "Alex Tan",
       "published_at": "2026-12-10T12:59:00Z",
+      "kind": "criticism",
       "publisher_categories": [
         "Politics",
         "Austria",
@@ -5138,7 +5470,6 @@
     },
     {
       "first_seen_at": "2026-12-28T10:38:28Z",
-      "kind": "criticism",
       "id": "b50beda8f1aaa9853101",
       "source_id": "baffler",
       "source": "The Baffler",
@@ -5147,6 +5478,7 @@
       "author": "Tony Price",
       "published_at": "2026-12-01T16:19:14Z",
       "section": "culture",
+      "kind": "criticism",
       "publisher_categories": [
         "Culture Trust",
         "book review",
@@ -5448,7 +5780,6 @@
     },
     {
       "first_seen_at": "2026-12-28T10:38:28Z",
-      "kind": "fiction",
       "id": "580ad93d770ba5382309",
       "source_id": "baffler",
       "source": "The Baffler",
@@ -5457,6 +5788,7 @@
       "author": "Michael Mungiello",
       "published_at": "2026-11-25T12:59:00Z",
       "section": "literature",
+      "kind": "fiction",
       "publisher_categories": [
         "Fiction",
         "fiction"
@@ -5824,7 +6156,6 @@
     },
     {
       "first_seen_at": "2026-12-28T10:38:28Z",
-      "kind": "fiction",
       "id": "cd416b326483cd112eb6",
       "source_id": "baffler",
       "source": "The Baffler",
@@ -5833,6 +6164,7 @@
       "author": "Rania Mamoun",
       "published_at": "2026-11-13T12:59:00Z",
       "section": "literature",
+      "kind": "fiction",
       "publisher_categories": [
         "Fiction",
         "fiction"
@@ -6446,7 +6778,6 @@
     },
     {
       "first_seen_at": "2026-12-28T10:38:28Z",
-      "kind": "fiction",
       "id": "91605eb46e5067eb3aa4",
       "source_id": "baffler",
       "source": "The Baffler",
@@ -6455,6 +6786,7 @@
       "author": "Adrian Van Young",
       "published_at": "2026-10-30T13:00:15Z",
       "section": "literature",
+      "kind": "fiction",
       "publisher_categories": [
         "Fiction",
         "fiction"
@@ -6660,7 +6992,6 @@
     },
     {
       "first_seen_at": "2026-12-28T10:38:28Z",
-      "kind": "criticism",
       "id": "3707368eeac396a8e7d4",
       "source_id": "baffler",
       "source": "The Baffler",
@@ -6669,6 +7000,7 @@
       "author": "Kevin Ng",
       "published_at": "2026-10-26T11:59:00Z",
       "section": "culture",
+      "kind": "criticism",
       "publisher_categories": [
         "Culture Trust",
         "Appalachia",

@@ -5,12 +5,12 @@
         "https://newleftreview.org/sidecar/feed": {
           "etag": "W/\"9f441c35875f7c6a48f5f38836898386\"",
           "last_modified": null,
-          "checked_at": "2026-12-28T20:42:12Z",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://newleftreview.org/sidecar/feed"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 30,
       "verified_url": "https://newleftreview.org/sidecar/feed"
@@ -18,19 +18,19 @@
     "novara": {
       "cache": {
         "https://novaramedia.com/category/articles/feed/": {
-          "etag": "\"5a35dd3760e39746b17def0f4315611f\"",
-          "last_modified": "Mon, 28 Dec 2026 17:21:21 GMT",
-          "checked_at": "2026-12-28T20:42:12Z",
+          "etag": "W/\"50261e3a86923d0088a3b946bd272a00\"",
+          "last_modified": "Tue, 29 Dec 2026 16:54:15 GMT",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://novaramedia.com/category/articles/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 10,
       "verified_url": "https://novaramedia.com/category/articles/feed/",
       "followups": [],
-      "followups_checked_at": "2026-12-28T20:42:12Z"
+      "followups_checked_at": "2026-12-29T19:55:47Z"
     },
     "diagram": {
       "cache": {
@@ -82,29 +82,31 @@
     "baffler": {
       "cache": {
         "https://thebaffler.com/feed": {
-          "etag": "W/\"d91ac11a6b6b18a112af4b1f57dd7251\"",
-          "last_modified": "Fri, 25 Dec 2026 16:14:12 GMT",
-          "checked_at": "2026-12-28T20:42:12Z",
+          "etag": "W/\"7ff96a69e7d227faa16d5ddc791dd3d3\"",
+          "last_modified": "Tue, 29 Dec 2026 15:31:34 GMT",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://thebaffler.com/feed"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 18,
-      "verified_url": "https://thebaffler.com/feed"
+      "verified_url": "https://thebaffler.com/feed",
+      "followups": [],
+      "followups_checked_at": "2026-12-29T19:55:47Z"
     },
     "red-pepper": {
       "cache": {
         "https://www.redpepper.org.uk/feed/": {
           "etag": "\"f24c0d83411cafa72909c9cc005d0c90\"",
           "last_modified": "Mon, 21 Dec 2026 18:34:09 GMT",
-          "checked_at": "2026-12-28T20:42:12Z",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://www.redpepper.org.uk/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 10,
       "verified_url": "https://www.redpepper.org.uk/feed/"
@@ -113,98 +115,98 @@
       "cache": {
         "https://www.contretemps.eu/feed/": {
           "etag": null,
-          "last_modified": "Mon, 28 Dec 2026 17:38:15 GMT",
-          "checked_at": "2026-12-28T20:42:12Z",
+          "last_modified": "Tue, 29 Dec 2026 11:12:57 GMT",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://www.contretemps.eu/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 10,
       "verified_url": "https://www.contretemps.eu/feed/",
       "followups": [],
-      "followups_checked_at": "2026-12-28T20:42:12Z"
+      "followups_checked_at": "2026-12-29T19:55:47Z"
     },
     "frustration": {
       "cache": {
         "https://frustrationmagazine.fr/feed.xml": {
           "etag": null,
           "last_modified": null,
-          "checked_at": "2026-12-28T20:42:12Z",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://frustrationmagazine.fr/feed.xml"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 19,
       "verified_url": "https://frustrationmagazine.fr/feed.xml",
       "followups": [],
-      "followups_checked_at": "2026-12-28T20:42:12Z"
+      "followups_checked_at": "2026-12-29T19:55:47Z"
     },
     "aiac": {
       "cache": {
         "https://africasacountry.com/feed/": {
           "etag": null,
           "last_modified": null,
-          "checked_at": "2026-12-28T20:42:12Z",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://africasacountry.com/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 20,
       "verified_url": "https://africasacountry.com/feed/",
       "followups": [],
-      "followups_checked_at": "2026-12-28T20:42:12Z"
+      "followups_checked_at": "2026-12-29T19:55:47Z"
     },
     "labor-notes": {
       "cache": {
         "https://labornotes.org/feed": {
-          "etag": "\"1798488021-0\"",
-          "last_modified": "Mon, 28 Dec 2026 20:00:21 GMT",
-          "checked_at": "2026-12-28T20:42:12Z",
+          "etag": "\"1798570821-0\"",
+          "last_modified": "Tue, 29 Dec 2026 19:00:21 GMT",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://labornotes.org/feed"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 10,
       "verified_url": "https://labornotes.org/feed",
       "followups": [],
-      "followups_checked_at": "2026-12-28T20:42:12Z"
+      "followups_checked_at": "2026-12-29T19:55:47Z"
     },
     "tribune": {
       "cache": {
         "https://tribunemag.co.uk/feed/": {
           "etag": null,
           "last_modified": null,
-          "checked_at": "2026-12-28T20:42:12Z",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://tribunemag.co.uk/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 20,
       "verified_url": "https://tribunemag.co.uk/feed/",
       "followups": [],
-      "followups_checked_at": "2026-12-28T20:42:12Z"
+      "followups_checked_at": "2026-12-29T19:55:47Z"
     },
     "declassified": {
       "cache": {
         "https://www.declassifieduk.org/feed/": {
           "etag": "\"cfcfc34ba12c52865ec4657651a6a15f\"",
           "last_modified": "Mon, 28 Dec 2026 09:00:00 GMT",
-          "checked_at": "2026-12-28T20:42:12Z",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://www.declassifieduk.org/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 10,
       "verified_url": "https://www.declassifieduk.org/feed/"
@@ -236,7 +238,7 @@
         }
       },
       "status": "error",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": "HTTP 403",
       "items": 10,
       "verified_url": "https://granta.com/feed/"
@@ -259,31 +261,31 @@
     "damage": {
       "cache": {
         "https://www.damagemag.com/feed": {
-          "etag": "W/\"55493-JgSxKFibCF1lniw2bAz8DlACDGE\"",
+          "etag": "W/\"55493-081rKzYlGx+ABcxmpm5Yrmg22zk\"",
           "last_modified": null,
-          "checked_at": "2026-12-28T20:42:12Z",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://www.damagemag.com/feed"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 20,
       "verified_url": "https://www.damagemag.com/feed",
       "followups": [],
-      "followups_checked_at": "2026-12-28T20:42:12Z"
+      "followups_checked_at": "2026-12-29T19:55:47Z"
     },
     "dissent": {
       "cache": {
         "https://dissentmagazine.org/feed/": {
           "etag": "W/\"70ebcb20f6012fc2b04d8ac50056a5de\"",
           "last_modified": "Wed, 23 Dec 2026 19:28:42 GMT",
-          "checked_at": "2026-12-28T20:42:12Z",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://dissentmagazine.org/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 35,
       "verified_url": "https://dissentmagazine.org/feed/"
@@ -292,52 +294,52 @@
       "cache": {
         "https://freedompress.org.uk/feed/": {
           "etag": null,
-          "last_modified": "Mon, 28 Dec 2026 13:55:41 GMT",
-          "checked_at": "2026-12-28T20:42:12Z",
+          "last_modified": "Tue, 29 Dec 2026 12:18:21 GMT",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://freedompress.org.uk/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 10,
       "verified_url": "https://freedompress.org.uk/feed/",
       "followups": [],
-      "followups_checked_at": "2026-12-28T20:42:12Z"
+      "followups_checked_at": "2026-12-29T19:55:47Z"
     },
     "lundimatin": {
       "cache": {
         "https://lundi.am/spip.php?page=backend": {
           "etag": null,
           "last_modified": null,
-          "checked_at": "2026-12-28T20:42:12Z",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://lundi.am/spip.php?page=backend"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 10,
       "verified_url": "https://lundi.am/spip.php?page=backend",
       "followups": [],
-      "followups_checked_at": "2026-12-28T20:42:12Z"
+      "followups_checked_at": "2026-12-29T19:55:47Z"
     },
     "mia": {
       "cache": {
         "https://mars-infos.org/spip.php?page=backend": {
           "etag": null,
-          "last_modified": null,
-          "checked_at": "2026-12-28T20:42:12Z",
+          "last_modified": "Tue, 29 Dec 2026 19:56:00 GMT",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://mars-infos.org/spip.php?page=backend"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 10,
       "verified_url": "https://mars-infos.org/spip.php?page=backend",
       "followups": [],
-      "followups_checked_at": "2026-12-28T20:42:12Z"
+      "followups_checked_at": "2026-12-29T19:55:47Z"
     },
     "monde-diplo": {
       "cache": {
@@ -728,70 +730,70 @@
     "democracy-now": {
       "cache": {
         "https://www.democracynow.org/headlines": {
-          "etag": "W/\"289e57708a11a5a928f0a59e768bbac7\"",
+          "etag": "W/\"fbc9f66345081cbae3ad54670386edbe\"",
           "last_modified": null,
-          "checked_at": "2026-12-28T20:42:12Z",
+          "checked_at": "2026-12-29T19:55:47Z",
           "final_url": "https://www.democracynow.org/headlines"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2026-12-29T19:55:47Z",
       "error": null,
       "items": 10,
       "verified_url": "https://www.democracynow.org/headlines",
       "followups": [
         {
-          "url": "https://www.democracynow.org/2026/12/28/headlines/us_attacks_cuba_drawing_widespread_international_condemnation",
+          "url": "https://www.democracynow.org/2026/12/29/headlines/cuba_suspends_diplomatic_relations_with_us_following_trumps_strikes_on_havana",
           "result": "ok",
           "detail": "article metadata"
         },
         {
-          "url": "https://www.democracynow.org/2026/12/28/headlines/israeli_strikes_on_gaza_have_killed_84_palestinians_since_gadi_eisenkot_took_power",
+          "url": "https://www.democracynow.org/2026/12/29/headlines/un_security_council_to_hold_emergency_talks_on_cuba_amid_growing_condemnation_of_us_attacks",
           "result": "ok",
           "detail": "article metadata"
         },
         {
-          "url": "https://www.democracynow.org/2026/12/28/headlines/israel_bombs_eastern_lebanon_after_assassinating_hezbollah_commander_near_beirut",
+          "url": "https://www.democracynow.org/2026/12/29/headlines/speaker_designate_jeffries_says_new_congress_will_vote_immediately_on_cuba_war_powers_resolution",
           "result": "ok",
           "detail": "article metadata"
         },
         {
-          "url": "https://www.democracynow.org/2026/12/28/headlines/israels_eisenkot_promises_to_take_a_firm_hand_against_far_right_protesters",
+          "url": "https://www.democracynow.org/2026/12/29/headlines/protesters_take_to_the_streets_in_cities_worldwide_in_solidarity_with_cuba_after_us_attacks",
           "result": "ok",
           "detail": "article metadata"
         },
         {
-          "url": "https://www.democracynow.org/2026/12/28/headlines/six_hospitalized_after_gunman_targets_sikh_temple_in_californias_central_valley",
+          "url": "https://www.democracynow.org/2026/12/29/headlines/us_says_it_sank_iranian_mine_laying_drone_as_more_ships_are_struck_near_strait_of_hormuz",
           "result": "ok",
           "detail": "article metadata"
         },
         {
-          "url": "https://www.democracynow.org/2026/12/28/headlines/trump_says_hell_ban_remittances_to_somalia_after_judge_pauses_deportation_of_somali_refugees",
+          "url": "https://www.democracynow.org/2026/12/29/headlines/israeli_forces_kill_10_year_old_palestinian_girl_as_gaza_death_toll_passes_75_000",
           "result": "ok",
           "detail": "article metadata"
         },
         {
-          "url": "https://www.democracynow.org/2026/12/28/headlines/2026_is_deadliest_year_on_record_for_immigrants_jailed_in_us_as_3_more_die_in_ice_custody",
+          "url": "https://www.democracynow.org/2026/12/29/headlines/israeli_authorities_jail_palestinian_american_us_citizen_hatem_mohtaseb_without_charge",
           "result": "ok",
           "detail": "article metadata"
         },
         {
-          "url": "https://www.democracynow.org/2026/12/28/headlines/venezuelan_immigrant_shot_by_ice_in_texas_is_released_from_immigration_jail",
+          "url": "https://www.democracynow.org/2026/12/29/headlines/more_civilians_die_as_saudi_backed_forces_clash_with_ansar_allah_in_yemen",
           "result": "ok",
           "detail": "article metadata"
         },
         {
-          "url": "https://www.democracynow.org/2026/12/28/headlines/federal_judge_vacates_convictions_of_spokane_3_anti_ice_protesters",
+          "url": "https://www.democracynow.org/2026/12/29/headlines/ebola_deaths_top_7_000_in_drc_as_conflict_slows_efforts_to_contain_outbreak",
           "result": "ok",
           "detail": "article metadata"
         },
         {
-          "url": "https://www.democracynow.org/2026/12/28/headlines/international_organization_for_migration_accused_of_aiding_us_third_country_deportations",
+          "url": "https://www.democracynow.org/2026/12/29/headlines/russia_launches_more_deadly_strikes_on_ukraine_as_putin_acknowledges_missile_strayed_over_finland",
           "result": "ok",
           "detail": "article metadata"
         }
       ],
-      "followups_checked_at": "2026-12-28T20:42:12Z"
+      "followups_checked_at": "2026-12-29T19:55:47Z"
     },
     "brooklyn-rail": {
       "cache": {
