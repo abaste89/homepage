@@ -19,7 +19,7 @@
     "media_technology": {
       "phrases_en": ["media archaeology", "obsolete media", "analogue technology", "digital preservation", "signal processing", "technological infrastructure", "network protocols"],
       "phrases_fr": ["archéologie des médias", "médias obsolètes", "technologies analogiques", "préservation numérique", "infrastructures techniques", "protocoles réseau"],
-      "terms_en": ["recording", "archive", "network", "signal", "interface", "protocol", "glitch", "infrastructure"],
+      "terms_en": ["recording", "archive", "network", "signal", "interface", "protocol", "glitch", "infrastructure", "microchip"],
       "terms_fr": ["enregistrement", "archive", "réseau", "signal", "interface", "protocole", "bogue", "infrastructure"],
       "tags_en": ["media studies", "media archaeology", "digital archives"], "tags_fr": ["études des médias", "archives numériques"]
     },
@@ -75,7 +75,7 @@
     "historical_radicalism": {
       "phrases_en": ["popular revolt", "religious dissent", "radical movements", "common land", "alternative social formations", "peasant uprisings"],
       "phrases_fr": ["révolte populaire", "dissidence religieuse", "mouvements radicaux", "terres communes", "formations sociales alternatives", "soulèvements paysans"],
-      "terms_en": ["revolution", "commons", "enclosure", "property", "levellers", "diggers", "ranters"],
+      "terms_en": ["revolution", "commons", "enclosure", "property", "levellers", "diggers", "ranters", "emancipation"],
       "terms_fr": ["révolution", "communs", "enclosure", "propriété", "niveleurs", "bêcheux", "révoltés"],
       "tags_en": ["radical history", "commons"], "tags_fr": ["histoire radicale", "communs"]
     },
@@ -96,15 +96,15 @@
     "experimental_arts": {
       "phrases_en": ["experimental fiction", "prose poetry", "hybrid writing", "artists films", "experimental cinema", "conceptual art", "interdisciplinary practice", "sound art"],
       "phrases_fr": ["fiction expérimentale", "poésie en prose", "écriture hybride", "films d'artistes", "cinéma expérimental", "art conceptuel", "pratiques interdisciplinaires", "art sonore"],
-      "terms_en": ["installation", "avant-garde", "experimental", "hybrid", "conceptual"],
+      "terms_en": ["installation", "avant-garde", "experimental", "hybrid", "conceptual", "allegory"],
       "terms_fr": ["installation", "avant-garde", "expérimental", "hybride", "conceptuel"],
       "tags_en": ["experimental literature", "artists film", "installation art"], "tags_fr": ["littérature expérimentale", "film d'artiste", "art d'installation"]
     },
     "structural_politics": {
-      "phrases_en": ["organised labour", "organized labor", "collective struggles", "anti-colonial struggles", "technological power", "working class movement", "capitalist organisation", "surveillance capitalism"],
-      "phrases_fr": ["travail organisé", "luttes collectives", "luttes anticoloniales", "pouvoir technologique", "mouvement ouvrier", "organisation capitaliste", "capitalisme de surveillance"],
-      "terms_en": ["unions", "exploitation", "dispossession", "surveillance", "solidarity", "anticolonial", "collective"],
-      "terms_fr": ["syndicats", "exploitation", "dépossession", "surveillance", "solidarité", "anticolonial", "collectif"],
+      "phrases_en": ["organised labour", "organized labor", "collective struggles", "anti-colonial struggles", "technological power", "working class movement", "capitalist organisation", "surveillance capitalism", "racial capitalism", "world capitalism", "global capitalism"],
+      "phrases_fr": ["travail organisé", "luttes collectives", "luttes anticoloniales", "pouvoir technologique", "mouvement ouvrier", "organisation capitaliste", "capitalisme de surveillance", "capitalisme racial", "capitalisme mondial"],
+      "terms_en": ["unions", "exploitation", "dispossession", "surveillance", "solidarity", "anticolonial", "collective", "prison", "redevelopment", "displacement"],
+      "terms_fr": ["syndicats", "exploitation", "dépossession", "surveillance", "solidarité", "anticolonial", "collectif", "prison", "réaménagement", "déplacement"],
       "tags_en": ["labor movement", "political economy", "anticolonial politics"], "tags_fr": ["mouvement syndical", "économie politique", "politique anticoloniale"]
     }
   }

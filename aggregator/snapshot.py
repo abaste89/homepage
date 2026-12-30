@@ -50,7 +50,7 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
     edition = read_json(path / "latest-edition.json")
     edition_id = dt.date.fromisoformat(edition["edition_id"])
     version = edition.get("selection_version")
-    if version not in {"section-week-v4", "section-day-v1", "section-day-v2"}:
+    if version not in {"section-week-v4", "section-day-v1", "section-day-v2", "section-day-v3"}:
         raise ValueError("unknown edition version")
     if version == "section-week-v4" and edition_id.weekday() != 0:
         raise ValueError("legacy edition must use a Monday archive")
@@ -59,7 +59,7 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
     start, end = [parse_date(edition.get(field)) for field in ("window_start", "window_end")]
     if not start or not end or start >= end:
         raise ValueError("invalid edition window")
-    if version in {"section-day-v1", "section-day-v2"} and end != paris_six_am(edition_id).isoformat().replace("+00:00", "Z"):
+    if version in {"section-day-v1", "section-day-v2", "section-day-v3"} and end != paris_six_am(edition_id).isoformat().replace("+00:00", "Z"):
         raise ValueError("daily edition must close at 06:00 Paris")
     groups, reserves = edition["selected_by_section"], edition["reserves_by_section"]
     generated = parse_date(edition.get("generated_at"))
@@ -97,12 +97,12 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
                                       and row.get("issue_url") == current_issue.get("url")))):
                 raise ValueError(f"stale or future edition reference: {item_id}")
             if item_id in groups[section]:
-                if ((version != "section-day-v2" and row["source_id"] in source_counts)
+                if ((version not in {"section-day-v2", "section-day-v3"} and row["source_id"] in source_counts)
                         or source_counts.get(row["source_id"], 0) >= 2
                         or (section != "literature" and day < start)):
                     raise ValueError(f"selection violates diversity or recency: {item_id}")
                 source_counts[row["source_id"]] = source_counts.get(row["source_id"], 0) + 1
-        if version == "section-day-v2" and len(groups[section]) >= 3 and len(source_counts) < 2:
+        if version in {"section-day-v2", "section-day-v3"} and len(groups[section]) >= 3 and len(source_counts) < 2:
             raise ValueError(f"selection lacks publisher diversity: {section}")
     return {"items": len(by_id), "classified": len(visible_urls), "edition": str(edition_id),
             "selected": {section: len(groups[section]) for section in SECTIONS}}

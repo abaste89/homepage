@@ -113,21 +113,31 @@
         }
         assert(sections(home).map((col) => col.dataset.section).join() === displayOrder.join() && sections(desk).map((col) => col.dataset.section).join() === readerOrder.join(), "Reading column order is incorrect");
         assert(items(desk).length === eligible.length, "Full feeds omit classified items");
-        assert([home, desk].every((doc) => css(doc, doc.querySelector(".reading-category-nav")).display === "none"), "Mobile category buttons visible on desktop");
+        assert([home, desk, narrowHome, narrowDesk].every((doc) => !doc.querySelector(".reading-category-nav, .reading-category-button")), "Additional visible category controls remain");
+        for (const doc of [home, desk]) {
+          assert(sections(doc).every((panel) => panel.querySelector(".reading-category-heading:disabled")), "Desktop headings should not be interactive");
+        }
         for (const [doc, expected] of [[narrowHome, displayOrder], [narrowDesk, readerOrder]]) {
           const panels = sections(doc);
-          const nav = doc.querySelector(".reading-category-nav");
-          assert(css(doc, nav).display === "flex" && panels.filter((panel) => !panel.hidden).length === 1, "Mobile category nav is not accessible");
+          const activePanel = () => panels.find((panel) => !panel.hidden);
+          assert(panels.filter((panel) => !panel.hidden).length === 1, "Mobile must show one category");
           for (let i = 0; i < expected.length; i++) {
-            assert(panels.find((panel) => !panel.hidden)?.dataset.section === expected[i], "Mobile category cycling skipped a section");
-            nav.querySelectorAll("button")[1].click();
+            const panel = activePanel();
+            const button = panel?.querySelector("h2 button, h3 button");
+            assert(panel?.dataset.section === expected[i], "Mobile category cycling skipped a section");
+            assert(button && !button.disabled && button.textContent === expected[i][0].toUpperCase() + expected[i].slice(1), "Category heading itself is not clickable");
+            assert(button.getAttribute("aria-label")?.includes(`show ${expected[(i + 1) % expected.length]}`), "Accessible next-category label missing");
+            assert(button.getAttribute("aria-controls") === panels[(i + 1) % expected.length].id, "Next category control target incorrect");
+            button.click();
+            assert(doc.activeElement === activePanel().querySelector("button"), "Focus did not follow category heading");
           }
-          assert(panels.find((panel) => !panel.hidden)?.dataset.section === expected[0], "Mobile category cycling did not wrap");
-          nav.querySelectorAll("button")[0].click();
-          assert(panels.find((panel) => !panel.hidden)?.dataset.section === expected.at(-1), "Previous category did not wrap");
-          assert(nav.querySelector("[role=status]").textContent.includes(`${expected.length} of ${expected.length}`), "Accessible category status did not update");
+          assert(activePanel()?.dataset.section === expected[0], "Mobile category cycling did not wrap");
+          assert(doc.querySelector("[role=status]").textContent.includes(`1 of ${expected.length}`), "Accessible category announcement did not update");
+          const keyboard = activePanel().querySelector("button");
+          keyboard.focus();
+          assert(doc.activeElement === keyboard && keyboard.tagName === "BUTTON" && keyboard.type === "button", "Heading lacks native keyboard button semantics");
         }
-        checks.push(`Home and full views remain independent, with mobile category cycling and ${eligible.length} full-feed entries`);
+        checks.push(`Home and full views remain independent, with accessible clickable mobile headings and ${eligible.length} full-feed entries`);
         const urls = new Set();
         for (const col of sections(desk)) {
           let last = "9999";

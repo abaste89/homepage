@@ -27,6 +27,76 @@ class Score:
     matches: tuple[str, ...]
 
 
+@dataclass(frozen=True)
+class EditorialFit:
+    value: float
+    thematic: float
+    form_bonus: float
+    announcement_penalty: float
+    reasons: tuple[str, ...]
+
+
+# Bounded, bilingual metadata signals, not article-body analysis or a list of
+# disfavoured headlines/institutions. A News label alone never excludes a piece.
+ADMINISTRATIVE = (
+    "donate", "donation drive", "fundraising campaign", "subscribe", "join our board",
+    "call for applications", "appeal for donations", "campagne annuelle de dons",
+    "appel aux dons", "abonnez vous", "rejoignez notre conseil", "appel a candidatures",
+)
+ROUTINE_ANNOUNCEMENT = (
+    "grant winners", "wins commission", "named trustee", "appoints", "appointment",
+    "awards announced", "announces new", "to open", "reopens", "gift guide",
+    "laureats", "nomme", "nommee", "appel a projets", "ouvre", "reouvre",
+)
+ANALYSIS_FRAMING = (
+    "what did", "why", "how", "theory of", "history of", "politics of",
+    "critique of", "beyond", "against", "reveals", "driving", "structures",
+    "theorie de", "histoire de", "critique de", "au dela de", "pourquoi",
+    "vers une theorie", "reponse a", "revele", "structure",
+)
+ANALYSIS_LABELS = {"analysis", "essays", "essay", "reviews", "review", "criticism", "critique", "theorie", "theory"}
+GRASSROOTS = {"workers", "ouvriers", "ouvrieres", "residents", "habitants", "protesters",
+              "manifestants", "unions", "syndicats", "grassroots", "collective", "collectif",
+              "community", "communaute", "displacement", "redevelopment"}
+
+
+def contains_phrase(text: tuple[str, ...], phrase: str) -> bool:
+    token = words(phrase)
+    return any(text[n:n + len(token)] == token for n in range(len(text) - len(token) + 1))
+
+
+def editorial_fit(item: dict[str, Any], thematic: Score) -> EditorialFit:
+    """Explainable editorial prior applied only when choosing homepage slots.
+
+    Literary works with sparse metadata remain neutral; an institution can be
+    the *subject* of criticism without its name, or a News label, penalising it.
+    """
+    title = words(item.get("title") or "")
+    description = words(item.get("description") or "")
+    labels = [words(label) for label in item.get("publisher_categories") or []]
+    if item.get("section") == "literature":
+        return EditorialFit(thematic.value, thematic.value, 0, 0, ())
+    admin = any(contains_phrase(field, phrase) for field in (title, description) for phrase in ADMINISTRATIVE)
+    routine = any(contains_phrase(title, phrase) for phrase in ROUTINE_ANNOUNCEMENT)
+    # A grants/commission tag is supporting evidence, not a ban on reporting
+    # about the politics of public funding or the workings of a museum.
+    routine = routine or (any(contains_phrase(title, phrase) for phrase in ("names", "wins", "announces"))
+                          and any(contains_phrase(label, phrase) for label in labels
+                                  for phrase in ("grants", "commission", "awards", "appointments")))
+    topical = thematic.value >= 1.5 or len(title) >= 5 and any(
+        contains_phrase(title, phrase) for phrase in ("prison", "labor", "racism", "capitalism", "migration", "architecture"))
+    framing = any(contains_phrase(field, phrase) for field in (title, description) for phrase in ANALYSIS_FRAMING)
+    labelled_analysis = any(any(contains_phrase(label, phrase) for phrase in ANALYSIS_LABELS) for label in labels)
+    critical = topical and (framing or labelled_analysis)
+    bonus = 2.0 if critical else 0.0
+    penalty = 7.0 if admin else 4.5 if routine else 0.0
+    if routine and critical:
+        penalty = 2.0  # criticism of an announcement is not an announcement itself
+    reasons = tuple(x for x, flag in (("administrative promotion", admin), ("routine announcement", routine and not admin),
+                                     ("substantive analytic framing", critical)) if flag)
+    return EditorialFit(round(thematic.value + bonus - penalty, 2), thematic.value, bonus, penalty, reasons)
+
+
 def compile_profile(profile: dict[str, Any]) -> dict[str, list[tuple[tuple[str, ...], float, bool]]]:
     """Compile human-editable lists; reject unintended body-text or empty rules."""
     if profile.get("version") != 1 or not isinstance(profile.get("families"), dict):
@@ -87,13 +157,20 @@ def score_item(item: dict[str, Any], profile: dict[str, Any], *,
                 continue
             candidates = ("publisher_categories",) if only_tags else ("title", "description", "publisher_categories", "kind", "issue_period")
             best = 0.0
+            independent = 0.0
             for field in candidates:
                 texts = fields[field] if field == "publisher_categories" else [fields[field]]
                 for tokens in texts:
                     if any(tokens[n:n + len(phrase)] == phrase for n in range(len(tokens) - len(phrase) + 1)):
-                        best = max(best, weight * multipliers[field])
+                        candidate = weight * multipliers[field]
+                        best = max(best, candidate)
+                        if field != "publisher_categories":
+                            independent = max(independent, candidate)
             if best:
-                evidence[phrase] = max(evidence.get(phrase, 0.0), best)
+                # A broad feed label (including a precise-sounding phrase) is
+                # weak evidence when the actual work's title/synopsis says
+                # nothing about it. One category must not create a strong pick.
+                evidence[phrase] = max(evidence.get(phrase, 0.0), min(best, max(1.4, independent)))
         if evidence:
             claimed_phrases.update(evidence)
             points = min(16.0, sum(evidence.values()))

@@ -22,7 +22,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any, Iterable
 
-from aggregator.relevance import compile_profile, score_item
+from aggregator.relevance import compile_profile, editorial_fit, score_item, words
 
 UTC = dt.timezone.utc
 MAX_RESPONSE = 2_000_000
@@ -788,9 +788,10 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
     # A source may expose the same canonical item through more than one path.
     by_id = {item["id"]: item for item in items if item.get("id")}
     vocabulary = compile_profile(interest_profile) if interest_profile else None
-    relevance = ({item_id: score_item(item, interest_profile, compiled=vocabulary).value
-                  for item_id, item in by_id.items() if item.get("section") in ("politics", "culture", "literature")}
-                 if interest_profile else {})
+    fit = ({item_id: editorial_fit(item, score_item(item, interest_profile, compiled=vocabulary))
+            for item_id, item in by_id.items() if item.get("section") in ("politics", "culture", "literature")}
+           if interest_profile else {})
+    relevance = {item_id: result.value for item_id, result in fit.items()}
     last = history.get("last_featured", {})
     featured_items = history.get("last_featured_items", {})
     current_issues = current_issues or {}
@@ -838,28 +839,57 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
                     return True
             return False
 
-        # Two evidence-backed choices; never invent matches from a poetic
-        # title or make relevance the only route into an edition.
-        strong = sorted((row for row in primary if relevance.get(row["id"], 0) >= 5),
-                        key=lambda row: (-relevance[row["id"]], *rotation_key(section, row)))
-        for _ in range(min(2, slots)):
-            if not pick(strong):
-                break
-        # One fresh/broad item irrespective of its interest score.
-        if len(selected) < slots:
-            pick(sorted(primary, key=recent_key))
-        # Date-seeded discovery emphasizes unseen publishers and usually avoids
-        # strong matches; it cannot change on a reload of the same day's JSON.
+        def safe(row: dict[str, Any]) -> bool:
+            return not fit.get(row["id"]) or fit[row["id"]].announcement_penalty == 0
+
+        def topical(row: dict[str, Any]) -> float:
+            return relevance.get(row["id"], 0)
+
+        def rooted(row: dict[str, Any]) -> bool:
+            # Explicit people/collective-action language, not a publisher-name
+            # whitelist or an assumption that all political news is grassroots.
+            tokens = set(words(f"{row.get('title') or ''} {row.get('description') or ''}"))
+            return bool(tokens & {"workers", "ouvriers", "ouvrieres", "residents", "habitants", "protesters",
+                                  "manifestants", "syndicats", "unions", "collective", "collectif", "organisons"})
+
         def discovery_key(row: dict[str, Any]) -> tuple:
             seed = f"{edition_id}:{section}:{row['id']}".encode("utf-8")
             lottery = hashlib.sha256(seed).hexdigest()
-            return (relevance.get(row["id"], 0) >= 5,
+            # Culture explores a weakly adjacent interest; politics reserves an
+            # exploratory route for reports with explicit collective actors.
+            score = topical(row)
+            return (not safe(row), section == "politics" and not rooted(row), not 0.5 <= score < 5,
                     {"free": 0, "restricted": 2}.get(row.get("access"), 1),
                     last.get(section, {}).get(row.get("source_id", ""), "0000-00-00"), lottery)
-        if len(selected) < slots:
-            pick(sorted(primary, key=discovery_key))
+
+        if section in ("culture", "literature") and interest_profile:
+            # Three interest-led choices when publisher evidence actually exists;
+            # thinly described works still enter through freshness, form and
+            # verified current issues, not invented thematic matches.
+            relevant = sorted((row for row in primary if topical(row) >= 2.5 and safe(row)),
+                              key=lambda row: (-topical(row), *rotation_key(section, row)))
+            for _ in range(min(3, slots - 1)):
+                if not pick(relevant):
+                    break
+            if len(selected) < slots - 1:
+                pick(sorted(primary, key=lambda row: (not safe(row), *recent_key(row))))
+            if len(selected) < slots:
+                pick(sorted(primary, key=discovery_key))
+        else:
+            # Politics keeps intellectual analysis, current developments and a
+            # locally rooted perspective in tension; no title is categorically
+            # excluded and recent unfeatured sources still rotate fairly.
+            strong = sorted((row for row in primary if topical(row) >= 5 and safe(row)),
+                            key=lambda row: (-topical(row), *rotation_key(section, row)))
+            for _ in range(min(2, slots)):
+                if not pick(strong):
+                    break
+            if len(selected) < slots:
+                pick(sorted(primary, key=lambda row: (not safe(row), *recent_key(row))))
+            if len(selected) < slots:
+                pick(sorted(primary, key=discovery_key))
         # Fill sparse slots through rotated, eligible publications.
-        while len(selected) < slots and pick(sorted(primary, key=lambda row: rotation_key(section, row))):
+        while len(selected) < slots and pick(sorted(primary, key=lambda row: (not safe(row), *rotation_key(section, row)))):
             pass
 
         older_literature: list[dict[str, Any]] = []
@@ -915,8 +945,12 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
             if not options:
                 break
             options.sort(key=lambda row: (counts.get(row.get("source_id"), 0),
+                                          not safe(row),
                                           0 if section == "literature" and form(row) and form(row) not in forms else 1,
-                                          -relevance.get(row["id"], 0), *recent_key(row)))
+                                          0 if section == "culture" and len(selected) == slots - 1
+                                               and sum(topical(picked) >= 2.5 for picked in selected) >= 3
+                                               and 0.5 <= topical(row) < 2.5 else 1,
+                                          -topical(row), *recent_key(row)))
             selected.append(options[0])
 
         selected_ids = [item["id"] for item in selected]
@@ -945,7 +979,7 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
         "reserves_by_section": reserves_by_section,
         "selected_ids": selected_flat,
         "reserve_ids": reserve_flat,
-        "selection_version": "section-day-v2",
+        "selection_version": "section-day-v3",
         "missing_sections": [section for section in sections if not selected_by_section[section]],
         "status": "generated" if selected_flat else "not_generated",
     }

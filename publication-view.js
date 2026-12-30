@@ -57,23 +57,22 @@
   }
   function columns(host, sections, bySection, passive, { weekly = false } = {}) {
     const fragment = document.createDocumentFragment();
-    const nav = node("nav", "reading-category-nav");
-    nav.setAttribute("aria-label", "Browse reading categories");
-    const previous = node("button", "reading-category-button", "←");
-    const next = node("button", "reading-category-button", "→");
-    previous.type = next.type = "button";
-    const position = node("span", "reading-category-position");
-    position.setAttribute("role", "status");
-    position.setAttribute("aria-live", "polite");
-    nav.append(previous, position, next);
-    fragment.append(nav);
+    const announcement = node("span", "reading-category-announcement");
+    announcement.setAttribute("role", "status");
+    announcement.setAttribute("aria-live", "polite");
+    fragment.append(announcement);
     for (const name of sections) {
       const col = node("section", "reading-column");
-      const heading = node(weekly ? "h3" : "h2", "", name[0].toUpperCase() + name.slice(1));
-      heading.id = `reading-${name}`;
+      const heading = node(weekly ? "h3" : "h2");
+      const switcher = node("button", "reading-category-heading");
+      switcher.type = "button";
+      const label = node("span", "", name[0].toUpperCase() + name.slice(1));
+      label.id = `reading-${name}`;
+      switcher.append(label);
+      heading.append(switcher);
       col.id = `reading-panel-${name}`;
       col.dataset.section = name;
-      col.setAttribute("aria-labelledby", heading.id);
+      col.setAttribute("aria-labelledby", label.id);
       col.append(heading);
       const list = node("ul", "reading-items");
       for (const item of bySection[name] || []) {
@@ -86,21 +85,30 @@
     host.replaceChildren(fragment);
     const mobile = window.matchMedia("(max-width: 760px)");
     const panels = [...host.querySelectorAll(".reading-column")];
+    const switches = panels.map((panel) => panel.querySelector(".reading-category-heading"));
     let active = 0;
     function update() {
       const compact = mobile.matches;
-      nav.hidden = !compact;
-      panels.forEach((panel, index) => { panel.hidden = compact && index !== active; });
-      const before = (active + sections.length - 1) % sections.length;
-      const after = (active + 1) % sections.length;
-      previous.setAttribute("aria-label", `Previous category: ${sections[before]}`);
-      next.setAttribute("aria-label", `Next category: ${sections[after]}`);
-      previous.setAttribute("aria-controls", panels[before].id);
-      next.setAttribute("aria-controls", panels[after].id);
-      position.textContent = `${sections[active]} · ${active + 1} of ${sections.length}`;
+      panels.forEach((panel, index) => {
+        panel.hidden = compact && index !== active;
+        const switcher = switches[index];
+        switcher.disabled = !compact || index !== active;
+        if (compact) {
+          switcher.setAttribute("aria-label", `${sections[index]} — show ${sections[(index + 1) % sections.length]}`);
+          switcher.setAttribute("aria-controls", panels[(index + 1) % sections.length].id);
+        } else {
+          switcher.removeAttribute("aria-label");
+          switcher.removeAttribute("aria-controls");
+        }
+      });
     }
-    previous.addEventListener("click", () => { active = (active + sections.length - 1) % sections.length; update(); });
-    next.addEventListener("click", () => { active = (active + 1) % sections.length; update(); });
+    switches.forEach((switcher, index) => switcher.addEventListener("click", () => {
+      if (!mobile.matches || index !== active) return;
+      active = (active + 1) % sections.length;
+      update();
+      switches[active].focus({ preventScroll: true });
+      announcement.textContent = `${sections[active]} · ${active + 1} of ${sections.length}`;
+    }));
     mobile.addEventListener("change", update);
     update();
     passive.repaint();

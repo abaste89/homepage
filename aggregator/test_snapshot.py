@@ -126,7 +126,7 @@ class SnapshotTests(unittest.TestCase):
         historic = json.loads((self.seed / "legacy-weekly" / f"{saved['edition_id']}.json").read_text(encoding="utf-8"))
         current = json.loads((self.seed / "latest-edition.json").read_text(encoding="utf-8"))
         self.assertEqual(historic, saved)
-        self.assertEqual(current["selection_version"], "section-day-v2")
+        self.assertEqual(current["selection_version"], "section-day-v3")
         self.assertTrue(set(historic["selected_ids"]).isdisjoint(current["selected_ids"]))
         self.assertEqual(validate_snapshot(self.seed, self.config)["items"], 1)
 

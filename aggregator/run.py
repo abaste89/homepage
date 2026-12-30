@@ -93,7 +93,7 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
             issue_enriched = True
     if issue_enriched:
         _atomic_json(items_path, items_doc)
-    if (not edition or edition.get("selection_version") != "section-day-v2"
+    if (not edition or edition.get("selection_version") != "section-day-v3"
             or edition.get("source_scope_signature") != scope_signature
             or edition.get("interest_profile_signature") != profile_signature
             or not references_current(edition, by_id, issues)):
