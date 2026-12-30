@@ -1,7 +1,99 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T06:16:42Z",
+  "generated_at": "2026-12-30T12:34:32Z",
   "items": [
+    {
+      "id": "d47151ea8c1c2b670cd7",
+      "source_id": "novara",
+      "source": "Novara Media",
+      "title": "Meta’s AI Chief Said Humans Are ‘R***rds’ and Tech Will Replace Us",
+      "url": "https://novaramedia.com/2026/12/30/metas-ai-chief-said-humans-are-rrds-and-tech-will-replace-us/",
+      "author": "Clare Hymer",
+      "published_at": "2026-12-30T11:39:22Z",
+      "first_seen_at": "2026-12-30T12:34:32Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Articles",
+        "News",
+        "AI",
+        "facebook",
+        "meta",
+        "tech"
+      ],
+      "access": "unknown",
+      "description": "Meta’s chief AI officer said that humans are “r***rds” and that AI will replace human workers and potentially damage society, according to a leaked recording obtained by the New York Times. Alexandr Wang, who was addressing start-up founders at a private retreat in the summer, said: “We’re such r***rds. Humans are so stupid. AI is […]"
+    },
+    {
+      "id": "418d890b99c9a779c2e2",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "The Tanned Ghouls of Miami",
+      "url": "https://tribunemag.co.uk/2026/12/the-tanned-ghouls-of-miami",
+      "author": "Vijay Prashad",
+      "published_at": "2026-12-30T09:41:53Z",
+      "first_seen_at": "2026-12-30T12:34:32Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown",
+      "description": "Trump wants to turn Cuba into a real estate opportunity. The Revolution is ready to fight back."
+    },
+    {
+      "id": "59ef23c4b8c04570b136",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Burnham’s Not So Grand Plan",
+      "url": "https://tribunemag.co.uk/2026/12/burnhams-not-so-grand-plan",
+      "author": "Paul Holden",
+      "published_at": "2026-12-30T09:35:12Z",
+      "first_seen_at": "2026-12-30T12:34:32Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown",
+      "description": "The Prime Minister’s vision for the next decade was billed as radical. In fact, its conservatism will push Britain into an even deeper crisis."
+    },
+    {
+      "id": "542643dade2616e30397",
+      "source_id": "mia",
+      "source": "Marseille Infos Autonomes",
+      "title": "Ephéméride des luttes : 30 décembre",
+      "url": "https://mars-infos.org/ephemeride-des-luttes-30-decembre-4640",
+      "author": null,
+      "published_at": "2026-12-30T05:30:00Z",
+      "first_seen_at": "2026-12-30T12:34:32Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown",
+      "description": "L'éphéméride des luttes du 30 décembre ne \"sort pas de prison à genoux, mais en volant\". Aujourd'hui, un hélicoptère sert à retrouver la liberté, un autre brûle contre l'exploitation des terres."
+    },
+    {
+      "id": "761dafa0ca371c5b4d04",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "Liban : l’affaire Dahr al-Baydar ou la nature compradore de l’État",
+      "url": "https://www.contretemps.eu/liban-hezbollah-etat-compradore/",
+      "author": "Sara Laskaa",
+      "published_at": "2026-12-30T05:00:00Z",
+      "first_seen_at": "2026-12-30T12:34:32Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Conjoncture",
+        "Une principale",
+        "anticolonialisme",
+        "bourgeoisie",
+        "colonialisme",
+        "Hezbollah",
+        "Israël",
+        "Liban",
+        "monde arabe",
+        "résistance libanaise"
+      ],
+      "access": "unknown"
+    },
     {
       "id": "ad970e3ba58acdb3fb8b",
       "source_id": "artforum",
@@ -59,6 +151,8 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "28d69ce54db5e8fff0b8",
       "source_id": "novara",
       "source": "Novara Media",
@@ -66,9 +160,7 @@
       "url": "https://novaramedia.com/2026/12/29/israeli-reserve-officer-tells-trainees-to-shoot-palestinians-as-young-as-four/",
       "author": "Simon Childs",
       "published_at": "2026-12-29T16:50:58Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Articles",
         "News",
@@ -77,7 +169,8 @@
         "israel",
         "palestine"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "An Israeli reserve military officer has been captured on video urging students to shoot children as young as four years old and view them as “human monsters”. Secret recorded footage captured by Kan 11, an Israeli public broadcaster, and aired on 23 December, shows reserve Lieutenant Colonel Udi Ben Hamo addressing a group of attendees. […]"
     },
     {
       "id": "8e9d478aad5deae2b77c",
@@ -115,6 +208,8 @@
       "metadata_checked": "2026-12-30T06:16:42Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "356cd02d0b977103deb7",
       "source_id": "novara",
       "source": "Novara Media",
@@ -122,9 +217,7 @@
       "url": "https://novaramedia.com/2026/12/29/us-pressured-cuba-to-give-up-control-of-industries-for-sanctions-relief/",
       "author": "Simon Childs",
       "published_at": "2026-12-29T14:38:05Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Articles",
         "News",
@@ -132,7 +225,8 @@
         "donald trump",
         "United States"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "American officials held secret talks with Cuban counterparts to push Cuba to surrender control of state-owned industries in return for relief on US-led sanctions. According to a USA Today investigation published on 14 December – two weeks before illegal US strikes on Cuba – earlier this year US and Cuban officials had been in talks […]"
     },
     {
       "id": "0eaaf510e2d5927bb295",
@@ -149,6 +243,8 @@
       "metadata_checked": "2026-12-30T06:16:42Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "747fbfa5462ec6184ab8",
       "source_id": "baffler",
       "source": "The Baffler",
@@ -156,9 +252,7 @@
       "url": "https://thebaffler.com/latest/dirty-work-milder",
       "author": "Stephen Milder",
       "published_at": "2026-12-29T12:59:00Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Politics",
         "climate change",
@@ -172,6 +266,8 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "741b8ff4aa67bd5fe73c",
       "source_id": "lundimatin",
       "source": "lundimatin",
@@ -179,13 +275,14 @@
       "url": "https://lundi.am/Reportage-Cuba-annee-zero-7989",
       "author": "dev",
       "published_at": "2026-12-29T11:46:12Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "« Un moment post-apocalyptique où l'apocalypse n'a jamais vraiment eu lieu » - 21 décembre / Avec une grosse photo en haut , Paul Martel"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "ea52875f64a49c9aad0a",
       "source_id": "novara",
       "source": "Novara Media",
@@ -193,9 +290,7 @@
       "url": "https://novaramedia.com/2026/12/29/thousands-protest-worldwide-against-illegal-us-attack-on-cuba/",
       "author": "Simon Childs",
       "published_at": "2026-12-29T11:21:53Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Articles",
         "News",
@@ -204,9 +299,12 @@
         "protest",
         "United States"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Jean-Luc Mélenchon headed up a protest in Paris as demonstrators gathered across the world to condemn illegal US strikes on Cuba. Mélenchon, the leader of French leftwing party, La France Insoumise, told protesters in Paris: “If I had the means, I would ask the French Navy to take up position in the waters around the […]"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "f16acf02af102dcbb1b4",
       "source_id": "novara",
       "source": "Novara Media",
@@ -214,9 +312,7 @@
       "url": "https://novaramedia.com/2026/12/29/gaza-records-more-than-6500-miscarriages-in-nine-months/",
       "author": "Ben Smoke",
       "published_at": "2026-12-29T10:18:17Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Articles",
         "News",
@@ -224,9 +320,12 @@
         "genocide",
         "israel"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The United Nations Population Fund (UNFPA) has warned that 10,000 pregnant women in Gaza are at high risk this winter as Gazan health officials reveal miscarriages in the region have tripled from the same period in 2025. More than 6,500 miscarriages were recorded in Gaza between January and September 2026, according to Maher Shamiya, the […]"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "b67e36922caf1a1a2549",
       "source_id": "tribune",
       "source": "Tribune",
@@ -234,27 +333,29 @@
       "url": "https://tribunemag.co.uk/2026/12/china-the-challenger",
       "author": "Benjamin Bürbaumer",
       "published_at": "2026-12-29T09:46:09Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Deep changes in the structure of world capitalism are driving Great Power rivalry."
     },
     {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "b0677b76da08b63e2707",
       "source_id": "mia",
       "source": "Marseille Infos Autonomes",
       "title": "Ephéméride des luttes : 29 décembre",
       "url": "https://mars-infos.org/ephemeride-des-luttes-29-decembre-4639",
-      "author": null,
       "published_at": "2026-12-29T05:30:00Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "L'éphéméride des luttes du 29 décembre enterre son coeur à Wounded Knee, pour se battre ensuite contre la destruction de la Terre par les profits et le libéralisme."
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "2a51c18c27a5858ad709",
       "source_id": "contretemps",
       "source": "Contretemps",
@@ -262,9 +363,7 @@
       "url": "https://www.contretemps.eu/critique-capitalisme-racial-theorie-unifiee-capitalisme-oppression-raciale-post/",
       "author": "Charles Post",
       "published_at": "2026-12-29T05:00:00Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Théorie",
         "antiracisme",
@@ -277,6 +376,8 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "0b282b614fc34c21f293",
       "source_id": "contretemps",
       "source": "Contretemps",
@@ -284,13 +385,11 @@
       "url": "https://www.contretemps.eu/longue-duree-capitalisme-racialise-reponse-virdee-post/",
       "author": "Satnam Virdee",
       "published_at": "2026-12-29T05:00:00Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Stratégie",
         "Théorie",
-        "Une principale",
+        "Une secondaire gauche",
         "antiracisme",
         "capitalisme",
         "capitalisme racial",
@@ -302,6 +401,8 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "f09bea599a1d9009516b",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -309,13 +410,13 @@
       "url": "https://www.democracynow.org/2026/12/29/headlines/speaker_designate_jeffries_says_new_congress_will_vote_immediately_on_cuba_war_powers_resolution",
       "author": "Democracy Now!",
       "published_at": "2026-12-29T00:00:00Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-29T19:55:47Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "cda0c97c532e31f7a5c9",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -323,13 +424,13 @@
       "url": "https://www.democracynow.org/2026/12/29/headlines/israeli_authorities_jail_palestinian_american_us_citizen_hatem_mohtaseb_without_charge",
       "author": "Democracy Now!",
       "published_at": "2026-12-29T00:00:00Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-29T19:55:47Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "c5a69ae0eefb4370ff28",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -337,13 +438,13 @@
       "url": "https://www.democracynow.org/2026/12/29/headlines/un_security_council_to_hold_emergency_talks_on_cuba_amid_growing_condemnation_of_us_attacks",
       "author": "Democracy Now!",
       "published_at": "2026-12-29T00:00:00Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-29T19:55:47Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "b5ebc41fdafa02047035",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -351,13 +452,13 @@
       "url": "https://www.democracynow.org/2026/12/29/headlines/us_says_it_sank_iranian_mine_laying_drone_as_more_ships_are_struck_near_strait_of_hormuz",
       "author": "Democracy Now!",
       "published_at": "2026-12-29T00:00:00Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-29T19:55:47Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "996012e071a1df18856c",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -365,13 +466,13 @@
       "url": "https://www.democracynow.org/2026/12/29/headlines/cuba_suspends_diplomatic_relations_with_us_following_trumps_strikes_on_havana",
       "author": "Democracy Now!",
       "published_at": "2026-12-29T00:00:00Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-29T19:55:47Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "8462a710c5bbd24621d6",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -379,13 +480,13 @@
       "url": "https://www.democracynow.org/2026/12/29/headlines/more_civilians_die_as_saudi_backed_forces_clash_with_ansar_allah_in_yemen",
       "author": "Democracy Now!",
       "published_at": "2026-12-29T00:00:00Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-29T19:55:47Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "7dce75a29270c037e364",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -393,13 +494,13 @@
       "url": "https://www.democracynow.org/2026/12/29/headlines/protesters_take_to_the_streets_in_cities_worldwide_in_solidarity_with_cuba_after_us_attacks",
       "author": "Democracy Now!",
       "published_at": "2026-12-29T00:00:00Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-29T19:55:47Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "7cc516de65132d4984e9",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -407,13 +508,13 @@
       "url": "https://www.democracynow.org/2026/12/29/headlines/russia_launches_more_deadly_strikes_on_ukraine_as_putin_acknowledges_missile_strayed_over_finland",
       "author": "Democracy Now!",
       "published_at": "2026-12-29T00:00:00Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-29T19:55:47Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "6a114e734b3953b692b9",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -421,13 +522,13 @@
       "url": "https://www.democracynow.org/2026/12/29/headlines/israeli_forces_kill_10_year_old_palestinian_girl_as_gaza_death_toll_passes_75_000",
       "author": "Democracy Now!",
       "published_at": "2026-12-29T00:00:00Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-29T19:55:47Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "3ee716366425a37516f2",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -435,9 +536,7 @@
       "url": "https://www.democracynow.org/2026/12/29/headlines/ebola_deaths_top_7_000_in_drc_as_conflict_slows_efforts_to_contain_outbreak",
       "author": "Democracy Now!",
       "published_at": "2026-12-29T00:00:00Z",
-      "first_seen_at": "2026-12-29T19:55:47Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-29T19:55:47Z"
     },
@@ -507,7 +606,8 @@
       "published_at": "2026-12-28T18:13:51Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "« Nous revendiquons l'incendie du siège d'Étienne Lacroix au sud de Toulouse, principal fournisseur des grenades lacrymogènes, assourdissantes et de LBD de la police française » - 21 décembre / Mouvement , Avec une grosse photo en haut , 4"
     },
     {
       "kind": null,
@@ -521,7 +621,8 @@
       "published_at": "2026-12-28T17:28:23Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Campagne annuelle de dons 100 exemplaires offerts du prochain lundimatin papier - 21 décembre / Avec une grosse photo en haut , 4"
     },
     {
       "kind": null,
@@ -541,7 +642,8 @@
         "cuba",
         "health"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Cuban authorities have granted definitive registration to NeuralCIM, a homegrown treatment for mild-to-moderate Alzheimer’s disease. NeuralCIM was developed by researchers at Havana’s Centre of Molecular Immunology (CIM), with the approval following a trial of 170 patients over 48 weeks. Patients given the drug saw their cognition scores improve, whilst those provided with a placebo declined. […]"
     },
     {
       "kind": null,
@@ -595,7 +697,8 @@
       "publisher_categories": [
         "On a vu, lu, joué"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Après avoir raconté l'ascension de Paul Atréides et sa conquête du pouvoir, Denis Villeneuve s'intéresse désormais aux conséquences de sa victoire : que se passe-t-il après la révolution ? Alors que je n’avais été que modérément emballé par les deux premiers volets, Dune : Troisième partie m’a réjoui tant par la qualité de son spectacle, qui se débarrasse en grande partie de certaines de ses lourdeurs précédentes, que par son récit beaucoup moins classique et plus affiné politiquement."
     },
     {
       "kind": null,
@@ -635,7 +738,8 @@
         "serbia",
         "student movement"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Serbia’s student movement has claimed victory in the country’s presidential elections, with preliminary results from 27 December’s ballot showing that Student List-backed Radomir Saičić won over 80% of the vote. Saičić will succeed long-time nationalist leader Aleksandar Vučić as president after the latter quit the role to stand in October’s parliamentary elections seeking a return […]"
     },
     {
       "kind": null,
@@ -656,7 +760,8 @@
         "North America",
         "War & Peace"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "American bombings are hurting working class Cubans purely to benefit Washington elites The post We’re no fans of the Cuban regime, but this… appeared first on Freedom Press ."
     },
     {
       "author": null,
@@ -691,7 +796,8 @@
         "international law",
         "United States"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The US has launched an unprovoked and illegal attack on Cuba with an airstrike targeting the Port of Havana. In a statement posted on his Truth Social site, US president Donald Trump confirmed the attack, writing: “At my direction, the United States Military and the United States Southern Command have launched a precision strike against […]"
     },
     {
       "kind": null,
@@ -703,7 +809,7 @@
       "url": "https://thequietus.com/interviews/juan-atkins-interview/",
       "author": "John Doran",
       "published_at": "2026-12-28T09:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "A Quietus Interview"
       ],
@@ -745,7 +851,8 @@
         "Russian Revolution",
         "War & Peace"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The remains of Yury Kravets, missing in action since 2024, were recently returned by Russia The post Prominent Makhno scholar confirmed dead in Ukraine appeared first on Freedom Press ."
     },
     {
       "author": null,
@@ -759,7 +866,8 @@
       "published_at": "2026-12-28T05:30:00Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "L'éphéméride des luttes du 28 décembre crée des situations partout et cherche sa réalisation dans la dérive continue. Des situations qui parfois sont chargées de poudre noire, bien sûr."
     },
     {
       "kind": null,
@@ -958,7 +1066,8 @@
       "published_at": "2026-12-27T11:11:14Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Bilan des blessé-es graves du mouvement social démarré à l'automne, réalisé par les contributeurices du site Registre des violences policières."
     },
     {
       "author": null,
@@ -972,7 +1081,8 @@
       "published_at": "2026-12-27T10:54:24Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "En février prochain, cinquante nuances d'extrême-droite et autres néo-nazis ont prévu de se réunir pour commémorer la mort de leur nouveau martyr. Nous refusons qu'un tel week-end se tienne dans notre ville et appelons d'ores et déjà à faire tourner cette date au maximum, de manière à pouvoir massivement converger vers Lyon les 13 et 14 février prochains."
     },
     {
       "kind": null,
@@ -1011,7 +1121,8 @@
         "zack polanski",
         "zohran mamdani"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "2026 has given us plenty to be miserable about, but it’s also been a year in which people refused to take it lying down. Here are just some of the moments that showed the left is far from beaten. January: Zohran Mamdani took office as mayor of New York. In his first year as New […]"
     },
     {
       "kind": null,
@@ -1031,7 +1142,8 @@
         "North America",
         "Political economy"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Interview : Members of anti-fascist record label Knifetwister Records from New York talk about the politics of punk, revolutionary optimism/pessimism, and their mixed feelings about Zohran Mamdani The post “Capitalism has created an untenable model for the music industry” appeared first on Freedom Press ."
     },
     {
       "author": null,
@@ -1045,7 +1157,8 @@
       "published_at": "2026-12-27T05:30:00Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "L'éphéméride des luttes du 27 décembre fait fermer des prisons, passe outre l'illégalité de la grève et est chargée de tension, en rien gênée par les derniers jours de l'année."
     },
     {
       "kind": null,
@@ -1067,7 +1180,8 @@
         "keynésianisme",
         "néolibéralisme"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Dans les pages du Financial Times, Andy Haldane a affirmé que le keynésianisme serait devenu obsolète dans un monde où la dette publique est élevée, celle-ci freinant l’activité. Michael Roberts lui répond en notant que c’est l’endettement privé et la financiarisation de l’économie qui pèsent sur la croissance. L’article Le keynésianisme est-il mort ? est apparu en premier sur Contretemps ."
     },
     {
       "kind": null,
@@ -1132,7 +1246,8 @@
       "published_at": "2026-12-26T05:00:00Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Le 26 décembre de l'éphéméride des luttes sait qu'il faut continuer une grève et la lutte y compris pendant les fêtes ! Pas de répit pour la bourgeoisie et pour les fascistes !"
     },
     {
       "kind": null,
@@ -1167,7 +1282,8 @@
         "Political economy",
         "Technology"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Shutdown of Anna’s Archive and British Library privatisation plans are struggles between intellectual property and freedom of access to knowledge The post Nobody expects the Copyright Mafia! appeared first on Freedom Press ."
     },
     {
       "author": null,
@@ -1181,7 +1297,8 @@
       "published_at": "2026-12-25T05:00:00Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Il y a du rouge dans l'éphéméride des luttes du 25 décembre, mais pas celui des fêtes. C'est celui du sang et des luttes, celui de ce feu qui brûle chez celles et ceux qui se battent pour la liberté."
     },
     {
       "kind": null,
@@ -1197,7 +1314,8 @@
       "publisher_categories": [
         "Updates"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "As we take our year-end publishing break, we invite you to join us in Cape Town for Africa Is a Country’s second Festival of Ideas."
     },
     {
       "author": null,
@@ -1238,7 +1356,8 @@
       "published_at": "2026-12-24T05:00:00Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "L'éphéméride des luttes du 24 décembre n'aime pas trop les prisons et la justice bourgeoise : ça ne colle pas bien avec les fêtes, alors on invente d'autres façons d'en profiter, tout en essayant de passer entre les mailles du filet."
     },
     {
       "kind": null,
@@ -1254,7 +1373,8 @@
       "publisher_categories": [
         "Culture"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "How can African writers take a genuine intellectual interest in the continent as a whole without being made to serve as its ambassadors?"
     },
     {
       "kind": null,
@@ -1352,7 +1472,8 @@
         "reform uk",
         "wales"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "A Reform Senedd member appears to have fired most of his staff and replaced them with AI. Joshua Kim, a Reform MS for the Blaenau Gwent Caerffili Rhymni constituency in south-east Wales, plans to use an AI chatbot to respond to constituents’ concerns and manage his research for Senedd debates and committees, investigative journalist Will […]"
     },
     {
       "kind": null,
@@ -1481,7 +1602,7 @@
       "url": "https://thequietus.com/culture/books/lingua-ignota-shaman/",
       "author": "John Doran",
       "published_at": "2026-12-23T09:03:06Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Books"
       ],
@@ -1533,7 +1654,8 @@
       "published_at": "2026-12-23T05:00:00Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "C'est l'heure des courses dans l'éphéméride des luttes du 23 décembre, mais on n'a pas toujours envie de payer, alors on s'organise différemment."
     },
     {
       "id": "c50cbb12528286727109",
@@ -1725,7 +1847,8 @@
       "published_at": "2026-12-22T19:01:50Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The Toledo Jobs with Justice (JwJ) chapter recently voted to form a strike support committee to level up our ability to aid our area locals. While we’d provided food and funding for some recent strikes, including the Machinists (IAM) and Steelworkers (USW) 2025 Libbey Glass strike and the 2023 United Auto Workers strike at Stellantis, we knew we wanted to do more."
     },
     {
       "kind": null,
@@ -1889,7 +2012,8 @@
       "published_at": "2026-12-22T14:15:58Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Defying the onslaught from billionaires, bosses, and federal agents under the second Trump administration, workers advanced their own agenda in 2026."
     },
     {
       "kind": null,
@@ -1901,7 +2025,7 @@
       "url": "https://thequietus.com/news/c2c-p5f-festivals-unveil-collaboration/",
       "author": "Luke Turner",
       "published_at": "2026-12-22T14:03:59Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "News"
       ],
@@ -1970,7 +2094,8 @@
       "published_at": "2026-12-22T12:00:18Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The legendary anarchist publisher and campaigner was once branded the ‘most dangerous man in Britain’."
     },
     {
       "kind": null,
@@ -1984,7 +2109,8 @@
       "published_at": "2026-12-22T11:45:30Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Tackling Britain’s homelessness crisis starts by addressing its root causes: unaffordable rents, inadequate welfare support, and a shortage of social homes."
     },
     {
       "kind": null,
@@ -2046,7 +2172,8 @@
         "Anti-fascism",
         "North America"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The recent Milwaukee Islamic centre attack was live-streaming a much older far-right desire to ignite a race war The post The mutation of white supremacist terrorism appeared first on Freedom Press ."
     },
     {
       "kind": null,
@@ -2058,7 +2185,7 @@
       "url": "https://thequietus.com/quietus-reviews/folk-music-reviews/new-experimental-folk-music-review-tanz-mein-herz-tresque-milkweed/",
       "author": "Patrick Clarke",
       "published_at": "2026-12-22T07:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Folk"
       ],
@@ -2074,7 +2201,7 @@
       "url": "https://thequietus.com/quietus-reviews/qasu-serpent-of-the-invisible/",
       "author": "Robert Barry",
       "published_at": "2026-12-22T06:07:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Reviews"
       ],
@@ -2150,7 +2277,8 @@
       "published_at": "2026-12-21T21:23:36Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "(Saints Libraires de la Mords-moi-le-nœud) - 21 décembre / Avec une grosse photo en haut , 2 , Positions"
     },
     {
       "first_seen_at": "2026-12-28T18:57:11Z",
@@ -2200,7 +2328,8 @@
       "published_at": "2026-12-21T18:11:51Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Trésor Kazama - 21 décembre / Positions , Avec une grosse photo en haut , 4"
     },
     {
       "kind": null,
@@ -2214,7 +2343,8 @@
       "published_at": "2026-12-21T18:07:15Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Dans l'atelier d'Olivier Passieux avec Arno Bertina - 21 décembre / Avec une grosse photo en haut , Rencontres , 2"
     },
     {
       "author": null,
@@ -2253,7 +2383,7 @@
       "url": "https://thequietus.com/news/an-ting-ian-gallagher-heave-beneath-the-waves-for-underwater/",
       "author": "Luke Turner",
       "published_at": "2026-12-21T17:00:09Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "News"
       ],
@@ -2271,7 +2401,8 @@
       "published_at": "2026-12-21T16:51:50Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "[Bonnes feuilles] - 21 décembre / Avec une grosse photo en haut , Positions , 2"
     },
     {
       "kind": null,
@@ -2285,7 +2416,8 @@
       "published_at": "2026-12-21T16:36:24Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "« Je n'ai pas de dehors. Je suis dans le mécanisme. » - 21 décembre / Avec une grosse photo en haut , Positions , 2"
     },
     {
       "kind": null,
@@ -2317,7 +2449,8 @@
       "published_at": "2026-12-21T16:08:50Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Leïla Chaix - 21 décembre / Avec une grosse photo en haut , Littérature , 2"
     },
     {
       "author": null,
@@ -2345,7 +2478,8 @@
       "published_at": "2026-12-21T15:53:15Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Patchwork et illuminations - 21 décembre / Avec une grosse photo en haut , 2 , Mouvement"
     },
     {
       "kind": null,
@@ -2359,7 +2493,8 @@
       "published_at": "2026-12-21T15:32:45Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The artist Nan Goldin has condemned London’s Southbank Centre for placing a political disclaimer outside of her film documenting the human toll in Gaza."
     },
     {
       "kind": null,
@@ -2375,7 +2510,8 @@
       "publisher_categories": [
         "Culture"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The politics of candombe, an Afro-Uruguayan cultural formation, reveal a country that has long struggled to reconcile its African heritage with its national identity."
     },
     {
       "kind": null,
@@ -2389,7 +2525,8 @@
       "published_at": "2026-12-21T15:15:32Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "A Pennsylvania county has become the first in the U.S. to provide 12 weeks paid parental leave. Union and community organizing were key to getting the legislation over the finish line. Allegheny County, home to Pittsburgh, will require employers with more than 15 employees to provide 12 weeks of leave at full pay following the birth or adoption of a child, or a stillbirth. It applies to both parents."
     },
     {
       "kind": null,
@@ -2435,7 +2572,8 @@
         "On a vu, lu, joué",
         "Travail"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Du fioul dans les artères est un film polono-français réalisé par Pierre Le Gall et sorti ces dernières semaines. Il m’a été conseillé à de multiples reprises après mes articles sur la Gradiva ou les Braves et on me l’a décrit comme une romance homosexuelle réaliste et touchante. La presse est également dithyrambique. Libération trouve que le réalisateur “dépeint avec sensibilité et poésie l’histoire d’amour de deux routiers, mise à l’épreuve par les contraintes du travail” tandis que Le [...]"
     },
     {
       "author": null,
@@ -2477,7 +2615,8 @@
       "published_at": "2026-12-21T14:36:13Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "It’s the busiest time of year for a postal service that’s stretched to its limits. Time to build a new model beyond the grip of profiteers."
     },
     {
       "author": null,
@@ -2519,7 +2658,8 @@
       "published_at": "2026-12-21T13:02:03Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "On the Hunt for Red November."
     },
     {
       "kind": null,
@@ -2531,7 +2671,7 @@
       "url": "https://thequietus.com/news/aphex-twin-biography-selected-ambient-words/",
       "author": "John Doran",
       "published_at": "2026-12-21T11:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "News"
       ],
@@ -2556,7 +2696,8 @@
         "France",
         "Western Europe"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "In an asymmetric conflict where one side is infinitely more powerful, the very act of holding one’s ground constitutes a (small) victory in itself. The post France: A victory for the old world? appeared first on Freedom Press ."
     },
     {
       "kind": null,
@@ -2570,7 +2711,8 @@
       "published_at": "2026-12-21T09:09:48Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Angry members of Elves, Reindeer, and Candy Stripers Local 1224 packed Jingle Bell Square today, rallying against St. Nick’s attempts to introduce artificial intelligence across the North Pole workplace. Writing and illustrating storybooks, for instance, has always been bargaining unit work—typically done by a pair of elves, one at the typewriter and one at the easel."
     },
     {
       "kind": null,
@@ -2582,7 +2724,7 @@
       "url": "https://thequietus.com/tq-charts/tracks-of-the-year/the-quietus-tracks-of-the-year-2026/",
       "author": "Patrick Clarke",
       "published_at": "2026-12-21T09:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Tracks of the Year"
       ],
@@ -2598,7 +2740,7 @@
       "url": "https://thequietus.com/quietus-reviews/kemialliset-ystavat-joskussaaret-review/",
       "author": "Robert Barry",
       "published_at": "2026-12-21T09:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Reviews"
       ],
@@ -2614,7 +2756,7 @@
       "url": "https://thequietus.com/quietus-reviews/kali-malone-burning-song/",
       "author": "Robert Barry",
       "published_at": "2026-12-21T06:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Reviews"
       ],
@@ -2630,7 +2772,7 @@
       "url": "https://thequietus.com/subscriber-area/low-culture-essay/low-culture-essay-melissa-harrison-on-ladybirds-seasons-books/",
       "author": "Luke Turner",
       "published_at": "2026-12-21T05:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Low Culture Essay"
       ],
@@ -2691,7 +2833,8 @@
         "Britain",
         "War & Peace"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "From our 140th anniversary issue, a reflection on anarchism’s tension of Utopianism and plurality The post Contradiction, resilience in an unmoved movement appeared first on Freedom Press ."
     },
     {
       "kind": null,
@@ -2767,7 +2910,7 @@
       "url": "https://thequietus.com/culture/books/from-aberdeen-to-zeal-monachorum-exploring-the-a-z-of-half-man-half-biscuit/",
       "author": "Robert Barry",
       "published_at": "2026-12-19T06:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Books"
       ],
@@ -2792,7 +2935,8 @@
         "technofascisme",
         "technologie"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Deux ans après une histoire de la conquête spatiale cosignée avec Arnaud Saint-Martin, Irénée Régnauld fait paraître, cette fois seul mais toujours aux éditions La fabrique, un essai sur la « sommation technologique » qui prend position dans les débats autour de la réappropriation du pouvoir numérique. Norbert Holcblat en propose ici une lecture. L’article Face à la « sommation technologique », prendre les besoins comme point de départ est apparu en premier sur Contretemps ."
     },
     {
       "author": null,
@@ -2822,7 +2966,8 @@
       "publisher_categories": [
         "Culture"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "In Geoff Browne’s short film ‘Godpower,’ the anxieties of a father trying to provide for his family reveal what happens when public infrastructure becomes a private responsibility."
     },
     {
       "kind": null,
@@ -2836,7 +2981,8 @@
       "published_at": "2026-12-18T18:42:17Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Ken Paff, a leader of Teamsters for a Democratic Union since its founding 50 years ago, passed away of leukemia on Friday, December 11, at the age of 80. He was active until the last days of his life, advising and supporting reform activists in the Teamsters and other unions. Just last month he traveled to Chicago for the TDU convention and Seattle to speak at a TDU fundraiser."
     },
     {
       "kind": null,
@@ -2850,7 +2996,8 @@
       "published_at": "2026-12-18T18:16:21Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Ken Paff, co-founder of Teamsters for a Democratic Union, died December 11. Read more about his life and legacy here . --Editors Sometime in the last couple decades it was my job at a Labor Notes Conference to hand a Troublemakers Award to Ken Paff. I said something like this: “In our movement we don’t believe in the Great Man Theory of History. We know that things change when big numbers of people move to demand it."
     },
     {
       "kind": null,
@@ -2870,7 +3017,8 @@
         "Class struggle",
         "London"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Survey published on International Migrants Day shows 81% experienced harassment, 55% earning below Living Wage The post London’s essential workers report widespread exploitation appeared first on Freedom Press ."
     },
     {
       "author": null,
@@ -3008,7 +3156,8 @@
       "published_at": "2026-12-18T12:46:09Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Ex-military officers now play an influential role in the Labour Party, filling the void left by the working class."
     },
     {
       "kind": null,
@@ -3024,7 +3173,8 @@
       "publisher_categories": [
         "Culture"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "For Black Americans seeking relief from racism at home, Mexico offers a freedom that is not equally available to Afro-Mexicans and other Black migrants."
     },
     {
       "kind": null,
@@ -3075,7 +3225,8 @@
       "publisher_categories": [
         "Économie"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "3 595 milliards d'euros de dette publique. Ce chiffre va continuer à être matraqué pendant toute la campagne présidentielle. Il sert à tout justifier : les coupes dans les retraites et les allocations familiales prévues dans le budget 2027, la hausse des franchises médicales imposée par décret en octobre dernier, et une rafale de 49.3 pour faire passer les textes budgétaires. Mais d'où vient cet endettement, qui l'a creusé, et à qui profite-t-il ? Regardons-y de plus près pour réfléchir."
     },
     {
       "kind": null,
@@ -3094,7 +3245,8 @@
         "Opinion",
         "anarchist theory"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Authors Ruth Kinna and Alex Prichard talk about their book with Jon Bigger and Shane Little The post Constitutionalising Anarchy appeared first on Freedom Press ."
     },
     {
       "kind": null,
@@ -3134,7 +3286,7 @@
       "url": "https://thequietus.com/tq-charts/columns-of-the-year/hyperspecific-the-best-electronic-music-of-2026/",
       "author": "Patrick Clarke",
       "published_at": "2026-12-18T08:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Columns of the Year"
       ],
@@ -3150,7 +3302,7 @@
       "url": "https://thequietus.com/quietus-reviews/on-fillmore-inferno-review/",
       "author": "Robert Barry",
       "published_at": "2026-12-18T06:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Reviews"
       ],
@@ -3257,7 +3409,8 @@
       "published_at": "2026-12-17T16:11:56Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Let’s stop looking for salvation abroad and build a new economic model here at home."
     },
     {
       "kind": null,
@@ -3293,7 +3446,8 @@
       "publisher_categories": [
         "Politics"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Srila Roy’s Dissonant Intimacies argues that the global South is no shared ground. Its postscript, written after a controversial tweet caused backlash, turns the argument on its author."
     },
     {
       "first_seen_at": "2026-12-28T12:08:14Z",
@@ -3333,7 +3487,7 @@
       "url": "https://thequietus.com/quietus-reviews/niknak-azul/",
       "author": "Robert Barry",
       "published_at": "2026-12-17T09:44:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Reviews"
       ],
@@ -3349,7 +3503,7 @@
       "url": "https://thequietus.com/opinion-and-essays/black-sky-thinking/steve-reich-four-organs-review/",
       "author": "John Doran",
       "published_at": "2026-12-17T09:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Black Sky Thinking"
       ],
@@ -3373,7 +3527,8 @@
         "Housing",
         "Western Europe"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "An eye-witness account of the past few days' demonstrations and resistance in Berlin The post Opposing the Rigaer94 eviction appeared first on Freedom Press ."
     },
     {
       "kind": null,
@@ -3429,7 +3584,7 @@
       "url": "https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026/",
       "author": "Patrick Clarke",
       "published_at": "2026-12-17T08:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Columns of the Year"
       ],
@@ -3445,7 +3600,7 @@
       "url": "https://thequietus.com/subscriber-area/organic-intelligence/organic-intelligence-lxiii-bone-chilling-folk-carols-for-christmas/",
       "author": "Luke Turner",
       "published_at": "2026-12-17T07:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Organic Intelligence"
       ],
@@ -3461,7 +3616,7 @@
       "url": "https://thequietus.com/quietus-reviews/mayo-thompson-quiet-days-in-cliche-review/",
       "author": "Robert Barry",
       "published_at": "2026-12-17T06:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Reviews"
       ],
@@ -3545,7 +3700,8 @@
       "published_at": "2026-12-16T16:20:10Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Prime Minister Gadi Eisenkot is eager to rehabilitate Israel’s image abroad. World leaders are only too happy to oblige."
     },
     {
       "kind": null,
@@ -3773,7 +3929,8 @@
       "publisher_categories": [
         "Politics"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "South Africa’s Constitution says that women are free, but the threat of gender-based violence continues to determine where they can go and how they can live."
     },
     {
       "section": "culture",
@@ -3856,7 +4013,8 @@
       "published_at": "2026-12-16T13:00:51Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "A review of Mike Beggs, Ben Burgis, and Bhaskar Sunkara’s The Blueprint: How Socialism Can Work in the Real World."
     },
     {
       "kind": null,
@@ -3870,7 +4028,8 @@
       "published_at": "2026-12-16T12:30:36Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "With nationalist parties in Scotland and Wales prostrating themselves before the EU and NATO, there is no guarantee that breaking up Britain would weaken the imperial order."
     },
     {
       "kind": "roundup",
@@ -3910,7 +4069,8 @@
       "published_at": "2026-12-16T11:34:25Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The left needs to think seriously about how knowledge circulates in the public sphere. It can start by developing a radical policy for the BBC."
     },
     {
       "id": "8a1f31a07eaed26a850b",
@@ -3941,7 +4101,7 @@
       "url": "https://thequietus.com/news/remember-them/gerry-roslie-sonics-obituary/",
       "author": "John Doran",
       "published_at": "2026-12-16T09:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Remember Them…"
       ],
@@ -3959,7 +4119,8 @@
       "published_at": "2026-12-16T08:46:08Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Can military juntas ever be progressive? The life and work of South African revolutionary Ruth First offers the outlines of an answer."
     },
     {
       "kind": null,
@@ -3990,7 +4151,7 @@
       "url": "https://thequietus.com/tq-charts/columns-of-the-year/feedbacker-the-best-rock-music-of-2026/",
       "author": "Patrick Clarke",
       "published_at": "2026-12-16T08:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Columns of the Year"
       ],
@@ -4006,7 +4167,7 @@
       "url": "https://thequietus.com/quietus-reviews/test-dept-brith-gof-gododdin-review/",
       "author": "Robert Barry",
       "published_at": "2026-12-16T06:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Reviews"
       ],
@@ -4040,7 +4201,8 @@
       "publisher_categories": [
         "Politics"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "As anticolonial movements shifted from agitation to preparing for self-government, West African and Caribbean newspapers traded their agility and sharp teeth for professional standards and commercial viability."
     },
     {
       "author": null,
@@ -4070,7 +4232,8 @@
       "publisher_categories": [
         "Politics"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Nearly two decades after the post-election slaughter at Kiambaa, Kenya’s First Lady officiates the resurrection of the American-funded evangelical church in the name of silence and forgetting."
     },
     {
       "author": null,
@@ -4112,7 +4275,8 @@
       "published_at": "2026-12-15T13:02:24Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "A wide range of figures from different radical traditions — politicians, trade unionists, activists, intellectuals — will help to guide the magazine’s editorial direction at this crucial moment."
     },
     {
       "author": null,
@@ -4166,7 +4330,7 @@
       "url": "https://thequietus.com/culture/art/laura-grace-ford-interview/",
       "author": "John Doran",
       "published_at": "2026-12-15T09:46:10Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Art"
       ],
@@ -4182,7 +4346,7 @@
       "url": "https://thequietus.com/tq-charts/columns-of-the-year/new-weird-britain-best-albums-2026-review/",
       "author": "Patrick Clarke",
       "published_at": "2026-12-15T08:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Columns of the Year"
       ],
@@ -4202,7 +4366,8 @@
       "publisher_categories": [
         "On a vu, lu, joué"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Les braves (pour la version française, Coward (ce qui veut dire “lâche”) pour la version originale) est un film franco-belgo-néérlandais réalisé par Lukas Dhont, réalisateur belge flamand. Il se déroule pendant la première guerre mondiale, dans l’armée belge, et met en scène une histoire d’amour entre deux soldats, Pierre et Francis. Le premier est chargé de tâches de logistiques morbides, comme le transport de cadavres, de blessés et d’obus, tandis que le second, en partie réformé, est [...]"
     },
     {
       "kind": null,
@@ -4214,7 +4379,7 @@
       "url": "https://thequietus.com/quietus-reviews/pharaoh-overlord-7-review/",
       "author": "Robert Barry",
       "published_at": "2026-12-15T06:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Reviews"
       ],
@@ -4299,7 +4464,8 @@
       "publisher_categories": [
         "Politics"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "While apartheid’s laws were repealed before most of my generation was born, the apartness survived by changing its form: from statute to price, from racial classification to accent, and from the pass book to the school fee."
     },
     {
       "kind": null,
@@ -4313,7 +4479,8 @@
       "published_at": "2026-12-14T14:46:09Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "At the height of decolonisation, architects from Austria to Indonesia built a world beyond empire."
     },
     {
       "kind": null,
@@ -4352,7 +4519,8 @@
       "publisher_categories": [
         "Politique politicienne"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Maintenant que la qualification de Mélenchon au second tour est une hypothèse crédible, pour des raisons internes (la combativité de la France Insoumise, le cohérence de son discours et sa dynamique militante élaborée avec succès pendant des années) mais aussi externes (la nullité des candidats de la droite et du centre - Glucksmann inclus), beaucoup de gens, comme nous, s’intéressent à ce qu’il se passerait après sa victoire : comment la bourgeoisie réagirait-elle ? Comment la France [...]"
     },
     {
       "kind": null,
@@ -4364,7 +4532,7 @@
       "url": "https://thequietus.com/tq-charts/reissues-etc-of-the-year/the-quietus-reissues-etc-of-the-year-2026-in-association-with-norman-records/",
       "author": "Patrick Clarke",
       "published_at": "2026-12-14T07:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Reissues etc. of the Year"
       ],
@@ -4380,7 +4548,7 @@
       "url": "https://thequietus.com/quietus-reviews/oren-ambarchi-prophetic-perfect-tense-review/",
       "author": "Robert Barry",
       "published_at": "2026-12-14T06:05:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Reviews"
       ],
@@ -4414,7 +4582,8 @@
       "publisher_categories": [
         "International"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Les images font froid dans le dos. Arrêté à Paris en plein restaurant par des policiers en civils, dont certains déguisés en livreurs UberEats à la sinistre manière des agents de l’ICE et des Mista’arvim en Palestine occupée, le chercheur suédois Andreas Malm a été placé en détention administrative sans connaître les motifs de son interpellation, puis rapidement expulsé de France. Il n’interviendra pas à la Sorbonne pour participer à la discussion scientifique autour de sa conception du [...]"
     },
     {
       "kind": null,
@@ -4426,7 +4595,7 @@
       "url": "https://thequietus.com/culture/books/dont-be-afraid-to-destroy-what-youve-made-how-hydra-head-records-remade-metal/",
       "author": "Robert Barry",
       "published_at": "2026-12-12T06:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Books"
       ],
@@ -4446,7 +4615,8 @@
       "publisher_categories": [
         "Politics"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Regeneration should improve living conditions without depriving residents of the opportunities that make a location valuable to them."
     },
     {
       "kind": null,
@@ -4466,7 +4636,8 @@
         "Médias",
         "Politique politicienne"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "À Frustration, malgré des différences éditoriales et politiques évidentes avec Médiapart, nous ne nous sommes jamais acharné contre ce média. Médiapart fait un travail d’investigation indépendante essentiel et nombre de scandales gravissimes des dernières années ne nous seraient jamais parvenus sans lui. Peu de médias indépendants ont cette force de frappe en matière d’enquêtes, un rôle qui était plutôt celui du Canard Enchaîné auparavant. Que Médiapart fasse aussi des enquêtes sur la [...]"
     },
     {
       "section": null,
@@ -4505,7 +4676,8 @@
       "publisher_categories": [
         "Antiracisme"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Il y a un an, Vy écrivait dans nos colonnes sa volonté de ne plus rien laisser passer du racisme qu’elle subissait depuis son enfance. Ce texte avait trouvé un fort écho chez nos lecteurices et beaucoup de réactions. Un an plus tard, Vy a décidé de revenir sur un commentaire qui ironisait sur le temps qu’une telle prise de conscience lui avait pris."
     },
     {
       "kind": null,
@@ -4521,7 +4693,8 @@
       "publisher_categories": [
         "Culture"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Thuthuka Sibisi’s short documentary film Sonder reveals how a hostel in Johannesburg is a complex place of community and homophobia."
     },
     {
       "kind": null,
@@ -4535,7 +4708,8 @@
       "published_at": "2026-12-11T14:46:09Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Westminster’s global power is based on its domination of Scotland, Wales and the North of Ireland. Time to dismantle this imperial state."
     },
     {
       "first_seen_at": "2026-12-28T10:38:28Z",
@@ -4564,7 +4738,7 @@
       "url": "https://thequietus.com/quietus-reviews/tom-mudd-cord-collisions/",
       "author": "Robert Barry",
       "published_at": "2026-12-11T09:30:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Reviews"
       ],
@@ -4580,7 +4754,7 @@
       "url": "https://thequietus.com/tq-charts/columns-of-the-year/best-french-music-experimental-2026-review/",
       "author": "Patrick Clarke",
       "published_at": "2026-12-11T08:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Columns of the Year"
       ],
@@ -4596,7 +4770,7 @@
       "url": "https://thequietus.com/quietus-reviews/bruce-gilbert-london-orbital-review/",
       "author": "Robert Barry",
       "published_at": "2026-12-11T06:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Reviews"
       ],
@@ -4612,7 +4786,7 @@
       "title": "Ebb And Flow",
       "url": "https://www.thewire.co.uk/in-writing/essays/ebb-and-flow",
       "published_at": "2026-12-11T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -4626,7 +4800,7 @@
       "title": "Vital Organs",
       "url": "https://www.thewire.co.uk/in-writing/essays/vital-organs",
       "published_at": "2026-12-11T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -4640,7 +4814,7 @@
       "title": "Genre Rebels",
       "url": "https://www.thewire.co.uk/in-writing/essays/genre-rebels",
       "published_at": "2026-12-11T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -4654,7 +4828,7 @@
       "title": "New Folkways",
       "url": "https://www.thewire.co.uk/in-writing/essays/new-folkways",
       "published_at": "2026-12-11T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -4672,7 +4846,8 @@
       "publisher_categories": [
         "Culture"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The Africa Is a Country staff discuss what its like to be an independent artist in the current media landscape at the Africa Is a Country Festival in June 2025."
     },
     {
       "kind": null,
@@ -4688,7 +4863,8 @@
       "publisher_categories": [
         "Santé & Psycho"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Les enfants c’est mignon. Imaginez une association qui vient en aide aux petites têtes blondes atteintes d’une maladie rare et les dons affluent. Mais il y a « les enfants » et puis « ceux de l’ASE » (Aide Sociale à l’Enfance, anciennement la DDAS). Il y a « enfants » et il y a « les MNA » (Mineurs Non Accompagnés), à jamais suspects de mentir sur leur âge pour profiter « du confort des aides en France ». Vous croyez que non mais si, si. Notre empathie est sélective : classe, race, toutes [...]"
     },
     {
       "kind": null,
@@ -4727,7 +4903,8 @@
       "publisher_categories": [
         "Politics"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Sexual harassment is a daily threat to millions of girls and women across the continent. The data also show how little faith many people have in the official response."
     },
     {
       "section": null,
@@ -4762,7 +4939,8 @@
       "published_at": "2026-12-10T12:46:09Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "In the rubble of the bombing, there are signs of a future beyond domination."
     },
     {
       "section": null,
@@ -4796,7 +4974,7 @@
       "url": "https://thequietus.com/quietus-reviews/live-reviews/deep-time-review/",
       "author": "John Doran",
       "published_at": "2026-12-10T10:06:51Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [
         "Live Reviews"
       ],
@@ -4812,7 +4990,7 @@
       "url": "https://thequietus.com/tq-charts/columns-of-the-year/best-punk-hardcore-music-2026-review/",
       "author": "Patrick Clarke",
       "published_at": "2026-12-10T10:00:17Z",
-      "section": "culture",
+      "section": "music",
       "access": "unknown"
     },
     {
@@ -4825,7 +5003,7 @@
       "title": "Physical Resonance",
       "url": "https://www.thewire.co.uk/in-writing/essays/physical-resonance",
       "published_at": "2026-12-10T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -4859,7 +5037,8 @@
       "publisher_categories": [
         "Santé & Psycho"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Combien de collectifs, syndicats ou associations a-t-on vu péricliter ou fonctionner pendant des années avec une ambiance déplorable et répulsive autour de nous ? L’engagement politique ou associatif est même souvent associé, chez beaucoup de personnes, à cela : un lieu où les joutes verbales, les procès d’intention et les critiques personnelles vont venir pourrir les tentatives de changer la société. Beaucoup sortent de ces conflits lessivés, dégoûtés, et si l’on parle beaucoup des gens [...]"
     },
     {
       "author": null,
@@ -4888,7 +5067,8 @@
       "publisher_categories": [
         "Ancestors"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "From NUSAS to gay liberation to Palestine, Sheila Barsel refused to rank one oppression above another. What does it mean to inherit a life measured not by productivity, but by the worlds it helped imagine"
     },
     {
       "author": null,
@@ -4915,7 +5095,8 @@
       "published_at": "2026-12-09T13:02:23Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "In the 1980s, the figure of the entrepreneur took on a special glow in America. In 2026, despite much self-mythologizing, its current embodiments are more a source of disgust rather than inspiration."
     },
     {
       "section": null,
@@ -4967,7 +5148,7 @@
       "title": "Automatic Writing",
       "url": "https://www.thewire.co.uk/in-writing/essays/automatic-writing",
       "published_at": "2026-12-09T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -4983,7 +5164,8 @@
       "published_at": "2026-12-08T21:39:34Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Just three days before ballots were to be counted in its first competitive leadership election in more than 40 years, United Food and Commercial Workers Local 8-Golden State quietly amended its annual federal disclosure on Friday, increasing its reported number of agency fee payers from 24 to 12,666—by far the most fee payers of any local union in the country, and more than five times as many as the rest of the UFCW combined."
     },
     {
       "kind": null,
@@ -5000,7 +5182,8 @@
         "International",
         "Économie"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Alors que Vincent Bolloré, le milliardaire d’extrême droite, se rendait tranquillement à son procès pour corruption du président du Togo, un homme aux cheveux grisonnants s’est jeté sur lui pour lui asséner une grosse mandale dans la tronche. Cet homme c’est Michel Bosio et c’est un peu notre Luigi Mangione à nous (en peut être un peu moins bien sculpté…) en ce qu’il nous rappelle que même les gens les plus puissants et terrifiants du monde ont des corps et peuvent être pris pour cible."
     },
     {
       "kind": null,
@@ -5016,7 +5199,8 @@
       "publisher_categories": [
         "Culture"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Hull City FC and Algeria’s Mohamed Bachir Belloumi is uniting communities across distance both physical and social."
     },
     {
       "kind": null,
@@ -5057,7 +5241,8 @@
       "publisher_categories": [
         "Politics"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "As far back as the 1600s, African intellectuals had already articulated the moral case against slavery, and the Vatican had acknowledged its moral repugnance."
     },
     {
       "kind": null,
@@ -5089,7 +5274,7 @@
       "title": "Industrial Stoppage",
       "url": "https://www.thewire.co.uk/in-writing/essays/industrial-stoppage",
       "published_at": "2026-12-08T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -5105,7 +5290,8 @@
       "published_at": "2026-12-07T19:44:54Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Montefiore Hospital in the Bronx laid off a dozen registered nurses, to be replaced by an outsourced A.I. program, according to the New York State Nurses Association. Shortly after returning to work in February after their 41-day strike , these 12 Care Transitions Clinical Coordinators (CTCCs) were told their job workflows were changing. As of early July, they learned their jobs were replaced by a contract with a company called Datavant."
     },
     {
       "author": null,
@@ -5155,7 +5341,8 @@
       "published_at": "2026-12-07T14:18:50Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Named the best British independent film of the year, I See Buildings Fall Like Lightning explores how place and economic circumstances shape our lives."
     },
     {
       "kind": null,
@@ -5169,7 +5356,8 @@
       "published_at": "2026-12-07T10:13:46Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "In Morecambe, Rochdale and London, young people search for dignity and meaning as tomorrow slips away."
     },
     {
       "kind": null,
@@ -5208,7 +5396,7 @@
       "title": "La Monte Young (14 October 1935–4 December 2026)",
       "url": "https://www.thewire.co.uk/in-writing/the-portal/la-monte-young-14-october-1935-4-december-2026",
       "published_at": "2026-12-07T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -5240,7 +5428,8 @@
       "publisher_categories": [
         "Culture"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "At 47, Edna Kiplagat is more than an age-defying athlete. Her career speaks to the people, institutions, and changing opportunities that make athletic longevity possible."
     },
     {
       "kind": null,
@@ -5256,7 +5445,8 @@
       "publisher_categories": [
         "Contre-portraits"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Il y a six mois, personne, ou presque, ne savait qui était David Lisnard. Aujourd'hui, on nous le présente comme un rempart contre Marine Le Pen. Entre-temps, les médias de Vincent Bolloré l'ont fait monter et le patronat le soutient désormais publiquement. Les marchés financiers réagissent également très favorablement à la montée dans les sondages de son parti Nouvelle Energie (on dirait le nom d'une entreprise de pompes à chaleur qui vous démarche au téléphone pendant votre pause [...]"
     },
     {
       "kind": null,
@@ -5298,7 +5488,8 @@
       "publisher_categories": [
         "Politics"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Unlike at Sobukwe’s trial or the Rivonia Trial, Israel’s Ofer Military Court gives the accused no opportunity to speak — there will be no famous speech from the dock."
     },
     {
       "kind": null,
@@ -5312,7 +5503,8 @@
       "published_at": "2026-12-04T10:42:14Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The climate scholar was detained by twelve plainclothes police and remains in custody."
     },
     {
       "kind": null,
@@ -5361,7 +5553,8 @@
       "publisher_categories": [
         "Culture"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The ties between Africa and Australia run deeper, are more complex and reach further back in time than standard historical accounts usually admit."
     },
     {
       "first_seen_at": "2026-12-28T12:08:14Z",
@@ -5463,7 +5656,8 @@
       "publisher_categories": [
         "International"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Vue depuis la France, la victoire d’une coalition droite-extrême-droite en Espagne dimanche dernier est difficile à avaler : non seulement le pays était un exemple de politique sociale-démocrate apparemment un peu ambitieuse, non seulement il est souvent présenté comme l’un des plus progressistes d’Europe, pour les réfugiés, les femmes et les minorités de genre, mais en plus le pays a connu les affres d’un régime autoritaire d’extrême-droite il n’y a pas si longtemps. Pourtant, comme nous [...]"
     },
     {
       "kind": null,
@@ -5491,7 +5685,8 @@
       "published_at": "2026-12-02T13:01:03Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "With geopolitical chaos leaving the promise of liberal democracy in tatters, the “civilizationalists” think history is back. But their motive-less version of history presents nothing to hope for."
     },
     {
       "kind": null,
@@ -5647,7 +5842,7 @@
       "url": "https://thebaffler.com/latest/is-this-it-price",
       "author": "Tony Price",
       "published_at": "2026-12-01T16:19:14Z",
-      "section": "culture",
+      "section": "music",
       "kind": "criticism",
       "publisher_categories": [
         "Culture Trust",
@@ -5796,7 +5991,8 @@
         "Écologie",
         "Éducation"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "« Un de mes plus grands rêves, c’est d’avoir des enfants. Mais je regarde autour de moi et je me demande si c’est vraiment une bonne idée. » Il y a quelques semaines, un compte Instagram relativement suivi publiait un post relativement partagé au ton relativement moralisateur : de petites planches de BD expliquaient, après les incendies monstres de l’été, que l’auteur participait lui-même à la destruction de la planète avec ses petits achats, si bien qu’à l’avenir, il n’y aurait plus [...]"
     },
     {
       "kind": null,
@@ -5813,7 +6009,8 @@
         "International",
         "Politique politicienne"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Les élections de mi-mandat ne laissent guère de place au doute. Le trumpisme est mort et enterré. La claque électorale infligée par le Parti démocrate, porté par son aile gauche, redessine les cartes de la politique américaine, au sens propre comme au figuré. Elle affirme le dégoût des Américains pour le trumpisme, cette politique autoritaire et raciste, corrompue jusqu’à la moelle, grotesque et entièrement orientée vers l’enrichissement d’une clique de milliardaires fascisants. En [...]"
     },
     {
       "author": null,
@@ -5905,7 +6102,8 @@
       "publisher_categories": [
         "Édito"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "L’éducation nationale, les films, les livres, les histoires des arrières grand-parents sous l’occupation nous ont mal préparé à vivre dans un régime autoritaire. Nous en avons une image spectaculaire, sépia et militaire. Or, la France de novembre 2026 n’est pas gouvernée par l’armée mais par une classe politique autrefois présentée comme le “barrage contre le fascisme”, son parlement continue de fonctionner (à vide), des droits fondamentaux existent encore - sur le principe mais pas dans [...]"
     },
     {
       "author": null,
@@ -5930,7 +6128,7 @@
       "title": "“A weathered and productive artist refining his craft”: Mike Ladd reviewed",
       "url": "https://www.thewire.co.uk/in-writing/essays/a-weathered-and-productive-artist-refining-his-craft-mike-ladd-reviewed",
       "published_at": "2026-11-26T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -5946,7 +6144,8 @@
       "published_at": "2026-11-25T14:03:33Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Can a country as atomized and dysfunctional as twenty-first century Britain actually create a national, publicly-owned railway network?"
     },
     {
       "first_seen_at": "2026-12-28T10:38:28Z",
@@ -5980,7 +6179,8 @@
         "International",
         "On a vu, lu, joué"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "À Frustration, nous voyons plutôt d’un bon œil quand le cinéma tente de s’emparer du moment présent : mais encore faut-il avoir quelque chose d’intéressant à en dire. Par son point de départ - une crise dans laquelle la Russie menace de frapper nucléairement l’Ukraine après une tentative d'assassinat contre son dirigeant et où le président français doit prendre une décision rapidement - Jupiter d’Alexandre Smia et coscénarisé par Thomas Finkielkraut (fils d’Alain), sorti en salle ce 18 [...]"
     },
     {
       "author": null,
@@ -5992,7 +6192,7 @@
       "title": "“There was this idea in the 1800s of carillons being Romantic glitch machines”: Cory Arcangel",
       "url": "https://www.thewire.co.uk/in-writing/interviews/Cory-arcangel-interview-glitch-machines",
       "published_at": "2026-11-25T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -6034,7 +6234,8 @@
         "International",
         "Travail"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Routes coupées, trains arrêtés, zones industrielles et universités désertes, nombreux commerces fermés… Ainsi s'est réveillée la Catalogne et d'autres territoires espagnols le 11 novembre dernier, lorsque les syndicats du travail et du logement ont convoqué une grève générale pour le droit au logement, la hausse des salaires et contre le renchérissement de la vie. Cela a été la première grève générale convoquée par les syndicats majoritaires –Comisiones Obreras (CCOO) et Unión General de [...]"
     },
     {
       "kind": null,
@@ -6092,7 +6293,8 @@
       "publisher_categories": [
         "Vos frustrations"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Je suis mon propre cas d’étude. Pas par égocentrisme, mais bien au contraire parce que je suis un exemple dramatiquement ordinaire de travailleuse pauvre au 21e siècle. Mère de la Gen Z, sœur de la génération Y, j’ai la petite cinquantaine. J’ai connu l’insertion au rabais sur un marché du travail déjà en crise il y a 30 ans. J’ai connu le chômage, les organisations du travail pathogènes, le management toxique, le travail qui fait mal, celui qui rend dingue, le fossé abyssal entre ce [...]"
     },
     {
       "author": null,
@@ -6207,7 +6409,8 @@
       "published_at": "2026-11-18T14:03:08Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The pitfalls of black nationalism, from Marcus Garvey to Public Enemy"
     },
     {
       "kind": null,
@@ -6294,7 +6497,7 @@
       "title": "Mark Korven: Borderline Sonics and Dimensional Demarcation",
       "url": "https://www.thewire.co.uk/in-writing/columns/mark-korven-borderline-sonics-and-dimensional-demarcation",
       "published_at": "2026-11-16T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -6430,7 +6633,8 @@
       "published_at": "2026-11-11T14:03:48Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "How China’s rise ended Wandel durch Handel and plunged Germany into crisis."
     },
     {
       "kind": null,
@@ -6757,7 +6961,8 @@
       "published_at": "2026-11-03T14:03:07Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The division of the working class defines the boundaries of our political era. How can socialists overcome the deepening fractures?"
     },
     {
       "kind": null,
@@ -6892,7 +7097,7 @@
       "title": "Juan Atkins (12 September 1962–31 October 2026)",
       "url": "https://www.thewire.co.uk/in-writing/the-portal/juan-atkins-12-september-1962-31-october-2026",
       "published_at": "2026-11-02T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -7107,7 +7312,8 @@
       "published_at": "2026-10-28T13:03:33Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "“Affordability” can win elections for now, but economic appeals alone won’t rebuild working-class politics."
     },
     {
       "author": null,
@@ -7197,7 +7403,7 @@
       "url": "https://thebaffler.com/latest/an-almost-classical-mode-ng",
       "author": "Kevin Ng",
       "published_at": "2026-10-26T11:59:00Z",
-      "section": "culture",
+      "section": "music",
       "kind": "criticism",
       "publisher_categories": [
         "Culture Trust",
@@ -7359,7 +7565,8 @@
       "published_at": "2026-10-21T13:04:06Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Vivek Chibber on the end of US empire, the likelihood of a second Cold War, and the opportunities that imperial decline presents for the American Left"
     },
     {
       "section": null,
@@ -7432,7 +7639,7 @@
       "title": "“A temporary syncing of the timelines”: Faust reviewed",
       "url": "https://www.thewire.co.uk/in-writing/essays/a-temporary-syncing-of-the-timelines-faust-reviewed",
       "published_at": "2026-10-20T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -7559,7 +7766,8 @@
       "published_at": "2026-10-14T13:03:38Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "You can chart the health of Hollywood by how many train movies it’s cranking out."
     },
     {
       "author": null,
@@ -7571,7 +7779,7 @@
       "title": "Ludwig Göransson: Mythic Music and Entropic Production",
       "url": "https://www.thewire.co.uk/in-writing/columns/ludwigg-ransson-mythic-music-and-entropic-production",
       "published_at": "2026-10-14T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -7686,7 +7894,8 @@
       "published_at": "2026-10-07T13:01:03Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Deinstitutionalization failed the severely mentally ill. Today, the prioritization of the everyday suffering of the affluent in mental health discourse further obscures these failures."
     },
     {
       "author": null,
@@ -7711,7 +7920,7 @@
       "title": "Call for submissions: The Wire New Voices",
       "url": "https://www.thewire.co.uk/in-writing/essays/introducing-the-wire-new-voices",
       "published_at": "2026-10-07T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -7836,7 +8045,7 @@
       "title": "“A trip through the other side of enlightenment”: Funkadelic reviewed",
       "url": "https://www.thewire.co.uk/in-writing/essays/a-trip-through-the-other-side-of-enlightenment-funkadelic-reviewed",
       "published_at": "2026-10-01T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -7885,7 +8094,8 @@
       "published_at": "2026-09-30T13:03:57Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Three reasons why the Left still can't break up with the culture war."
     },
     {
       "kind": null,
@@ -7913,7 +8123,8 @@
       "published_at": "2026-09-23T13:01:20Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Woke 1 lives on at Socialism 2026."
     },
     {
       "kind": null,
@@ -8020,7 +8231,7 @@
       "title": "\"Omnivorous exuberance\": Francisco Mela reviewed",
       "url": "https://www.thewire.co.uk/in-writing/essays/omnivorous-exuberance-francisco-mela-reviewed",
       "published_at": "2026-09-17T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -8034,7 +8245,7 @@
       "title": "Surfacing voices: an interview with voice theorist Zeynep Bulut",
       "url": "https://www.thewire.co.uk/in-writing/interviews/surfacing-voices-an-interview-with-voice-theorist-zeynep-bulut",
       "published_at": "2026-09-17T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -8050,7 +8261,8 @@
       "published_at": "2026-09-16T13:03:42Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Sam Gindin on the contemporary crisis of legitimacy, the importance of revitalizing organized labor, and the generation-defining project of organizing Amazon"
     },
     {
       "author": null,
@@ -8062,7 +8274,7 @@
       "title": "Jon Brion: Sad Waltzes, Empathic Embrace and Anxious Fits",
       "url": "https://www.thewire.co.uk/in-writing/columns/jon-brion-sad-waltzes-empathic-embrace-and-anxious-fits",
       "published_at": "2026-09-15T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -8092,7 +8304,8 @@
       "published_at": "2026-09-09T13:02:23Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The railroad industry was—and can still be—a unique site of structural power for workers if they are organized to take advantage of it."
     },
     {
       "section": null,
@@ -8148,7 +8361,7 @@
       "url": "https://www.nplusonemag.com/issue-54/essays/heavens-melodic-strains/",
       "author": "Colin Vanderburg",
       "published_at": "2026-09-01T14:26:24Z",
-      "section": "culture",
+      "section": "music",
       "kind": "essay",
       "publisher_categories": [
         "Essays",
@@ -8350,7 +8563,8 @@
       "published_at": "2026-08-20T13:03:31Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Or at least it should be."
     },
     {
       "kind": null,
@@ -8364,7 +8578,8 @@
       "published_at": "2026-08-12T13:03:37Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "An interview with Chinese technology analyst Dan Wang on the remarkable development of China’s high-speed rail network"
     },
     {
       "section": null,
@@ -8391,7 +8606,8 @@
       "published_at": "2026-08-05T13:03:51Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The 158-year story of the Steelton mill’s rise and eventual fall is a grim object lesson in the fading strength of American industry and the dangers of a deindustrialized economy."
     },
     {
       "author": null,
@@ -8403,7 +8619,7 @@
       "title": "Join The Wire' s Joseph Stannard in Hastings for The Invisible College",
       "url": "https://www.thewire.co.uk/in-writing/essays/join-the-wire-s-joseph-stannard-in-hastings-for-the-invisible-college",
       "published_at": "2026-07-30T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -8419,7 +8635,8 @@
       "published_at": "2026-07-29T13:01:47Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "What New York can and can't teach us about the future of democratic socialism"
     },
     {
       "section": null,
@@ -8445,7 +8662,7 @@
       "title": "Tyler Bates: Priapic Throb and Unmuffled Exhaust",
       "url": "https://www.thewire.co.uk/in-writing/columns/tyler-bates-priapic-throb-and-unmuffled-exhaust",
       "published_at": "2026-06-24T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -8459,7 +8676,7 @@
       "title": "Abdullah Ibrahim (9 October 1934–15 June 2026)",
       "url": "https://www.thewire.co.uk/in-writing/the-portal/abdullah-ibrahim-9-october-1934-15-june-2026",
       "published_at": "2026-06-16T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -8473,7 +8690,7 @@
       "title": "James Blood Ulmer (8 February 1940–3 June 2026)",
       "url": "https://www.thewire.co.uk/in-writing/the-portal/james-blood-ulmer-8-february-1940-3-june-2026",
       "published_at": "2026-06-09T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -8487,7 +8704,7 @@
       "title": "Steve Barrow (29 September 1945–27 May 2026)",
       "url": "https://www.thewire.co.uk/in-writing/essays/steve-barrow-29-september-1945-30-may-2026",
       "published_at": "2026-06-08T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -8501,7 +8718,7 @@
       "title": "Transcript: Cabaret Voltaire’s Stephen Mallinder in conversation with Nicolas Ballet",
       "url": "https://www.thewire.co.uk/in-writing/interviews/transcript-cabaret-voltaire-s-stephen-mallinder-in-conversation-with-nicolas-ballet",
       "published_at": "2026-06-04T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -8531,7 +8748,7 @@
       "title": "Queercore in Britain",
       "url": "https://www.thewire.co.uk/in-writing/essays/queercore",
       "published_at": "2026-05-12T00:00:00Z",
-      "section": "culture",
+      "section": "music",
       "publisher_categories": [],
       "access": "unknown"
     },
@@ -8704,7 +8921,7 @@
       "url": "https://www.nplusonemag.com/issue-53/essays/wish-you-were-her/",
       "author": "Mina Tavakoli",
       "published_at": "2026-05-05T13:19:07Z",
-      "section": "culture",
+      "section": "music",
       "kind": "essay",
       "publisher_categories": [
         "Essays",
