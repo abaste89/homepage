@@ -690,8 +690,20 @@ def monday_start(now: dt.datetime) -> dt.datetime:
 
 
 def monday_id(now: dt.datetime) -> str:
-    """Local Europe/Paris calendar date for the Monday edition key."""
+    """Legacy weekly archive key (retained to validate historical editions)."""
     return paris_monday(now).isoformat()
+
+
+def paris_six_am(day: dt.date) -> dt.datetime:
+    """UTC instant corresponding to 06:00 Europe/Paris on this civil day."""
+    approximate = dt.datetime.combine(day, dt.time(6), tzinfo=UTC)
+    return approximate - _paris_offset(approximate)
+
+
+def edition_day(now: dt.datetime) -> dt.date:
+    """Date of the latest eligible 06:00 Paris edition, including delayed runs."""
+    local = paris_local(now)
+    return local.date() if local.hour >= 6 else local.date() - dt.timedelta(days=1)
 
 
 def source_scope_signature(sources: Iterable[dict[str, Any]]) -> str:
@@ -745,15 +757,15 @@ def current_literary_issues(sources: Iterable[dict[str, Any]], state: dict[str, 
 
 def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now: dt.datetime, slots: int = 4,
                    *, current_issues: dict[str, dict[str, str]] | None = None) -> dict[str, Any]:
-    """Choose up to 3–5 distinct-publication items independently per section."""
+    """Choose four distinct-publication articles for a fixed Paris 06:00 day."""
     if not 3 <= slots <= 5:
         raise ValueError("slots must be between 3 and 5")
     instant = now.replace(tzinfo=UTC) if now.tzinfo is None else now.astimezone(UTC)
-    monday = paris_monday(instant)
-    week_start = _monday_midnight(monday)
-    primary_start = _monday_midnight(monday - dt.timedelta(days=7))
-    literature_start = _monday_midnight(monday - dt.timedelta(days=28))
-    edition_id = monday.isoformat()
+    day = edition_day(instant)
+    window_end = paris_six_am(day)
+    primary_start = paris_six_am(day - dt.timedelta(days=7))
+    literature_start = paris_six_am(day - dt.timedelta(days=28))
+    edition_id = day.isoformat()
     # A source may expose the same canonical item through more than one path.
     by_id = {item["id"]: item for item in items if item.get("id")}
     last = history.get("last_featured", {})
@@ -764,7 +776,7 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
         issue = current_issues.get(item.get("source_id"), {})
         published = parse_date(item.get("published_at"))
         if (item.get("section") == "literature" and issue.get("url") and item.get("issue_url") == issue["url"]
-                and (not published or _date_dt(published) < week_start) and item["id"] not in featured_items):
+                and (not published or _date_dt(published) < window_end) and item["id"] not in featured_items):
             issue_eligible[item["id"]] = item
     selected_by_section: dict[str, list[str]] = {}
     reserves_by_section: dict[str, list[str]] = {}
@@ -789,7 +801,7 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
     for section in sections:
         dated = [item for item in by_id.values()
                  if item.get("section") == section and parse_date(item.get("published_at"))
-                 and _date_dt(item["published_at"]) < week_start]
+                 and _date_dt(item["published_at"]) < window_end and item["id"] not in featured_items]
         primary = [item for item in dated if _date_dt(item["published_at"]) >= primary_start]
         primary.sort(key=recent_key)
         selected: list[dict[str, Any]] = []
@@ -873,12 +885,12 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
         "edition_id": edition_id,
         "generated_at": instant.replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         "window_start": primary_start.isoformat().replace("+00:00", "Z"),
-        "window_end": week_start.isoformat().replace("+00:00", "Z"),
+        "window_end": window_end.isoformat().replace("+00:00", "Z"),
         "selected_by_section": selected_by_section,
         "reserves_by_section": reserves_by_section,
         "selected_ids": selected_flat,
         "reserve_ids": reserve_flat,
-        "selection_version": "section-week-v4",
+        "selection_version": "section-day-v1",
         "missing_sections": [section for section in sections if not selected_by_section[section]],
         "status": "generated" if selected_flat else "not_generated",
     }

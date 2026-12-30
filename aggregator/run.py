@@ -1,4 +1,4 @@
-"""Refresh publisher metadata and generate the current deterministic weekly edition."""
+"""Refresh publisher metadata and generate the current deterministic Paris daily edition."""
 from __future__ import annotations
 
 import argparse
@@ -6,15 +6,14 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from aggregator.core import _atomic_json, apply_publication_policy, current_literary_issues, ingest, monday_id, paris_local, parse_date, select_edition, source_scope_signature
+from aggregator.core import _atomic_json, apply_publication_policy, current_literary_issues, edition_day, ingest, paris_local, parse_date, select_edition, source_scope_signature
 
 ROOT = Path(__file__).parent
 
 
-def monday_refresh_due(now: dt.datetime) -> bool:
-    """Hold the prior edition before 06:00 on Monday in Paris; allow catch-up."""
-    local = paris_local(now)
-    return local.weekday() != 0 or local.hour >= 6
+def daily_refresh_due(now: dt.datetime) -> bool:
+    """Keep yesterday's edition until 06:00 Paris, then catch up if late."""
+    return paris_local(now).hour >= 6
 
 
 def references_current(edition: dict, by_id: dict, issues: dict | None = None) -> bool:
@@ -34,15 +33,17 @@ def references_current(edition: dict, by_id: dict, issues: dict | None = None) -
     return True
 
 
-def rotation_before(history: dict, data: Path, by_id: dict, week: str) -> dict:
-    cutoff = (dt.date.fromisoformat(week) - dt.timedelta(weeks=8)).isoformat()
+def rotation_before(history: dict, data: Path, by_id: dict, edition_id: str) -> dict:
+    # Historic weekly archives and daily archives share one exposure history.
+    cutoff = (dt.date.fromisoformat(edition_id) - dt.timedelta(days=21)).isoformat()
     previous = {
-        "last_featured": {section: {source: day for source, day in featured.items() if day < week}
+        "last_featured": {section: {source: seen_day for source, seen_day in featured.items() if seen_day < edition_id}
                           for section, featured in history.get("last_featured", {}).items()},
-        "last_featured_items": {key: day for key, day in history.get("last_featured_items", {}).items() if cutoff <= day < week},
+        "last_featured_items": {key: seen_day for key, seen_day in history.get("last_featured_items", {}).items()
+                                if cutoff <= seen_day < edition_id},
     }
     for path in sorted((data / "editions").glob("????-??-??.json")):
-        if not cutoff <= path.stem < week:
+        if not cutoff <= path.stem < edition_id:
             continue
         archive = json.loads(path.read_text(encoding="utf-8"))
         for item_id in archive.get("selected_ids", []):
@@ -67,12 +68,12 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
         summary = ingest(config, data, now, only_sources=only_sources, due_only=scheduled)
         items_doc = json.loads(items_path.read_text(encoding="utf-8"))
     latest_path = data / "latest-edition.json"
-    if scheduled and not monday_refresh_due(now):
+    if not daily_refresh_due(now) and latest_path.exists():
         return {"ingest": summary, "edition": json.loads(latest_path.read_text(encoding="utf-8")), "edition_deferred": True}
     history_path = data / "selection-history.json"
     history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {"last_featured": {}}
-    week = monday_id(now)
-    edition_path = data / "editions" / f"{week}.json"
+    day = edition_day(now).isoformat()
+    edition_path = data / "editions" / f"{day}.json"
     edition = json.loads(edition_path.read_text(encoding="utf-8")) if edition_path.exists() else None
     # Ordinary ingestion does not reshuffle an edition. A change in eligibility
     # regenerates it, so cached/retained items don't keep obsolete sections.
@@ -89,10 +90,20 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
             issue_enriched = True
     if issue_enriched:
         _atomic_json(items_path, items_doc)
-    if (not edition or edition.get("selection_version") != "section-week-v4"
+    if (not edition or edition.get("selection_version") != "section-day-v1"
             or edition.get("source_scope_signature") != scope_signature or not references_current(edition, by_id, issues)):
         # The edition being replaced is not prior exposure for its own rotation.
-        previous = rotation_before(history, data, by_id, week)
+        previous = rotation_before(history, data, by_id, day)
+        if edition and edition.get("selection_version") == "section-week-v4":
+            # Migration can occur on Monday itself: keep the original archive
+            # and count its already-visible works as exposure on this day.
+            (data / "legacy-weekly").mkdir(parents=True, exist_ok=True)
+            _atomic_json(data / "legacy-weekly" / f"{day}.json", edition)
+            for item_id in edition.get("selected_ids", []):
+                previous["last_featured_items"][item_id] = day
+                item = by_id.get(item_id, {})
+                if item.get("source_id") and item.get("section"):
+                    previous["last_featured"].setdefault(item["section"], {})[item["source_id"]] = day
         edition = select_edition(by_id.values(), previous, now, current_issues=issues)
         edition["issue_period_by_item"] = {
             item_id: issues[by_id[item_id]["source_id"]]["period"] for item_id in edition["selected_ids"]
@@ -104,8 +115,8 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
         _atomic_json(edition_path, edition)
         for item_id in edition["selected_ids"]:
             item = by_id[item_id]
-            previous["last_featured"].setdefault(item["section"], {})[item["source_id"]] = week
-            previous["last_featured_items"][item_id] = week
+            previous["last_featured"].setdefault(item["section"], {})[item["source_id"]] = day
+            previous["last_featured_items"][item_id] = day
         _atomic_json(history_path, previous)
     _atomic_json(latest_path, edition)
     return {"ingest": summary, "edition": edition}

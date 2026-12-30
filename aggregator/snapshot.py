@@ -8,7 +8,7 @@ import shutil
 import tempfile
 from pathlib import Path
 
-from aggregator.core import allowed_host, canonical_url, current_literary_issues, parse_date, permitted_section
+from aggregator.core import allowed_host, canonical_url, current_literary_issues, paris_six_am, parse_date, permitted_section
 from aggregator.run import ROOT, refresh
 
 SECTIONS = ("politics", "culture", "literature")
@@ -47,11 +47,18 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
             raise ValueError(f"candidate removed {len(lost)} archived item IDs")
     edition = read_json(path / "latest-edition.json")
     edition_id = dt.date.fromisoformat(edition["edition_id"])
-    if edition_id.weekday() != 0 or read_json(path / "editions" / f"{edition_id}.json") != edition:
-        raise ValueError("latest edition does not match its Monday archive")
+    version = edition.get("selection_version")
+    if version not in {"section-week-v4", "section-day-v1"}:
+        raise ValueError("unknown edition version")
+    if version == "section-week-v4" and edition_id.weekday() != 0:
+        raise ValueError("legacy edition must use a Monday archive")
+    if read_json(path / "editions" / f"{edition_id}.json") != edition:
+        raise ValueError("latest edition does not match its dated archive")
     start, end = [parse_date(edition.get(field)) for field in ("window_start", "window_end")]
     if not start or not end or start >= end:
         raise ValueError("invalid edition window")
+    if version == "section-day-v1" and end != paris_six_am(edition_id).isoformat().replace("+00:00", "Z"):
+        raise ValueError("daily edition must close at 06:00 Paris")
     groups, reserves = edition["selected_by_section"], edition["reserves_by_section"]
     generated = parse_date(edition.get("generated_at"))
     if not generated:
@@ -127,7 +134,7 @@ def main() -> None:
     parser.add_argument("--output", type=Path, required=True, help="new candidate snapshot directory")
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--offline", action="store_true", help="exercise staging without making any network requests")
-    modes.add_argument("--scheduled", action="store_true", help="honor polling cadence and Monday civil-time gate")
+    modes.add_argument("--scheduled", action="store_true", help="honor polling cadence and daily 06:00 Paris gate")
     args = parser.parse_args()
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
     try:

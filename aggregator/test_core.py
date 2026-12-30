@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest.mock import Mock, patch
 from urllib.error import HTTPError
 
-from aggregator.core import FetchResult, apply_publication_policy, canonical_url, clean_text, ingest, merge_source, current_literary_issues, monday_id, monday_start, parse_article_metadata, parse_collection_index, parse_date, parse_feed, parse_issue_index, parse_listing, retrieve_items, select_edition, source_scope_signature, stable_id
+from aggregator.core import FetchResult, apply_publication_policy, canonical_url, clean_text, ingest, merge_source, current_literary_issues, edition_day, monday_id, monday_start, paris_six_am, parse_article_metadata, parse_collection_index, parse_date, parse_feed, parse_issue_index, parse_listing, retrieve_items, select_edition, source_scope_signature, stable_id
 
 UTC = dt.timezone.utc
 
@@ -207,9 +207,9 @@ class CoreTests(unittest.TestCase):
                     items.append({"id": f"{section}-{source}-{n}", "source_id": f"s{source}", "section": section, "published_at": d})
         edition = select_edition(items, {}, now, slots=5)
         self.assertEqual(edition, select_edition(items, {}, now, slots=5))
-        self.assertEqual(edition["selection_version"], "section-week-v4")
-        self.assertEqual(edition["window_start"], "2026-12-20T23:00:00Z")
-        self.assertEqual(edition["window_end"], "2026-12-27T23:00:00Z")
+        self.assertEqual(edition["selection_version"], "section-day-v1")
+        self.assertEqual(edition["window_start"], "2026-12-21T05:00:00Z")
+        self.assertEqual(edition["window_end"], "2026-12-28T05:00:00Z")
         selected = edition["selected_ids"]
         self.assertEqual(len(selected), 15)
         self.assertEqual(len(set(selected)), len(selected))
@@ -220,18 +220,19 @@ class CoreTests(unittest.TestCase):
             self.assertTrue(set(edition["reserves_by_section"][section]).isdisjoint(selected))
         self.assertEqual(select_edition([], {}, now)["selected_ids"], [])
 
-    def test_edition_uses_completed_week_and_never_current_or_undated_items(self):
+    def test_edition_uses_fixed_six_am_window_and_excludes_undated_items(self):
         now = dt.datetime(2026, 12, 28, 9, tzinfo=UTC)
         items = [
-            {"id": "boundary-in", "source_id": "a", "section": "politics", "published_at": "2026-12-20T23:00:00Z"},
-            {"id": "boundary-out", "source_id": "b", "section": "politics", "published_at": "2026-12-20T22:59:59Z"},
-            {"id": "current-week", "source_id": "c", "section": "politics", "published_at": "2026-12-27T23:00:00Z"},
+            {"id": "boundary-in", "source_id": "a", "section": "politics", "published_at": "2026-12-21T05:00:00Z"},
+            {"id": "boundary-out", "source_id": "b", "section": "politics", "published_at": "2026-12-21T04:59:59Z"},
+            {"id": "new-day", "source_id": "c", "section": "politics", "published_at": "2026-12-27T23:00:00Z"},
+            {"id": "after-cutoff", "source_id": "e", "section": "politics", "published_at": "2026-12-28T05:00:00Z"},
             {"id": "unknown-date", "source_id": "d", "section": "politics", "published_at": None},
         ]
         edition = select_edition(items, {}, now, slots=3)
-        self.assertEqual(edition["selected_by_section"]["politics"], ["boundary-in"])
+        self.assertEqual(edition["selected_by_section"]["politics"], ["new-day", "boundary-in"])
         self.assertNotIn("boundary-out", edition["selected_ids"])
-        self.assertNotIn("current-week", edition["selected_ids"])
+        self.assertNotIn("after-cutoff", edition["selected_ids"])
         self.assertNotIn("unknown-date", edition["selected_ids"])
 
     def test_literature_uses_recent_primary_then_older_rotation_fallback(self):
@@ -311,14 +312,16 @@ class CoreTests(unittest.TestCase):
             {"url": "https://paper.example/issue/january-2025", "result": "ok", "detail": "issue table of contents"}])}}
         self.assertEqual(current_literary_issues([source], archive_state, now), {})
 
-    def test_dst_week_uses_paris_civil_mondays(self):
-        # DST moved forward on March 29; that completed week was 167 hours.
-        now = dt.datetime(2026, 3, 30, 9, tzinfo=UTC)
-        rows = [{"id": "too-old", "source_id": "s", "section": "politics", "published_at": "2026-03-22T22:30:00Z"}]
-        edition = select_edition(rows, {}, now)
-        self.assertEqual(edition["window_start"], "2026-03-22T23:00:00Z")
-        self.assertEqual(edition["window_end"], "2026-03-29T22:00:00Z")
-        self.assertNotIn("too-old", edition["selected_ids"])
+    def test_dst_days_close_at_paris_six_in_both_seasons(self):
+        self.assertEqual(paris_six_am(dt.date(2026, 3, 28)), dt.datetime(2026, 3, 28, 5, tzinfo=UTC))
+        self.assertEqual(paris_six_am(dt.date(2026, 3, 29)), dt.datetime(2026, 3, 29, 4, tzinfo=UTC))
+        self.assertEqual(paris_six_am(dt.date(2026, 10, 25)), dt.datetime(2026, 10, 25, 5, tzinfo=UTC))
+        for today, boundary in ((dt.date(2026, 3, 29), (4, 0)), (dt.date(2026, 10, 25), (5, 0))):
+            before = dt.datetime.combine(today, dt.time(boundary[0], boundary[1]), tzinfo=UTC) - dt.timedelta(seconds=1)
+            after = before + dt.timedelta(seconds=1)
+            self.assertEqual(edition_day(before), today - dt.timedelta(days=1))
+            self.assertEqual(edition_day(after), today)
+            self.assertEqual(select_edition([], {}, after)["window_end"], after.isoformat().replace("+00:00", "Z"))
 
     def test_free_tiebreak_and_no_repeat_literature_fallback(self):
         now = dt.datetime(2026, 12, 28, 9, tzinfo=UTC)

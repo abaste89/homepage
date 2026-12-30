@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from aggregator.core import FetchResult, due_for_refresh
-from aggregator.run import monday_refresh_due, refresh
+from aggregator.run import daily_refresh_due, refresh
 from aggregator.snapshot import stage_snapshot, validate_snapshot
 
 UTC = dt.timezone.utc
@@ -52,6 +52,23 @@ class SnapshotTests(unittest.TestCase):
         refresh(self.config, self.seed, NOW + dt.timedelta(hours=5), offline=True)
         self.assertEqual((self.seed / "latest-edition.json").read_bytes(), before)
         self.assertEqual(validate_snapshot(self.seed, self.config)["items"], 2)
+
+    def test_new_paris_day_rotates_and_early_poll_keeps_prior_edition(self):
+        path = self.seed / "items.json"
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        for number in range(1, 4):
+            doc["items"].append(dict(doc["items"][0], id=f"other-{number}",
+                                     source_id="demo", url=f"https://paper.example/other-{number}"))
+        path.write_text(json.dumps(doc), encoding="utf-8")
+        yesterday = json.loads((self.seed / "latest-edition.json").read_text(encoding="utf-8"))
+        refresh(self.config, self.seed, dt.datetime(2026, 12, 29, 4, 59, tzinfo=UTC), offline=True, scheduled=True)
+        self.assertEqual(json.loads((self.seed / "latest-edition.json").read_text(encoding="utf-8")), yesterday)
+        refresh(self.config, self.seed, dt.datetime(2026, 12, 29, 5, 1, tzinfo=UTC), offline=True)
+        today = json.loads((self.seed / "latest-edition.json").read_text(encoding="utf-8"))
+        self.assertEqual(today["edition_id"], "2026-12-29")
+        self.assertNotIn("cached", today["selected_ids"])
+        refresh(self.config, self.seed, dt.datetime(2026, 12, 29, 15, tzinfo=UTC), offline=True)
+        self.assertEqual(json.loads((self.seed / "latest-edition.json").read_text(encoding="utf-8")), today)
 
     def test_verified_issue_week_is_stable_and_rejects_forged_period(self):
         issue_url = "https://poet.example/issue/may-2026"
@@ -100,6 +117,19 @@ class SnapshotTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "stale or future edition reference"):
             validate_snapshot(self.seed, config)
 
+    def test_same_monday_legacy_migration_preserves_weekly_archive_and_history(self):
+        saved = json.loads((self.seed / "latest-edition.json").read_text(encoding="utf-8"))
+        saved["selection_version"] = "section-week-v4"
+        (self.seed / "latest-edition.json").write_text(json.dumps(saved), encoding="utf-8")
+        (self.seed / "editions" / f"{saved['edition_id']}.json").write_text(json.dumps(saved), encoding="utf-8")
+        refresh(self.config, self.seed, NOW + dt.timedelta(hours=1), offline=True)
+        historic = json.loads((self.seed / "legacy-weekly" / f"{saved['edition_id']}.json").read_text(encoding="utf-8"))
+        current = json.loads((self.seed / "latest-edition.json").read_text(encoding="utf-8"))
+        self.assertEqual(historic, saved)
+        self.assertEqual(current["selection_version"], "section-day-v1")
+        self.assertTrue(set(historic["selected_ids"]).isdisjoint(current["selected_ids"]))
+        self.assertEqual(validate_snapshot(self.seed, self.config)["items"], 1)
+
     def test_total_outage_keeps_seed_and_does_not_publish(self):
         fail = FetchResult("error", self.source["feed_urls"][0], None, None, None, "HTTP 503")
         before = (self.seed / "items.json").read_bytes()
@@ -117,12 +147,13 @@ class SnapshotTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "disallowed feed assignment"):
             validate_snapshot(self.seed, self.config)
 
-    def test_monday_cutoff_in_winter_and_summer(self):
-        self.assertFalse(monday_refresh_due(dt.datetime(2026, 12, 28, 4, 59, tzinfo=UTC)))
-        self.assertTrue(monday_refresh_due(dt.datetime(2026, 12, 28, 5, tzinfo=UTC)))
-        self.assertFalse(monday_refresh_due(dt.datetime(2026, 7, 6, 3, 59, tzinfo=UTC)))
-        self.assertTrue(monday_refresh_due(dt.datetime(2026, 7, 6, 4, tzinfo=UTC)))
-        self.assertTrue(monday_refresh_due(dt.datetime(2026, 7, 7, 0, tzinfo=UTC)))
+    def test_daily_cutoff_in_winter_and_summer(self):
+        self.assertFalse(daily_refresh_due(dt.datetime(2026, 12, 28, 4, 59, tzinfo=UTC)))
+        self.assertTrue(daily_refresh_due(dt.datetime(2026, 12, 28, 5, tzinfo=UTC)))
+        self.assertFalse(daily_refresh_due(dt.datetime(2026, 7, 6, 3, 59, tzinfo=UTC)))
+        self.assertTrue(daily_refresh_due(dt.datetime(2026, 7, 6, 4, tzinfo=UTC)))
+        self.assertFalse(daily_refresh_due(dt.datetime(2026, 7, 7, 3, 59, tzinfo=UTC)))
+        self.assertTrue(daily_refresh_due(dt.datetime(2026, 7, 7, 4, tzinfo=UTC)))
 
     def test_source_poll_intervals_and_bounded_failure_retries(self):
         slow = dict(self.source, poll_hours=168)

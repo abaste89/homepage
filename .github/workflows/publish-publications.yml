@@ -9,7 +9,9 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: '17 0,6,12,18 * * *' # UTC; first Monday slot is after 06:00 Paris
+    # GitHub supports IANA time zones; 06:17 avoids minute-zero congestion.
+    - cron: '17 6 * * *'
+      timezone: 'Europe/Paris'
 
 permissions: {}
 
