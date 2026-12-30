@@ -113,8 +113,21 @@
         }
         assert(sections(home).map((col) => col.dataset.section).join() === displayOrder.join() && sections(desk).map((col) => col.dataset.section).join() === readerOrder.join(), "Reading column order is incorrect");
         assert(items(desk).length === eligible.length, "Full feeds omit classified items");
-        assert(!home.querySelector("#publicationHome button") && !desk.querySelector("button,select"), "Retired controls are visible");
-        checks.push(`Weekly and full views are independent, with working navigation and ${eligible.length} full-feed entries`);
+        assert([home, desk].every((doc) => css(doc, doc.querySelector(".reading-category-nav")).display === "none"), "Mobile category buttons visible on desktop");
+        for (const [doc, expected] of [[narrowHome, displayOrder], [narrowDesk, readerOrder]]) {
+          const panels = sections(doc);
+          const nav = doc.querySelector(".reading-category-nav");
+          assert(css(doc, nav).display === "flex" && panels.filter((panel) => !panel.hidden).length === 1, "Mobile category nav is not accessible");
+          for (let i = 0; i < expected.length; i++) {
+            assert(panels.find((panel) => !panel.hidden)?.dataset.section === expected[i], "Mobile category cycling skipped a section");
+            nav.querySelectorAll("button")[1].click();
+          }
+          assert(panels.find((panel) => !panel.hidden)?.dataset.section === expected[0], "Mobile category cycling did not wrap");
+          nav.querySelectorAll("button")[0].click();
+          assert(panels.find((panel) => !panel.hidden)?.dataset.section === expected.at(-1), "Previous category did not wrap");
+          assert(nav.querySelector("[role=status]").textContent.includes(`${expected.length} of ${expected.length}`), "Accessible category status did not update");
+        }
+        checks.push(`Home and full views remain independent, with mobile category cycling and ${eligible.length} full-feed entries`);
         const urls = new Set();
         for (const col of sections(desk)) {
           let last = "9999";

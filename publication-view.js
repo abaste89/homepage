@@ -57,10 +57,21 @@
   }
   function columns(host, sections, bySection, passive, { weekly = false } = {}) {
     const fragment = document.createDocumentFragment();
+    const nav = node("nav", "reading-category-nav");
+    nav.setAttribute("aria-label", "Browse reading categories");
+    const previous = node("button", "reading-category-button", "←");
+    const next = node("button", "reading-category-button", "→");
+    previous.type = next.type = "button";
+    const position = node("span", "reading-category-position");
+    position.setAttribute("role", "status");
+    position.setAttribute("aria-live", "polite");
+    nav.append(previous, position, next);
+    fragment.append(nav);
     for (const name of sections) {
       const col = node("section", "reading-column");
       const heading = node(weekly ? "h3" : "h2", "", name[0].toUpperCase() + name.slice(1));
       heading.id = `reading-${name}`;
+      col.id = `reading-panel-${name}`;
       col.dataset.section = name;
       col.setAttribute("aria-labelledby", heading.id);
       col.append(heading);
@@ -73,6 +84,25 @@
       fragment.append(col);
     }
     host.replaceChildren(fragment);
+    const mobile = window.matchMedia("(max-width: 760px)");
+    const panels = [...host.querySelectorAll(".reading-column")];
+    let active = 0;
+    function update() {
+      const compact = mobile.matches;
+      nav.hidden = !compact;
+      panels.forEach((panel, index) => { panel.hidden = compact && index !== active; });
+      const before = (active + sections.length - 1) % sections.length;
+      const after = (active + 1) % sections.length;
+      previous.setAttribute("aria-label", `Previous category: ${sections[before]}`);
+      next.setAttribute("aria-label", `Next category: ${sections[after]}`);
+      previous.setAttribute("aria-controls", panels[before].id);
+      next.setAttribute("aria-controls", panels[after].id);
+      position.textContent = `${sections[active]} · ${active + 1} of ${sections.length}`;
+    }
+    previous.addEventListener("click", () => { active = (active + sections.length - 1) % sections.length; update(); });
+    next.addEventListener("click", () => { active = (active + 1) % sections.length; update(); });
+    mobile.addEventListener("change", update);
+    update();
     passive.repaint();
   }
   function passiveRead(host, items, edition = null) {

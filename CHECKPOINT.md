@@ -1,5 +1,9 @@
 # Publication aggregator — production rollout checkpoint
 
+## Mobile category switching · milestone 4 (local; NOT deployed)
+
+- At ≤760px, both three-category homepage and four-category full reader show a single category panel with previous/next touch-sized buttons and a polite accessible status (`category · n of total`); labels/controls indicate the next section, wrapping in both directions. Hidden panels are removed from keyboard navigation, desktop shows every column with no controls. Responsive layout does not change item or metadata rendering, search and directory remain on the homepage. Browser smoke now checks wraparound, desktop/mobile counts, and each view's independent section order. Python tests 47 pass, JS syntax checks pass; browser execution and deployment verification are next.
+
 ## Music in complete reader · milestone 3 (local; NOT deployed)
 
 - Source permissions remain provenance-bound: The Wire and Quietus are editorial-music publishers with historic Culture permissions retained for old archives; reviewed publisher Music labels alone move individual Baffler and n+1 work, even alongside a broad Culture/Essays tag. Dissent's publisher Music label remains Politics because Politics-only provenance outranks its topic. Stable article IDs, authorship, URL, poll frequencies, and the original source register are untouched.
