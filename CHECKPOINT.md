@@ -1,5 +1,11 @@
 # Publication aggregator — production rollout checkpoint
 
+## Music in complete reader · milestone 3 (local; NOT deployed)
+
+- Source permissions remain provenance-bound: The Wire and Quietus are editorial-music publishers with historic Culture permissions retained for old archives; reviewed publisher Music labels alone move individual Baffler and n+1 work, even alongside a broad Culture/Essays tag. Dissent's publisher Music label remains Politics because Politics-only provenance outranks its topic. Stable article IDs, authorship, URL, poll frequencies, and the original source register are untouched.
+- The complete reader has four desktop columns (Culture, Literature, Politics, Music); the homepage still has precisely three. A final same-publisher fallback, only after distinct publishers are exhausted and capped at two pieces per publisher, restores four honest homepage selections per category without repeating previously featured items. Snapshot validation explicitly bounds this fallback; archived weekly selections retain their stricter uniqueness validation.
+- Validated the historical 708-item `publication-data` snapshot unchanged under expanded permissions, then migrated it offline: 708 retained, 678 classified, Music 63 (Quietus 33, Wire 26, Baffler 2, n+1 2), with 4 Politics / 4 Culture / 4 Literature on the 2026-12-30 edition. The four-category reader retains all 678 classified records exactly once, and no Music section appears in homepage selections. No push or live deployment yet.
+
 ## Deterministic interest selection · milestone 2 (local; NOT deployed)
 
 - Editable bilingual interests and matching explanation in `aggregator/interest-profile.json` and `aggregator/INTEREST-PROFILE.md`. 15 thematic families; boundary-aware bilingual vocabulary, deduplicated/capped evidence, weak generic words and literary-title guard. Short RSS descriptions (≤500 cleaned characters, never article bodies) enrich future matching and are explicitly stripped from public site JSON; no displayed excerpts. Profile hash changes rebuild a same-day edition intentionally, but an ordinary poll retains it. Selection mixes up to two strong matches with freshness, seeded discovery, source rotation and verified literary fallback; no personalisation of the full reader.

@@ -86,6 +86,23 @@ class CoreTests(unittest.TestCase):
         self.assertEqual([row["title"] for row in rows], ["Mixed labels", "Culture only"])
         self.assertEqual([row["section"] for row in rows], [None, "culture"])
 
+    def test_music_reclassification_uses_only_reviewed_publisher_provenance(self):
+        catalog = {src["id"]: src for src in json.loads((Path(__file__).parent / "sources.json").read_text(encoding="utf-8"))["sources"]}
+        rows = [
+            {"id": "wire-1", "source_id": "wire", "section": "culture", "title": "An essay on recording",
+             "url": "https://www.thewire.co.uk/in-writing/essays/example", "publisher_categories": []},
+            {"id": "baffler-1", "source_id": "baffler", "section": "culture", "title": "The listening public",
+             "url": "https://thebaffler.com/example", "publisher_categories": ["Culture", "Music"]},
+            {"id": "nplus-1", "source_id": "nplusone", "section": "culture", "title": "Notes from a concert",
+             "url": "https://nplusonemag.com/issue-1/essays/example/", "publisher_categories": ["Essays", "Music"]},
+            {"id": "dissent-1", "source_id": "dissent", "section": "politics", "title": "The music industry",
+             "url": "https://www.dissentmagazine.org/article/example", "publisher_categories": ["Music"]},
+        ]
+        result = apply_publication_policy(rows, catalog.values())
+        self.assertEqual([row["id"] for row in result], [row["id"] for row in rows])
+        self.assertEqual([row["section"] for row in result], ["music", "music", "music", "politics"])
+        self.assertEqual(catalog["wire"]["permitted_sections"], ["culture", "music"])
+
     def test_political_publication_cannot_be_sent_to_culture_or_literature(self):
         source = {**self.source, "permitted_sections": ["politics"], "default_section": "politics",
                   "section_rules": {"essay": "culture", "poetry": "literature"},
@@ -119,7 +136,8 @@ class CoreTests(unittest.TestCase):
             self.assertTrue({r["section"] for r in source.get("title_rules", [])} <= allowed)
         by_id = {source["id"]: source for source in catalog}
         self.assertEqual(by_id["aiac"]["permitted_sections"], ["politics"])
-        self.assertEqual(set(by_id["baffler"]["permitted_sections"]), {"politics", "culture", "literature"})
+        self.assertEqual(set(by_id["baffler"]["permitted_sections"]), {"politics", "culture", "literature", "music"})
+        self.assertEqual(register["baffler"]["sections"], ["politics", "culture"])  # original homepage provenance
 
     def test_feed_path_filters_and_reviewed_editorial_override(self):
         payload = RSS.replace(b'<category>essay', b'<category>poetry').replace(
@@ -311,6 +329,17 @@ class CoreTests(unittest.TestCase):
         archive_state = {"sources": {"poet": dict(state["sources"]["poet"], followups=[
             {"url": "https://paper.example/issue/january-2025", "result": "ok", "detail": "issue table of contents"}])}}
         self.assertEqual(current_literary_issues([source], archive_state, now), {})
+
+    def test_sparse_day_fills_four_with_at_most_two_per_publisher(self):
+        rows = [{"id": f"a-{i}", "source_id": "a", "section": "culture",
+                 "published_at": f"2026-12-29T{10+i:02d}:00:00Z"} for i in range(4)]
+        rows += [{"id": "b-0", "source_id": "b", "section": "culture", "published_at": "2026-12-29T09:00:00Z"},
+                 {"id": "c-0", "source_id": "c", "section": "culture", "published_at": "2026-12-29T08:00:00Z"}]
+        edition = select_edition(rows, {}, dt.datetime(2026, 12, 30, 11, tzinfo=UTC))
+        chosen = edition["selected_by_section"]["culture"]
+        self.assertEqual(len(chosen), 4)
+        self.assertEqual(len({item.split("-")[0] for item in chosen}), 3)
+        self.assertEqual(sum(item.startswith("a-") for item in chosen), 2)
 
     def test_dst_days_close_at_paris_six_in_both_seasons(self):
         self.assertEqual(paris_six_am(dt.date(2026, 3, 28)), dt.datetime(2026, 3, 28, 5, tzinfo=UTC))

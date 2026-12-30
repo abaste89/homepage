@@ -83,7 +83,7 @@ def _local_name(tag: str) -> str:
 
 def permitted_section(source: dict[str, Any], section: str | None) -> str | None:
     """Publication provenance is a hard boundary, not a classification hint."""
-    return section if section in ("politics", "culture", "literature") and section in source.get("permitted_sections", []) else None
+    return section if section in ("politics", "culture", "literature", "music") and section in source.get("permitted_sections", []) else None
 
 
 def classify_feed_item(source: dict[str, Any], title: str, publisher_categories: list[str]) -> tuple[str | None, str | None]:
@@ -96,6 +96,10 @@ def classify_feed_item(source: dict[str, Any], title: str, publisher_categories:
     section = permitted_section(source, source.get("default_section"))
     if len(matched_sections) == 1:
         section = next(iter(matched_sections))
+    elif matched_sections == {"culture", "music"}:
+        # A reviewed publisher music tag is more precise than its broad
+        # culture/essay label. Politics or literature conflicts stay ambiguous.
+        section = "music"
     elif len(matched_sections) > 1:
         section = None
     for rule in source.get("title_rules", []):
@@ -133,6 +137,11 @@ def apply_publication_policy(items: Iterable[dict[str, Any]], sources: Iterable[
                 row["section"] = None
             else:
                 row["section"], row["kind"] = classify_feed_item(source, row["title"], row["publisher_categories"])
+        elif (row.get("section") == "culture" and source.get("id") in {"wire", "quietus"}
+              and source.get("default_section") == "music" and permitted_section(source, "music")):
+            # Older publisher records lacked RSS tag metadata; these two
+            # reviewed editorial music publications supply the provenance.
+            row["section"] = "music"
         elif row.get("section") and not permitted_section(source, row["section"]):
             row["section"] = None
         result.append(row)
@@ -891,6 +900,24 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
                                                   {"free": 0, "restricted": 2}.get(row.get("access"), 1), row["id"]))
                     selected[replaceable[-1]] = missing[0]
                     chosen_sources = {item.get("source_id", "") for item in selected}
+
+        # Only when every eligible distinct publisher is exhausted, allow a
+        # second unfeatured piece per publisher rather than fake a fourth source.
+        # Prefer a different literary form when its verified genre is known.
+        fallback = primary + (older_literature if section == "literature" else [])
+        while len(selected) < slots:
+            counts = {source: sum(row.get("source_id") == source for row in selected)
+                      for source in {row.get("source_id") for row in fallback}}
+            forms = {form(row) for row in selected if form(row)}
+            options = [row for row in fallback if row["id"] not in used_ids
+                       and row["id"] not in {picked["id"] for picked in selected}
+                       and counts.get(row.get("source_id"), 0) < 2]
+            if not options:
+                break
+            options.sort(key=lambda row: (counts.get(row.get("source_id"), 0),
+                                          0 if section == "literature" and form(row) and form(row) not in forms else 1,
+                                          -relevance.get(row["id"], 0), *recent_key(row)))
+            selected.append(options[0])
 
         selected_ids = [item["id"] for item in selected]
         selected_by_section[section] = selected_ids

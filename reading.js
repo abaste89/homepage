@@ -2,7 +2,7 @@
   "use strict";
   const host = document.getElementById("readingFeeds");
   const view = window.PublicationView;
-  const sections = ["culture", "literature", "politics"];
+  const sections = ["culture", "literature", "politics", "music"];
   if (!host || !view) return;
   (async () => {
     try {

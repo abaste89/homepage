@@ -170,7 +170,7 @@
       "section_rules": {
         "politics": "politics",
         "fiction": "literature",
-        "music": "culture",
+        "music": "music",
         "culture": "culture",
         "book review": "culture",
         "criticism": "culture"
@@ -178,7 +178,8 @@
       "permitted_sections": [
         "politics",
         "culture",
-        "literature"
+        "literature",
+        "music"
       ],
       "provenance": {
         "original_homepage_id": "the-baffler",
@@ -1103,7 +1104,8 @@
       "notes": "Separate original creative work from criticism/essays; don't duplicate entries.",
       "permitted_sections": [
         "culture",
-        "literature"
+        "literature",
+        "music"
       ],
       "provenance": {
         "original_homepage_id": "nplusone",
@@ -1117,7 +1119,8 @@
         "fiction and drama": "literature",
         "essays": "culture",
         "reviews": "culture",
-        "the intellectual situation": "culture"
+        "the intellectual situation": "culture",
+        "music": "music"
       },
       "kind_rules": {
         "fiction and drama": "fiction / drama",
@@ -1635,7 +1638,7 @@
       "id": "quietus",
       "name": "The Quietus",
       "homepage": "https://thequietus.com/",
-      "default_section": "culture",
+      "default_section": "music",
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
@@ -1646,9 +1649,10 @@
       "enabled": true,
       "register_state": "validated-prototype",
       "verification": "live-feed-and-robots-verified",
-      "notes": "Editorial music and criticism only.",
+      "notes": "Editorial music and criticism only; legacy culture references remain permitted for archived editions.",
       "permitted_sections": [
-        "culture"
+        "culture",
+        "music"
       ],
       "provenance": {
         "original_homepage_id": "the-quietus",
@@ -1660,7 +1664,7 @@
       "id": "wire",
       "name": "The Wire",
       "homepage": "https://www.thewire.co.uk/",
-      "default_section": "culture",
+      "default_section": "music",
       "default_kind": null,
       "adapter": "rss",
       "feed_urls": [
@@ -1671,9 +1675,10 @@
       "enabled": true,
       "register_state": "planned",
       "verification": "live-feed-and-robots-verified",
-      "notes": "Website articles; complete magazine archive subscription separately. Exclude shop and audio/video-only.",
+      "notes": "Website articles; complete magazine archive subscription separately. Exclude shop and audio/video-only. Legacy culture references remain permitted.",
       "permitted_sections": [
-        "culture"
+        "culture",
+        "music"
       ],
       "provenance": {
         "original_homepage_id": "the-wire",

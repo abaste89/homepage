@@ -54,9 +54,9 @@
         const allowed = new Map(catalog.sources.map((source) => [source.id, source.permitted_sections]));
         const [home, desk, mediumHome, mediumDesk, narrowHome, narrowDesk] = await Promise.all(
           [1440, 960, 390].flatMap((width) => [page("index.html", width), page("reading.html", width)]));
-        await wait(() => [home, desk, mediumHome, mediumDesk, narrowHome, narrowDesk].every((doc) => sections(doc).length === 3), "all six layouts");
-        for (const [h, d, columns] of [[home, desk, 3], [mediumHome, mediumDesk, 3], [narrowHome, narrowDesk, 1]]) {
-          assert(cols(h, "#publicationSections") === columns && cols(d, "#readingFeeds") === columns, "Unexpected column count");
+        await wait(() => [home, desk, mediumHome, mediumDesk, narrowHome, narrowDesk].every((doc, index) => sections(doc).length === (index % 2 ? 4 : 3)), "all six layouts");
+        for (const [h, d, columns, deskColumns] of [[home, desk, 3, 4], [mediumHome, mediumDesk, 3, 4], [narrowHome, narrowDesk, 1, 1]]) {
+          assert(cols(h, "#publicationSections") === columns && cols(d, "#readingFeeds") === deskColumns, "Unexpected column count");
           assert([h, d].every((doc) => doc.documentElement.scrollWidth <= doc.defaultView.innerWidth), "Horizontal overflow");
           assert(h.defaultView.getComputedStyle(h.querySelector("#homeLinks")).columnCount === String(columns), "Unexpected directory columns");
         }
@@ -102,7 +102,8 @@
         assert(["color", "fontSize", "textShadow", "textTransform"].every((key) => deskGreeting[key] === css(home, greeting)[key]), "Second-page greeting does not match homepage");
         assert(["color", "fontSize", "fontFamily", "fontWeight", "textShadow"].every((key) => css(home, greetingLink)[key] === css(home, greeting)[key]), "Greeting link changed original appearance");
         const displayOrder = ["culture", "literature", "politics"];
-        const weeklyIds = displayOrder.flatMap((section) => edition.selected_by_section[section]);
+        const readerOrder = [...displayOrder, "music"];
+         const weeklyIds = displayOrder.flatMap((section) => edition.selected_by_section[section]);
         assert(items(home).map((row) => row.dataset.id).join() === weeklyIds.join(), "Homepage does not show saved weekly selection");
         assert(edition.selected_by_section.literature.length === 4, "Verified literary issue did not fill fourth weekly slot");
         for (const [id, period] of Object.entries(edition.issue_period_by_item || {})) {
@@ -110,7 +111,7 @@
           assert(row && !row.querySelector("time") && row.querySelector(".reading-meta").textContent.includes("issue"), "Issue-level date was presented as article date");
           assert(/^\d{4}-(0[1-9]|1[0-2])$/.test(period), "Issue period is invalid");
         }
-        assert([home, desk].every((doc) => sections(doc).map((col) => col.dataset.section).join() === displayOrder.join()), "Reading column order is incorrect");
+        assert(sections(home).map((col) => col.dataset.section).join() === displayOrder.join() && sections(desk).map((col) => col.dataset.section).join() === readerOrder.join(), "Reading column order is incorrect");
         assert(items(desk).length === eligible.length, "Full feeds omit classified items");
         assert(!home.querySelector("#publicationHome button") && !desk.querySelector("button,select"), "Retired controls are visible");
         checks.push(`Weekly and full views are independent, with working navigation and ${eligible.length} full-feed entries`);

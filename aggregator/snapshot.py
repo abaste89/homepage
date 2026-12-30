@@ -83,7 +83,7 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
             len(flattened + reserve_ids) != len(set(flattened + reserve_ids))):
         raise ValueError("flattened references or selection uniqueness failed")
     for section in SECTIONS:
-        source_ids = set()
+        source_counts = {}
         if len(groups[section]) > 5:
             raise ValueError(f"too many edition items for {section}")
         for item_id in groups[section] + reserves[section]:
@@ -97,9 +97,13 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
                                       and row.get("issue_url") == current_issue.get("url")))):
                 raise ValueError(f"stale or future edition reference: {item_id}")
             if item_id in groups[section]:
-                if row["source_id"] in source_ids or (section != "literature" and day < start):
+                if ((version != "section-day-v2" and row["source_id"] in source_counts)
+                        or source_counts.get(row["source_id"], 0) >= 2
+                        or (section != "literature" and day < start)):
                     raise ValueError(f"selection violates diversity or recency: {item_id}")
-                source_ids.add(row["source_id"])
+                source_counts[row["source_id"]] = source_counts.get(row["source_id"], 0) + 1
+        if version == "section-day-v2" and len(groups[section]) >= 3 and len(source_counts) < 2:
+            raise ValueError(f"selection lacks publisher diversity: {section}")
     return {"items": len(by_id), "classified": len(visible_urls), "edition": str(edition_id),
             "selected": {section: len(groups[section]) for section in SECTIONS}}
 
