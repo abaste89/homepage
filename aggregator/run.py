@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import hashlib
 import json
 from pathlib import Path
 
@@ -78,6 +79,8 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
     # Ordinary ingestion does not reshuffle an edition. A change in eligibility
     # regenerates it, so cached/retained items don't keep obsolete sections.
     scope_signature = source_scope_signature(config["sources"])
+    interest_profile = json.loads((ROOT / "interest-profile.json").read_text(encoding="utf-8"))
+    profile_signature = hashlib.sha256(json.dumps(interest_profile, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:20]
     by_id = {item["id"]: item for item in items_doc["items"]}
     state_path = data / "ingestion-state.json"
     state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
@@ -90,8 +93,10 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
             issue_enriched = True
     if issue_enriched:
         _atomic_json(items_path, items_doc)
-    if (not edition or edition.get("selection_version") != "section-day-v1"
-            or edition.get("source_scope_signature") != scope_signature or not references_current(edition, by_id, issues)):
+    if (not edition or edition.get("selection_version") != "section-day-v2"
+            or edition.get("source_scope_signature") != scope_signature
+            or edition.get("interest_profile_signature") != profile_signature
+            or not references_current(edition, by_id, issues)):
         # The edition being replaced is not prior exposure for its own rotation.
         previous = rotation_before(history, data, by_id, day)
         if edition and edition.get("selection_version") == "section-week-v4":
@@ -104,13 +109,14 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
                 item = by_id.get(item_id, {})
                 if item.get("source_id") and item.get("section"):
                     previous["last_featured"].setdefault(item["section"], {})[item["source_id"]] = day
-        edition = select_edition(by_id.values(), previous, now, current_issues=issues)
+        edition = select_edition(by_id.values(), previous, now, current_issues=issues, interest_profile=interest_profile)
         edition["issue_period_by_item"] = {
             item_id: issues[by_id[item_id]["source_id"]]["period"] for item_id in edition["selected_ids"]
             if by_id[item_id].get("issue_url") == issues.get(by_id[item_id]["source_id"], {}).get("url")
             and not by_id[item_id].get("published_at")
         }
         edition["source_scope_signature"] = scope_signature
+        edition["interest_profile_signature"] = profile_signature
         edition_path.parent.mkdir(parents=True, exist_ok=True)
         _atomic_json(edition_path, edition)
         for item_id in edition["selected_ids"]:

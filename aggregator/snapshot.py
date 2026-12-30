@@ -33,6 +33,8 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
             raise ValueError(f"invalid publication date: {item_id}")
         if row.get("access") not in {"free", "restricted", "unknown"}:
             raise ValueError(f"invalid access state: {item_id}")
+        if "description" in row and (not isinstance(row["description"], str) or len(row["description"]) > 500):
+            raise ValueError(f"invalid publisher description: {item_id}")
         if section := row.get("section"):
             if not spec.get("enabled") or not permitted_section(spec, section) or url in visible_urls:
                 raise ValueError(f"duplicate or disallowed feed assignment: {item_id}")
@@ -48,7 +50,7 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
     edition = read_json(path / "latest-edition.json")
     edition_id = dt.date.fromisoformat(edition["edition_id"])
     version = edition.get("selection_version")
-    if version not in {"section-week-v4", "section-day-v1"}:
+    if version not in {"section-week-v4", "section-day-v1", "section-day-v2"}:
         raise ValueError("unknown edition version")
     if version == "section-week-v4" and edition_id.weekday() != 0:
         raise ValueError("legacy edition must use a Monday archive")
@@ -57,7 +59,7 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
     start, end = [parse_date(edition.get(field)) for field in ("window_start", "window_end")]
     if not start or not end or start >= end:
         raise ValueError("invalid edition window")
-    if version == "section-day-v1" and end != paris_six_am(edition_id).isoformat().replace("+00:00", "Z"):
+    if version in {"section-day-v1", "section-day-v2"} and end != paris_six_am(edition_id).isoformat().replace("+00:00", "Z"):
         raise ValueError("daily edition must close at 06:00 Paris")
     groups, reserves = edition["selected_by_section"], edition["reserves_by_section"]
     generated = parse_date(edition.get("generated_at"))

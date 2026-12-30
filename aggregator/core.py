@@ -22,6 +22,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any, Iterable
 
+from aggregator.relevance import compile_profile, score_item
+
 UTC = dt.timezone.utc
 MAX_RESPONSE = 2_000_000
 USER_AGENT = "homepage-publication-aggregator/1.0 (+static personal reading index)"
@@ -190,6 +192,12 @@ def parse_feed(payload: bytes, source: dict[str, Any], fetched_at: str | None = 
         published = parse_date(first("published", "pubdate", "date"))
         author = clean_text(first("creator", "author", "name"), 160)
         publisher_categories = [clean_text(value, 100) for value in fields.get("category", []) if clean_text(value, 100)]
+        # Only publisher-supplied short metadata, never feed content:encoded or
+        # article bodies. Reject long descriptions rather than truncating an
+        # article into an accidental stored excerpt.
+        description = clean_text(first("description", "summary", "subtitle"), 501)
+        if len(description) > 500:
+            description = ""
         if not feed_item_permitted(source, url, publisher_categories):
             continue
         section, kind = classify_feed_item(source, title, publisher_categories)
@@ -204,6 +212,7 @@ def parse_feed(payload: bytes, source: dict[str, Any], fetched_at: str | None = 
             "source": source["name"], "title": title, "url": url, "author": author or None,
             "published_at": published, "first_seen_at": fetched_at or dt.datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
             "section": section, "kind": kind, "publisher_categories": publisher_categories, "access": access,
+            **({"description": description} if description else {}),
         })
     return results
 
@@ -756,7 +765,8 @@ def current_literary_issues(sources: Iterable[dict[str, Any]], state: dict[str, 
 
 
 def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now: dt.datetime, slots: int = 4,
-                   *, current_issues: dict[str, dict[str, str]] | None = None) -> dict[str, Any]:
+                   *, current_issues: dict[str, dict[str, str]] | None = None,
+                   interest_profile: dict[str, Any] | None = None) -> dict[str, Any]:
     """Choose four distinct-publication articles for a fixed Paris 06:00 day."""
     if not 3 <= slots <= 5:
         raise ValueError("slots must be between 3 and 5")
@@ -768,6 +778,10 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
     edition_id = day.isoformat()
     # A source may expose the same canonical item through more than one path.
     by_id = {item["id"]: item for item in items if item.get("id")}
+    vocabulary = compile_profile(interest_profile) if interest_profile else None
+    relevance = ({item_id: score_item(item, interest_profile, compiled=vocabulary).value
+                  for item_id, item in by_id.items() if item.get("section") in ("politics", "culture", "literature")}
+                 if interest_profile else {})
     last = history.get("last_featured", {})
     featured_items = history.get("last_featured_items", {})
     current_issues = current_issues or {}
@@ -807,23 +821,37 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
         selected: list[dict[str, Any]] = []
         chosen_sources: set[str] = set()
 
-        # Two newest eligible items from distinct sources, then rotate source
-        # exposure while using recency (newest first) and ID as stable tie-breaks.
-        for item in primary:
-            source_id = item.get("source_id", "")
-            if source_id not in chosen_sources and item["id"] not in used_ids:
-                selected.append(item)
-                chosen_sources.add(source_id)
-                if len(selected) == min(2, slots):
-                    break
-        for item in sorted(primary, key=lambda row: rotation_key(section, row)):
-            source_id = item.get("source_id", "")
-            if len(selected) >= slots:
+        def pick(pool: list[dict[str, Any]]) -> bool:
+            for row in pool:
+                if row.get("source_id", "") not in chosen_sources and row["id"] not in used_ids:
+                    selected.append(row)
+                    chosen_sources.add(row.get("source_id", ""))
+                    return True
+            return False
+
+        # Two evidence-backed choices; never invent matches from a poetic
+        # title or make relevance the only route into an edition.
+        strong = sorted((row for row in primary if relevance.get(row["id"], 0) >= 5),
+                        key=lambda row: (-relevance[row["id"]], *rotation_key(section, row)))
+        for _ in range(min(2, slots)):
+            if not pick(strong):
                 break
-            if source_id in chosen_sources or item["id"] in used_ids:
-                continue
-            selected.append(item)
-            chosen_sources.add(source_id)
+        # One fresh/broad item irrespective of its interest score.
+        if len(selected) < slots:
+            pick(sorted(primary, key=recent_key))
+        # Date-seeded discovery emphasizes unseen publishers and usually avoids
+        # strong matches; it cannot change on a reload of the same day's JSON.
+        def discovery_key(row: dict[str, Any]) -> tuple:
+            seed = f"{edition_id}:{section}:{row['id']}".encode("utf-8")
+            lottery = hashlib.sha256(seed).hexdigest()
+            return (relevance.get(row["id"], 0) >= 5,
+                    {"free": 0, "restricted": 2}.get(row.get("access"), 1),
+                    last.get(section, {}).get(row.get("source_id", ""), "0000-00-00"), lottery)
+        if len(selected) < slots:
+            pick(sorted(primary, key=discovery_key))
+        # Fill sparse slots through rotated, eligible publications.
+        while len(selected) < slots and pick(sorted(primary, key=lambda row: rotation_key(section, row))):
+            pass
 
         older_literature: list[dict[str, Any]] = []
         if section == "literature" and len(selected) < slots:
@@ -890,7 +918,7 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
         "reserves_by_section": reserves_by_section,
         "selected_ids": selected_flat,
         "reserve_ids": reserve_flat,
-        "selection_version": "section-day-v1",
+        "selection_version": "section-day-v2",
         "missing_sections": [section for section in sections if not selected_by_section[section]],
         "status": "generated" if selected_flat else "not_generated",
     }

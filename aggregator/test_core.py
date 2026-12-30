@@ -207,7 +207,7 @@ class CoreTests(unittest.TestCase):
                     items.append({"id": f"{section}-{source}-{n}", "source_id": f"s{source}", "section": section, "published_at": d})
         edition = select_edition(items, {}, now, slots=5)
         self.assertEqual(edition, select_edition(items, {}, now, slots=5))
-        self.assertEqual(edition["selection_version"], "section-day-v1")
+        self.assertEqual(edition["selection_version"], "section-day-v2")
         self.assertEqual(edition["window_start"], "2026-12-21T05:00:00Z")
         self.assertEqual(edition["window_end"], "2026-12-28T05:00:00Z")
         selected = edition["selected_ids"]

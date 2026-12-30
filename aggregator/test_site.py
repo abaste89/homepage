@@ -22,6 +22,20 @@ class SiteStagingTests(unittest.TestCase):
             self.assertNotIn("CHECKPOINT.md", files)
             self.assertNotIn("aggregator/data/ingestion-state.json", files)
 
+    def test_interest_descriptions_remain_only_in_durable_metadata(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            durable = base / "durable"
+            shutil.copytree(ROOT / "aggregator" / "data", durable)
+            record = durable / "items.json"
+            doc = json.loads(record.read_text(encoding="utf-8"))
+            doc["items"][0]["description"] = "Short publisher-supplied metadata only."
+            record.write_text(json.dumps(doc), encoding="utf-8")
+            stage_site(durable, base / "public")
+            public = json.loads((base / "public" / "aggregator" / "data" / "items.json").read_text(encoding="utf-8"))
+            self.assertNotIn("description", public["items"][0])
+            self.assertIn("description", doc["items"][0])
+
     def test_persist_preserves_full_history_and_rejects_regression(self):
         with tempfile.TemporaryDirectory() as tmp:
             base = Path(tmp)

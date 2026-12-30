@@ -37,7 +37,15 @@ def stage_site(snapshot: Path, output: Path, root: Path = ROOT) -> dict:
             source = snapshot / name
             if not source.is_file() or source.is_symlink():
                 raise ValueError(f"missing or linked public snapshot: {name}")
-            shutil.copy2(source, data / name)
+            if name == "items.json":
+                document = json.loads(source.read_text(encoding="utf-8"))
+                # Short publisher descriptions inform selection, but do not
+                # become displayed excerpts or public artifact metadata.
+                for item in document["items"]:
+                    item.pop("description", None)
+                (data / name).write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            else:
+                shutil.copy2(source, data / name)
         (output / ".nojekyll").touch()
     except Exception:
         shutil.rmtree(output)

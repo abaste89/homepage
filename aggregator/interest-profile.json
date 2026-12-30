@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "about": "Editable public-interest vocabulary, not personal notes. Phrases weigh more than isolated words; tags match only publisher labels. No browsing history is used.",
+  "families": {
+    "materiality_objects": {
+      "phrases_en": ["material culture", "material history", "object biography", "material traces", "industrial waste", "archaeology of objects"],
+      "phrases_fr": ["culture matérielle", "histoire matérielle", "biographie des objets", "traces matérielles", "déchets industriels"],
+      "terms_en": ["matter", "substance", "residue", "dust", "debris", "decay", "preservation", "artefact", "surface", "circulation"],
+      "terms_fr": ["matière", "substance", "résidu", "poussière", "débris", "décomposition", "conservation", "artefact", "surface"],
+      "tags_en": ["materiality", "material culture", "objects"], "tags_fr": ["matérialité", "patrimoine matériel", "objets"]
+    },
+    "space_enclosure": {
+      "phrases_en": ["vernacular architecture", "urban archaeology", "abandoned spaces", "domestic interiors", "built environment", "architecture of enclosure"],
+      "phrases_fr": ["architecture vernaculaire", "archéologie urbaine", "espaces abandonnés", "intérieurs domestiques", "environnement bâti"],
+      "terms_en": ["architecture", "threshold", "boundary", "enclosure", "ruins", "dwelling", "interior"],
+      "terms_fr": ["architecture", "seuil", "frontière", "enclos", "ruines", "habitat", "intérieur"],
+      "tags_en": ["architecture", "urbanism"], "tags_fr": ["architecture", "urbanisme"]
+    },
+    "media_technology": {
+      "phrases_en": ["media archaeology", "obsolete media", "analogue technology", "digital preservation", "signal processing", "technological infrastructure", "network protocols"],
+      "phrases_fr": ["archéologie des médias", "médias obsolètes", "technologies analogiques", "préservation numérique", "infrastructures techniques", "protocoles réseau"],
+      "terms_en": ["recording", "archive", "network", "signal", "interface", "protocol", "glitch", "infrastructure"],
+      "terms_fr": ["enregistrement", "archive", "réseau", "signal", "interface", "protocole", "bogue", "infrastructure"],
+      "tags_en": ["media studies", "media archaeology", "digital archives"], "tags_fr": ["études des médias", "archives numériques"]
+    },
+    "perception_experience": {
+      "phrases_en": ["embodied perception", "sensory experience", "conditions of experience", "affective atmosphere", "politics of attention"],
+      "phrases_fr": ["perception incarnée", "expérience sensorielle", "conditions de l'expérience", "atmosphère affective", "politique de l'attention"],
+      "terms_en": ["phenomenology", "embodiment", "attention", "atmosphere", "sensation", "affect", "mediation"],
+      "terms_fr": ["phénoménologie", "incarnation", "attention", "atmosphère", "sensation", "affect", "médiation"],
+      "tags_en": ["phenomenology", "affect theory"], "tags_fr": ["phénoménologie", "théorie des affects"]
+    },
+    "sound_listening": {
+      "phrases_en": ["field recording", "acoustic ecology", "sound technologies", "history of listening", "sonic art", "sound studies", "materiality of sound"],
+      "phrases_fr": ["enregistrement de terrain", "écologie acoustique", "technologies du son", "histoire de l'écoute", "art sonore", "études sonores", "matérialité du son"],
+      "terms_en": ["listening", "soundscape", "voice", "silence", "transmission", "acoustics", "sonic"],
+      "terms_fr": ["écoute", "paysage sonore", "voix", "silence", "transmission", "acoustique", "sonore"],
+      "tags_en": ["sound art", "sound studies", "field recording"], "tags_fr": ["art sonore", "création sonore", "écologie sonore"]
+    },
+    "ecology_elements": {
+      "phrases_en": ["environmental infrastructure", "ecological interdependence", "toxic waste", "water politics", "extractive industry", "elemental media"],
+      "phrases_fr": ["infrastructures environnementales", "interdépendance écologique", "déchets toxiques", "politique de l'eau", "industrie extractive", "médias élémentaires"],
+      "terms_en": ["atmosphere", "water", "air", "geology", "sediment", "pollution", "toxicity", "extraction"],
+      "terms_fr": ["atmosphère", "eau", "air", "géologie", "sédiment", "pollution", "toxicité", "extraction"],
+      "tags_en": ["ecology", "environmental history"], "tags_fr": ["écologie", "histoire environnementale"]
+    },
+    "absence_temporality": {
+      "phrases_en": ["lost archives", "fragmented archives", "archival recovery", "material persistence", "traces of absence", "cultural memory"],
+      "phrases_fr": ["archives perdues", "archives fragmentées", "récupération des archives", "persistance matérielle", "traces de l'absence", "mémoire culturelle"],
+      "terms_en": ["disappearance", "trace", "memory", "haunting", "uncertainty", "repetition", "absence"],
+      "terms_fr": ["disparition", "trace", "mémoire", "hantise", "incertitude", "répétition", "absence"],
+      "tags_en": ["memory studies", "archival recovery"], "tags_fr": ["études de la mémoire", "archives"]
+    },
+    "philosophy_theory": {
+      "phrases_en": ["new materialism", "political economy", "critical theory", "technological determinism", "economic determinism", "affect theory", "relational ontology"],
+      "phrases_fr": ["nouveau matérialisme", "économie politique", "théorie critique", "déterminisme technologique", "déterminisme économique", "théorie des affects", "ontologie relationnelle"],
+      "terms_en": ["materialism", "ontology", "relationality", "phenomenology", "mediation", "posthumanism", "cybernetics"],
+      "terms_fr": ["matérialisme", "ontologie", "relationnalité", "phénoménologie", "médiation", "posthumanisme", "cybernétique"],
+      "tags_en": ["philosophy", "critical theory"], "tags_fr": ["philosophie", "théorie critique"]
+    },
+    "religion_ritual": {
+      "phrases_en": ["religious dissent", "sacred material culture", "religious heterodoxy", "ritual objects", "folk magic", "hermetic tradition"],
+      "phrases_fr": ["dissidence religieuse", "culture matérielle sacrée", "hétérodoxie religieuse", "objets rituels", "magie populaire", "tradition hermétique"],
+      "terms_en": ["mysticism", "prophecy", "liturgy", "ritual", "alchemy", "folklore", "magic", "hermeticism"],
+      "terms_fr": ["mysticisme", "prophétie", "liturgie", "rituel", "alchimie", "folklore", "magie", "hermétisme"],
+      "tags_en": ["religious history", "esotericism", "folklore"], "tags_fr": ["histoire religieuse", "ésotérisme", "folklore"]
+    },
+    "social_material_history": {
+      "phrases_en": ["industrial heritage", "working class history", "labour history", "everyday life", "vernacular culture", "history of craft"],
+      "phrases_fr": ["patrimoine industriel", "histoire ouvrière", "histoire du travail", "vie quotidienne", "culture vernaculaire", "histoire des métiers"],
+      "terms_en": ["archaeology", "craft", "industry", "labour", "heritage", "artefacts", "worker"],
+      "terms_fr": ["archéologie", "artisanat", "industrie", "travail", "patrimoine", "ouvrier", "ouvrière"],
+      "tags_en": ["social history", "industrial history"], "tags_fr": ["histoire sociale", "histoire industrielle"]
+    },
+    "historical_radicalism": {
+      "phrases_en": ["popular revolt", "religious dissent", "radical movements", "common land", "alternative social formations", "peasant uprisings"],
+      "phrases_fr": ["révolte populaire", "dissidence religieuse", "mouvements radicaux", "terres communes", "formations sociales alternatives", "soulèvements paysans"],
+      "terms_en": ["revolution", "commons", "enclosure", "property", "levellers", "diggers", "ranters"],
+      "terms_fr": ["révolution", "communs", "enclosure", "propriété", "niveleurs", "bêcheux", "révoltés"],
+      "tags_en": ["radical history", "commons"], "tags_fr": ["histoire radicale", "communs"]
+    },
+    "mediterranean_studies": {
+      "phrases_en": ["maritime cultures", "mediterranean history", "colonial empire", "cultural exchange", "maritime migration", "decolonial history"],
+      "phrases_fr": ["cultures maritimes", "histoire méditerranéenne", "empire colonial", "échanges culturels", "migrations maritimes", "histoire décoloniale"],
+      "terms_en": ["mediterranean", "maritime", "migration", "empire", "colonialism", "decolonisation", "decolonization"],
+      "terms_fr": ["méditerranée", "maritime", "migration", "empire", "colonialisme", "décolonisation"],
+      "tags_en": ["mediterranean studies", "colonial history"], "tags_fr": ["études méditerranéennes", "histoire coloniale"]
+    },
+    "death_mourning": {
+      "phrases_en": ["funerary practices", "material culture of death", "ritual mourning", "ancestor veneration", "burial grounds"],
+      "phrases_fr": ["pratiques funéraires", "culture matérielle de la mort", "rituels de deuil", "culte des ancêtres", "lieux de sépulture"],
+      "terms_en": ["death", "mourning", "relic", "burial", "ancestor", "mortality", "remembrance"],
+      "terms_fr": ["mort", "deuil", "relique", "sépulture", "ancêtre", "mortalité", "commémoration"],
+      "tags_en": ["death studies", "funerary art"], "tags_fr": ["études de la mort", "art funéraire"]
+    },
+    "experimental_arts": {
+      "phrases_en": ["experimental fiction", "prose poetry", "hybrid writing", "artists films", "experimental cinema", "conceptual art", "interdisciplinary practice", "sound art"],
+      "phrases_fr": ["fiction expérimentale", "poésie en prose", "écriture hybride", "films d'artistes", "cinéma expérimental", "art conceptuel", "pratiques interdisciplinaires", "art sonore"],
+      "terms_en": ["installation", "avant-garde", "experimental", "hybrid", "conceptual"],
+      "terms_fr": ["installation", "avant-garde", "expérimental", "hybride", "conceptuel"],
+      "tags_en": ["experimental literature", "artists film", "installation art"], "tags_fr": ["littérature expérimentale", "film d'artiste", "art d'installation"]
+    },
+    "structural_politics": {
+      "phrases_en": ["organised labour", "organized labor", "collective struggles", "anti-colonial struggles", "technological power", "working class movement", "capitalist organisation", "surveillance capitalism"],
+      "phrases_fr": ["travail organisé", "luttes collectives", "luttes anticoloniales", "pouvoir technologique", "mouvement ouvrier", "organisation capitaliste", "capitalisme de surveillance"],
+      "terms_en": ["unions", "exploitation", "dispossession", "surveillance", "solidarity", "anticolonial", "collective"],
+      "terms_fr": ["syndicats", "exploitation", "dépossession", "surveillance", "solidarité", "anticolonial", "collectif"],
+      "tags_en": ["labor movement", "political economy", "anticolonial politics"], "tags_fr": ["mouvement syndical", "économie politique", "politique anticoloniale"]
+    }
+  }
+}
