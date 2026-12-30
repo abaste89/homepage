@@ -1,5 +1,9 @@
 # Publication updates — production operations
 
+## Current editorial correction · 30 December 2026
+
+The live `section-day-v3` 4/4/4 homepage correction deployed from reviewed `main` commit `42380ea9` through [read-only preview 52772049050](https://github.com/abaste89/homepage/actions/runs/52772049050) and [controlled production 52772490519](https://github.com/abaste89/homepage/actions/runs/52772490519); both protected prepare and Pages deployment succeeded. The validated durable branch is `025d51a8`, a forward commit preserving all 713 item IDs and the December 28 archive. The live public JSON matches that commit, omits private descriptions, and contains 683 classified reader items including 63 Music entries. The old/new same-dataset comparison and mobile screenshot links are in [`CHECKPOINT.md`](../CHECKPOINT.md). Scheduled 06:17 Europe/Paris refresh and the `PUBLICATION_SCHEDULE_ENABLED=true` gate are unchanged. The checked-in seed and preview workflow's candidate are not substitutes for the newer durable branch on future migrations.
+
 ## Deployment shape and safeguards
 
 - Site: https://abaste89.github.io/homepage/ ; repository `abaste89/homepage`, default branch `main`. Pages source is **GitHub Actions** following the successful manual production run [52381472231](https://github.com/abaste89/homepage/actions/runs/52381472231) (680 retained / 650 classified items). Only reviewed `main` code is eligible for the protected `github-pages` environment. Keep its existing branch restriction (`main` only).
