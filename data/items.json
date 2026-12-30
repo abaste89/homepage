@@ -1,7 +1,63 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T19:55:47Z",
+  "generated_at": "2026-12-30T06:16:42Z",
   "items": [
+    {
+      "id": "ad970e3ba58acdb3fb8b",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Institute for Studies on Latin American Art Names 2026 Grant Winners",
+      "url": "https://www.artforum.com/news/institute-for-studies-on-latin-american-art-2026-winners-1234766923/",
+      "author": "News Desk",
+      "published_at": "2026-12-29T20:52:50Z",
+      "first_seen_at": "2026-12-30T06:16:42Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "News",
+        "grants",
+        "Institute for Studies on Latin American Art"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "dfa591f1dced36d1818d",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Nazi-Looted Masterpiece Seized from Florida Museum Bound for Auction",
+      "url": "https://www.artforum.com/news/nazi-looted-masterpiece-seized-from-museum-goes-to-auction-1234766925/",
+      "author": "News Desk",
+      "published_at": "2026-12-29T20:14:17Z",
+      "first_seen_at": "2026-12-30T06:16:42Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "News",
+        "auctions",
+        "christie's",
+        "Girolamo Romanino",
+        "provenance"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "b8b836ee7a8c4130cac8",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Giant Mosaic Discovered at “First” Ancient Greek University",
+      "url": "https://www.artforum.com/news/giant-mosaic-discovered-at-ancient-greek-university-1234766885/",
+      "author": "News Desk",
+      "published_at": "2026-12-29T16:59:17Z",
+      "first_seen_at": "2026-12-30T06:16:42Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "News",
+        "Ancient Greece",
+        "Archaeology"
+      ],
+      "access": "unknown"
+    },
     {
       "id": "28d69ce54db5e8fff0b8",
       "source_id": "novara",
@@ -24,6 +80,41 @@
       "access": "unknown"
     },
     {
+      "id": "8e9d478aad5deae2b77c",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Chulayarnnon Siriphol Wins Hans Nefken Foundation’s 2026 Moving Image Commission",
+      "url": "https://www.artforum.com/news/chulayarnnon-siriphol-hans-nefken-foundations-commission-1234766875/",
+      "author": "News Desk",
+      "published_at": "2026-12-29T16:04:40Z",
+      "first_seen_at": "2026-12-30T06:16:42Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "News",
+        "Chulayarnnon Siriphol",
+        "Hans Nefken Foundation Moving Image Commission",
+        "M+",
+        "Mori Art Museum",
+        "Singapore Art Museum"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "cd360f30833d29c9844a",
+      "source_id": "larb",
+      "source": "Los Angeles Review of Books",
+      "title": "Blood, Mud, and Microchip",
+      "url": "https://lareviewofbooks.org/article/carolina-ebeid-hide-poetry-edward-salem-ana-mendieta/",
+      "author": null,
+      "published_at": "2026-12-29T16:00:00Z",
+      "first_seen_at": "2026-12-30T06:16:42Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-30T06:16:42Z"
+    },
+    {
       "id": "356cd02d0b977103deb7",
       "source_id": "novara",
       "source": "Novara Media",
@@ -42,6 +133,20 @@
         "United States"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "0eaaf510e2d5927bb295",
+      "source_id": "larb",
+      "source": "Los Angeles Review of Books",
+      "title": "Prisons of Emancipation",
+      "url": "https://lareviewofbooks.org/article/public-access-afterworld-jane-schoenbrun-camp-miasma/",
+      "author": null,
+      "published_at": "2026-12-29T13:30:00Z",
+      "first_seen_at": "2026-12-30T06:16:42Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-30T06:16:42Z"
     },
     {
       "id": "747fbfa5462ec6184ab8",
@@ -337,6 +442,45 @@
       "metadata_checked": "2026-12-29T19:55:47Z"
     },
     {
+      "id": "97fe7e33b6b5918f362f",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Gianfranco Benedetti, Champion of Arte Povera, Dead at 77",
+      "url": "https://www.artforum.com/news/gianfranco-benedetti-champion-of-arte-povera-dies-at-77-1234766750/",
+      "author": "News Desk",
+      "published_at": "2026-12-28T22:07:03Z",
+      "first_seen_at": "2026-12-30T06:16:42Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "News",
+        "Gianfranco Benedetti",
+        "OBITUARIES"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ec22a94c11d52d3e21cf",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Russian Drones Hit Ukraine’s Dnipro Center for Contemporary Culture",
+      "url": "https://www.artforum.com/news/russian-drones-ukraines-dnipro-center-for-culture-1234766851/",
+      "author": "News Desk",
+      "published_at": "2026-12-28T21:23:08Z",
+      "first_seen_at": "2026-12-30T06:16:42Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "News",
+        "Dnipro Center for Contemporary Culture",
+        "Russia",
+        "Ukraine"
+      ],
+      "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T20:42:12Z",
       "id": "4dff8e441f2606795e9c",
       "source_id": "artforum",
       "source": "Artforum",
@@ -344,9 +488,7 @@
       "url": "https://www.artforum.com/news/hidden-crucifix-painting-discovered-at-gilcrease-museum-1234766836/",
       "author": "News Desk",
       "published_at": "2026-12-28T19:43:18Z",
-      "first_seen_at": "2026-12-28T20:42:12Z",
       "section": "culture",
-      "kind": null,
       "publisher_categories": [
         "News",
         "Gilcrease Museum"
@@ -402,6 +544,8 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T20:42:12Z",
       "id": "ac159588fd8cd74d2292",
       "source_id": "artforum",
       "source": "Artforum",
@@ -409,9 +553,7 @@
       "url": "https://www.artforum.com/news/museum-for-african-diasporic-art-to-open-in-miami-jail-1234766693/",
       "author": "News Desk",
       "published_at": "2026-12-28T15:57:20Z",
-      "first_seen_at": "2026-12-28T20:42:12Z",
       "section": "culture",
-      "kind": null,
       "publisher_categories": [
         "News",
         "Capital Projects",
@@ -420,6 +562,8 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T20:42:12Z",
       "id": "09c5b05f5b792b892c8e",
       "source_id": "artforum",
       "source": "Artforum",
@@ -427,9 +571,7 @@
       "url": "https://www.artforum.com/news/london-mayor-sadiq-khan-trustee-of-british-museum-1234766702/",
       "author": "News Desk",
       "published_at": "2026-12-28T15:53:21Z",
-      "first_seen_at": "2026-12-28T20:42:12Z",
       "section": "culture",
-      "kind": null,
       "publisher_categories": [
         "News",
         "British Museum",
@@ -456,6 +598,8 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T20:42:12Z",
       "id": "862f978f1d6486c461c3",
       "source_id": "artforum",
       "source": "Artforum",
@@ -463,9 +607,7 @@
       "url": "https://www.artforum.com/news/stefano-rabolli-pansera-to-exit-bangkok-kunsthalle-1234766689/",
       "author": "News Desk",
       "published_at": "2026-12-28T15:39:10Z",
-      "first_seen_at": "2026-12-28T20:42:12Z",
       "section": "culture",
-      "kind": null,
       "publisher_categories": [
         "News",
         "Bangkok Kunsthalle",
@@ -517,16 +659,16 @@
       "access": "unknown"
     },
     {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T20:42:12Z",
       "id": "4cca4a58f29513fb2b0f",
       "source_id": "larb",
       "source": "Los Angeles Review of Books",
       "title": "Telling Stories or the Wet Kiss of Silence",
       "url": "https://lareviewofbooks.org/article/julian-delgado-lopera-pretend-youre-dead-carry-you/",
-      "author": null,
       "published_at": "2026-12-28T13:30:00Z",
-      "first_seen_at": "2026-12-28T20:42:12Z",
       "section": "culture",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-28T20:42:12Z"
     },
@@ -2577,6 +2719,20 @@
       "access": "unknown"
     },
     {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "751c62e6d7e1827685ae",
+      "source_id": "larb",
+      "source": "Los Angeles Review of Books",
+      "title": "Senses of an Ending",
+      "url": "https://lareviewofbooks.org/article/jane-austen-sense-and-sensibility-georgia-oakley-adaptation/",
+      "published_at": "2026-12-19T13:30:00Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-30T06:16:42Z"
+    },
+    {
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "e05749ab75b4c2f26d25",
@@ -2795,6 +2951,20 @@
         "work"
       ],
       "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "12dd9e8ddf3ac762fef4",
+      "source_id": "larb",
+      "source": "Los Angeles Review of Books",
+      "title": "Change Is the Only Constant",
+      "url": "https://lareviewofbooks.org/article/lee-krasner-past-continuous-metropolitan-museum-art-pollock/",
+      "published_at": "2026-12-18T13:30:00Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-30T06:16:42Z"
     },
     {
       "section": null,
@@ -6676,6 +6846,20 @@
       "access": "unknown"
     },
     {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "61ebcefc79faf1ea2b4a",
+      "source_id": "larb",
+      "source": "Los Angeles Review of Books",
+      "title": "It’s a Mad, Bad, Misogynistic World",
+      "url": "https://lareviewofbooks.org/article/need-megan-mostyn-brown-cannibal-horror-femgore-consumption/",
+      "published_at": "2026-11-02T16:00:00Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-30T06:16:42Z"
+    },
+    {
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
       "id": "6366b061cb0159799a8f",
@@ -6938,6 +7122,20 @@
       "section": "culture",
       "access": "unknown",
       "metadata_checked": "2026-12-28T12:08:14Z"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "a13d544714f9bb2df561",
+      "source_id": "larb",
+      "source": "Los Angeles Review of Books",
+      "title": "She’s a Full-On Monet",
+      "url": "https://lareviewofbooks.org/article/citizen-kim-kardashian-jonathan-van-meter-biography-jenner/",
+      "published_at": "2026-10-27T15:00:00Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-30T06:16:42Z"
     },
     {
       "kind": null,
@@ -7563,6 +7761,20 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "188a6002fb2cf0c6eb49",
+      "source_id": "triple-ampersand",
+      "source": "&&&",
+      "title": "The Fold, the Grid & the Void",
+      "url": "https://tripleampersand.org/the-fold-the-grid-the-void/",
+      "author": "admin",
+      "published_at": "2026-10-03T12:33:08Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-30T06:16:42Z"
+    },
+    {
       "author": null,
       "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
@@ -7677,6 +7889,20 @@
     },
     {
       "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "1a55d2179ef9de688f3b",
+      "source_id": "triple-ampersand",
+      "source": "&&&",
+      "title": "Why The Dark Forest Theory of the Internet Is as Red as Communist China",
+      "url": "https://tripleampersand.org/dark-forest-theory-as-red-as-communist-china/",
+      "author": "admin",
+      "published_at": "2026-09-25T09:46:20Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-30T06:16:42Z"
+    },
+    {
+      "kind": null,
       "first_seen_at": "2026-12-28T11:57:46Z",
       "id": "703d2dae9e2554d46961",
       "source_id": "damage",
@@ -7702,6 +7928,20 @@
       "section": "culture",
       "publisher_categories": [],
       "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "7e5418262af2437d30f5",
+      "source_id": "larb",
+      "source": "Los Angeles Review of Books",
+      "title": "Please Tell Your Boyfriend to Resign",
+      "url": "https://lareviewofbooks.org/article/cockroach-party-india-student-protests-narendra-modi-hindutva/",
+      "published_at": "2026-09-19T12:30:00Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-30T06:16:42Z"
     },
     {
       "author": null,
@@ -7741,6 +7981,20 @@
       "published_at": "2026-09-18T10:18:17Z",
       "section": "politics",
       "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "f962c0f02ac73af1e238",
+      "source_id": "triple-ampersand",
+      "source": "&&&",
+      "title": "Lust to See: Rasa & Time-Given Beholding",
+      "url": "https://tripleampersand.org/lust-to-seeing-rasa-and-time-given-beholding/",
+      "author": "admin",
+      "published_at": "2026-09-18T08:44:38Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-30T06:16:42Z"
     },
     {
       "kind": null,
@@ -7811,6 +8065,20 @@
       "section": "culture",
       "publisher_categories": [],
       "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "351796758bbf786303d1",
+      "source_id": "triple-ampersand",
+      "source": "&&&",
+      "title": "Relocating Soft Power",
+      "url": "https://tripleampersand.org/relocating-soft-power/",
+      "author": "admin",
+      "published_at": "2026-09-10T07:56:23Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-30T06:16:42Z"
     },
     {
       "kind": null,
@@ -8016,6 +8284,20 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "0f3b182e0f59aacb4e23",
+      "source_id": "triple-ampersand",
+      "source": "&&&",
+      "title": "Sophie’s Choices: Freedom or Annihilation?",
+      "url": "https://tripleampersand.org/sophies-choices-freedom-or-annihilation/",
+      "author": "admin",
+      "published_at": "2026-08-28T13:13:26Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-30T06:16:42Z"
+    },
+    {
       "section": null,
       "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
@@ -8027,6 +8309,34 @@
       "author": "Liam Harrison",
       "published_at": "2026-08-28T10:31:17Z",
       "access": "unknown"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "b47c6124c5eaa91a448c",
+      "source_id": "larb",
+      "source": "Los Angeles Review of Books",
+      "title": "Have Moviegoers Been Suckered?",
+      "url": "https://lareviewofbooks.org/article/david-thomson-sudden-flicker-light-film-history-revisionist/",
+      "published_at": "2026-08-26T12:30:00Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-30T06:16:42Z"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "8e1fb30364181e362323",
+      "source_id": "triple-ampersand",
+      "source": "&&&",
+      "title": "A Mother Is Never Enough for Life on Mars: On Post-Planetary Ectogenesis",
+      "url": "https://tripleampersand.org/a-mother-is-never-enough-for-life-on-mars/",
+      "author": "admin",
+      "published_at": "2026-08-21T12:28:14Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-30T06:16:42Z"
     },
     {
       "kind": null,
@@ -9181,19 +9491,6 @@
       "published_at": null,
       "kind": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "f962c0f02ac73af1e238",
-      "source_id": "triple-ampersand",
-      "source": "&&&",
-      "title": "Lust to See: Rasa & Time-Given Beholding",
-      "url": "https://tripleampersand.org/lust-to-seeing-rasa-and-time-given-beholding/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
       "id": "f7db635249070a12eb37",
       "source_id": "grey-room",
       "source": "Grey Room",
@@ -9791,19 +10088,6 @@
       "published_at": null,
       "kind": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "b47c6124c5eaa91a448c",
-      "source_id": "larb",
-      "source": "Los Angeles Review of Books",
-      "title": "Have Moviegoers Been Suckered?",
-      "url": "https://lareviewofbooks.org/article/david-thomson-sudden-flicker-light-film-history-revisionist/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
       "id": "b428539282f0180ad4ac",
       "source_id": "tank",
       "source": "Tank",
@@ -9899,19 +10183,6 @@
       "author": null,
       "published_at": null,
       "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "a13d544714f9bb2df561",
-      "source_id": "larb",
-      "source": "Los Angeles Review of Books",
-      "title": "She’s a Full-On Monet",
-      "url": "https://lareviewofbooks.org/article/citizen-kim-kardashian-jonathan-van-meter-biography-jenner/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
       "first_seen_at": "2026-12-28T12:13:51Z",
       "id": "9fb2d785e627321d589f",
       "source_id": "brooklyn-rail",
@@ -9999,19 +10270,6 @@
       "source": "&&&",
       "title": "Sirat, Exocapital & Europe’s Beautiful Souls",
       "url": "https://tripleampersand.org/sirat-exocapital-europes-beautiful-souls/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "8e1fb30364181e362323",
-      "source_id": "triple-ampersand",
-      "source": "&&&",
-      "title": "A Mother Is Never Enough for Life on Mars: On Post-Planetary Ectogenesis",
-      "url": "https://tripleampersand.org/a-mother-is-never-enough-for-life-on-mars/",
       "section": "culture",
       "access": "unknown"
     },
@@ -10126,19 +10384,6 @@
     {
       "author": null,
       "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "7e5418262af2437d30f5",
-      "source_id": "larb",
-      "source": "Los Angeles Review of Books",
-      "title": "Please Tell Your Boyfriend to Resign",
-      "url": "https://lareviewofbooks.org/article/cockroach-party-india-student-protests-narendra-modi-hindutva/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
       "issue_period": "2026-12",
       "first_seen_at": "2026-12-28T12:08:14Z",
       "id": "7db30e42a3d484c029ff",
@@ -10231,19 +10476,6 @@
       "source": "The Brooklyn Rail",
       "title": "Doug Aitken: HOWL",
       "url": "https://brooklynrail.org/2026/12/artseen/doug-aitken-howl/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "751c62e6d7e1827685ae",
-      "source_id": "larb",
-      "source": "Los Angeles Review of Books",
-      "title": "Senses of an Ending",
-      "url": "https://lareviewofbooks.org/article/jane-austen-sense-and-sensibility-georgia-oakley-adaptation/",
       "section": "culture",
       "access": "unknown"
     },
@@ -10356,19 +10588,6 @@
       "source": "The Brooklyn Rail",
       "title": "Heidi Lau: Ouroboros",
       "url": "https://brooklynrail.org/2026/12/artseen/heidi-lau-ouroboros/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "61ebcefc79faf1ea2b4a",
-      "source_id": "larb",
-      "source": "Los Angeles Review of Books",
-      "title": "It’s a Mad, Bad, Misogynistic World",
-      "url": "https://lareviewofbooks.org/article/need-megan-mostyn-brown-cannibal-horror-femgore-consumption/",
       "section": "culture",
       "access": "unknown"
     },
@@ -10744,19 +10963,6 @@
       "published_at": null,
       "kind": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "351796758bbf786303d1",
-      "source_id": "triple-ampersand",
-      "source": "&&&",
-      "title": "Relocating Soft Power",
-      "url": "https://tripleampersand.org/relocating-soft-power/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
       "id": "343d0496fab8137b4534",
       "source_id": "larb",
       "source": "Los Angeles Review of Books",
@@ -11030,32 +11236,6 @@
       "author": null,
       "published_at": null,
       "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "1a55d2179ef9de688f3b",
-      "source_id": "triple-ampersand",
-      "source": "&&&",
-      "title": "Why The Dark Forest Theory of the Internet Is as Red as Communist China",
-      "url": "https://tripleampersand.org/dark-forest-theory-as-red-as-communist-china/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "188a6002fb2cf0c6eb49",
-      "source_id": "triple-ampersand",
-      "source": "&&&",
-      "title": "The Fold, the Grid & the Void",
-      "url": "https://tripleampersand.org/the-fold-the-grid-the-void/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
       "first_seen_at": "2026-12-28T12:13:51Z",
       "id": "187116b207b66f6abd9d",
       "source_id": "bomb",
@@ -11098,19 +11278,6 @@
       "author": null,
       "published_at": null,
       "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "12dd9e8ddf3ac762fef4",
-      "source_id": "larb",
-      "source": "Los Angeles Review of Books",
-      "title": "Change Is the Only Constant",
-      "url": "https://lareviewofbooks.org/article/lee-krasner-past-continuous-metropolitan-museum-art-pollock/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
       "first_seen_at": "2026-12-28T12:13:51Z",
       "id": "119c53ad252b8e487ff9",
       "source_id": "brooklyn-rail",
@@ -11130,19 +11297,6 @@
       "source": "Tank",
       "title": "La stampa",
       "url": "https://tank.tv/magazine/issue-109/fashion/fine-jewellery",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "0f3b182e0f59aacb4e23",
-      "source_id": "triple-ampersand",
-      "source": "&&&",
-      "title": "Sophie’s Choices: Freedom or Annihilation?",
-      "url": "https://tripleampersand.org/sophies-choices-freedom-or-annihilation/",
       "section": "culture",
       "access": "unknown"
     },
