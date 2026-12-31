@@ -53,7 +53,7 @@ jobs:
         run: python -m aggregator.validate_sources
 
       - name: Build and validate a candidate without replacing the baseline
-        run: python -m aggregator.snapshot --output publication-candidate
+        run: python -m aggregator.snapshot --output publication-candidate --editorial-candidate
 
       - name: Stage the exact public site package without deploying
         run: python -m ops.build_publication_site --from publication-candidate --output publication-site
