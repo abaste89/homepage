@@ -1,6 +1,12 @@
 # Publication aggregator — production rollout checkpoint
 
-## Review-only editorial calibration · 2026-12-31
+## Editorial v4 live trial · 2026-12-31
+
+- After explicit approval, [read-only preview 52934793044](https://github.com/abaste89/homepage/actions/runs/52934793044) passed and [due-only production 52935243092](https://github.com/abaste89/homepage/actions/runs/52935243092) deployed code `077858bc` through the protected Pages environment. The two workflow release paths now select v4 explicitly. GitHub Actions remains the Pages source, `main` is still the only permitted Pages branch, and `PUBLICATION_SCHEDULE_ENABLED=true` with the unchanged 06:17 Europe/Paris schedule. The expected next scheduled run is best effort; the manual release does not establish that a future scheduled run fired.
+- Production generated the 2026-12-31 edition at 09:56 Paris. Public data exactly matches durable commit `64878421` after removal of publisher descriptions; the prior 713 IDs and December 28/30 editions remain intact, with 23 records added by due polling. Verified live Chrome displays 12 items in three homepage sections and 706 items in the complete four-section reader, including 63 Music entries. The live Culture slate includes the Grey Room essay, Jacket2’s *The epistemic edge of poetic language*, and e-flux Journal’s *The Dead and the Commons*; the freshest slot differs from the frozen review proposal.
+- Offline rehearsal validated both the activation and selector-only rollback from a staged v4 snapshot, with no writes to the durable branch during rehearsal. To roll back editorial selection, remove the workflow flags but retain the v4 validator; see [production operations](ops/PUBLICATION-UPDATES.md).
+
+## Review-only editorial calibration · 2026-12-31 (pre-approval)
 
 - Development branch `editorial/calibration` is isolated. The v4 policy is opt-in for local staging; no branch push, workflow dispatch, deployment, schedule change or durable write was made. Production remains on the existing v3 path, with the original rollback safeguards.
 - Read both prior audits and replayed three selectors on the pinned last verified durable catalogue `025d51a8`. The [actual-title comparisons, fixture ranks and proposed twelve](docs/editorial-calibration.md) distinguish calendar-window effects from scoring and composition. The strict 24–30 December replay honestly shows five mornings before any verified snapshot. The additional seven available-catalogue days beginning 29 December use time-appropriate Git snapshots until the pin, then forward projections without imaginary ingestion or future TOC checks. The proposal for 31 December uses actual archive exposure, not simulated exposure.
