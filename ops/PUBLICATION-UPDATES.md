@@ -1,6 +1,12 @@
 # Publication updates — production operations
 
-## Current editorial correction · 30 December 2026
+## Editorial selector activation · 31 December 2026
+
+The approved v4 selection is wired explicitly via `--editorial-candidate` in the preview and both publisher workflow paths. The flag name remains so a selector rollback does not require restoring pre-v4 code. The underlying daily cutoff, 06:17 Paris schedule, source cadence, Pages safeguards and reader are unchanged. See the [editorial comparison](../docs/editorial-calibration.md) for the frozen proposal; ordinary due-source results can change the first live slate.
+
+**Selector-only rollback:** forward-revert the workflow activation (remove `--editorial-candidate` from preview and both production paths) while keeping v4 snapshot validation support on `main`. Run preview, then a controlled due-only publication. Do not revert straight to a pre-v4 validator while the durable branch carries a v4 edition. The offline rollback rehearsal on the last verified snapshot restored a v3 edition without losing retained IDs; its shorter window filled only one Literature slot. Keep the existing data and Pages recovery procedures below for failures unrelated to ranking.
+
+## Prior editorial correction · 30 December 2026
 
 The live `section-day-v3` 4/4/4 homepage correction deployed from reviewed `main` commit `42380ea9` through [read-only preview 52772049050](https://github.com/abaste89/homepage/actions/runs/52772049050) and [controlled production 52772490519](https://github.com/abaste89/homepage/actions/runs/52772490519); both protected prepare and Pages deployment succeeded. The validated durable branch is `025d51a8`, a forward commit preserving all 713 item IDs and the December 28 archive. The live public JSON matches that commit, omits private descriptions, and contains 683 classified reader items including 63 Music entries. The old/new same-dataset comparison and mobile screenshot links are in [`CHECKPOINT.md`](../CHECKPOINT.md). Scheduled 06:17 Europe/Paris refresh and the `PUBLICATION_SCHEDULE_ENABLED=true` gate are unchanged. The checked-in seed and preview workflow's candidate are not substitutes for the newer durable branch on future migrations.
 

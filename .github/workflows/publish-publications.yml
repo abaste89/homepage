@@ -63,9 +63,9 @@ jobs:
       - name: Stage and validate current publisher data
         run: |
           if [ "${{ github.event_name }}" = 'schedule' ] || [ "${{ inputs.due_only }}" = 'true' ]; then
-            python -m aggregator.snapshot --from publication-last/data --output publication-next --scheduled
+            python -m aggregator.snapshot --from publication-last/data --output publication-next --scheduled --editorial-candidate
           else
-            python -m aggregator.snapshot --from publication-last/data --output publication-next
+            python -m aggregator.snapshot --from publication-last/data --output publication-next --editorial-candidate
           fi
           python -m ops.build_publication_site --from publication-next --output publication-site
 

@@ -1,8 +1,8 @@
 # Editing homepage interests
 
-## Review-only editorial policy (v4)
+## Editorial policy (v4)
 
-The development candidate is **opt-in**. The production commands and existing workflow still use v3. Generate the pinned comparison and an optional sanitized review build with `python ops/editorial_replay.py --output docs/editorial-calibration.md --site <new-directory>`. For another already validated snapshot, use `python -m aggregator.snapshot --from <durable-data-copy> --output <new-candidate> --offline --editorial-candidate`, then `python -m ops.build_publication_site --from <new-candidate> --output <new-site>`. Before 06:00 Paris the latter deliberately preserves the previous edition; the pinned replay explicitly targets the next cutoff. No production dispatch is needed.
+The approved Pages workflow selects v4 explicitly with `--editorial-candidate`; direct commands without the flag still use v3. Generate the pinned comparison and an optional sanitized review build with `python ops/editorial_replay.py --output docs/editorial-calibration.md --site <new-directory>`. For another already validated snapshot, use `python -m aggregator.snapshot --from <durable-data-copy> --output <new-candidate> --offline --editorial-candidate`, then `python -m ops.build_publication_site --from <new-candidate> --output <new-site>`. Before 06:00 Paris the latter deliberately preserves the previous edition; the pinned replay explicitly targets the next cutoff. No production dispatch is needed.
 
 Edit [`editorial-policy.json`](editorial-policy.json) for the controls below. Invalid keys, values and publisher IDs fail closed. The fingerprint includes both policy and interest vocabulary; ordinary new records or later TOC checks do not reshuffle an existing v4 day. Source/section changes and genuinely invalid references still trigger replacement. A numbered issue provides a checked latest TOC, not a calendar date. A dated issue is screened against its own publisher month, and no article date is synthesized from either kind of issue proof.
 
@@ -22,9 +22,9 @@ Edit [`editorial-policy.json`](editorial-policy.json) for the controls below. In
 
 V4 compresses thematic hits, sharply caps tag-only support, and uses small, general evidence axes for meaningful intersections, not a bigger personal dictionary or feedback-title boosts. Form cues are modest priors: a survey with specific supporting evidence can outrank other pieces, and a publisher label or a “how” headline is not proof of quality. Sparse literature gets at most one thematic point and competes mainly by access, genre and publisher/issue variety; ambiguous genre stays unlabelled. All edits rank only the homepage. Free/unknown/restricted ordering is a bounded preference, not an access inference. Per-edition complementary families are rewarded through overlap deductions; previous publication and ID exposure matter separately. The stable discovery draw is keyed to the Paris edition, not clicks. Each section tries distinct sources before permitting two pieces from one publisher. Slots stay empty if the bounded pool is exhausted; an adaptive repeat is named in the edition record and replay rather than silently padded.
 
-See the [seven-day calibration, fixture dispositions, and proposed twelve](../docs/editorial-calibration.md). A normal launch still requires explicit approval and the controlled deployment process. No change to production v3 was made for this review.
+See the [seven-day calibration, fixture dispositions, and proposed twelve](../docs/editorial-calibration.md) and the [production and rollback procedure](../ops/PUBLICATION-UPDATES.md).
 
-## Production v3 (unchanged)
+## Legacy v3 scoring (rollback path)
 
 Edit [`interest-profile.json`](interest-profile.json) and commit your changes. The bilingual family lists are the only personalisation inputs: `phrases_en/fr` (precise related concepts), `terms_en/fr` (weaker standalone words), and `tags_en/fr` (only publisher category labels). Add themes, synonyms or French spellings there; there is no click tracking, remote model, individual dossier, or search-history signal. Run `python -m unittest discover -s aggregator -q` and a preview before releasing a change. The profile's content hash is stored in each edition; a deliberate change can rebuild today's edition, whereas ordinary new ingestion leaves today's selection untouched.
 
