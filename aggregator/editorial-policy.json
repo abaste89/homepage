@@ -1,0 +1,21 @@
+{
+  "culture_days": 90,
+  "culture_fallback_days": 180,
+  "culture_fallback_merit": 5.5,
+  "literature_days": 150,
+  "politics_news_days": 10,
+  "politics_analysis_days": 30,
+  "issue_months": 4,
+  "issue_verification_days": 45,
+  "avoid_repeat_days": 21,
+  "literature_min_repeat_days": 10,
+  "publication_preferences": {
+    "grey-room": 0.8,
+    "e-flux": 0.8,
+    "triple-ampersand": 0.8,
+    "jacket2": 0.8,
+    "spam": 0.8,
+    "tolka": 0.8,
+    "nplusone": 0.8
+  }
+}

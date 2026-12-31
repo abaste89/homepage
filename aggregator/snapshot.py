@@ -9,6 +9,7 @@ import tempfile
 from pathlib import Path
 
 from aggregator.core import allowed_host, canonical_url, current_literary_issues, paris_six_am, parse_date, permitted_section
+from aggregator.editorial import LIMITS, VERSION, stamp, verified_issues
 from aggregator.run import ROOT, refresh
 
 SECTIONS = ("politics", "culture", "literature")
@@ -50,7 +51,7 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
     edition = read_json(path / "latest-edition.json")
     edition_id = dt.date.fromisoformat(edition["edition_id"])
     version = edition.get("selection_version")
-    if version not in {"section-week-v4", "section-day-v1", "section-day-v2", "section-day-v3"}:
+    if version not in {"section-week-v4", "section-day-v1", "section-day-v2", "section-day-v3", VERSION}:
         raise ValueError("unknown edition version")
     if version == "section-week-v4" and edition_id.weekday() != 0:
         raise ValueError("legacy edition must use a Monday archive")
@@ -59,7 +60,7 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
     start, end = [parse_date(edition.get(field)) for field in ("window_start", "window_end")]
     if not start or not end or start >= end:
         raise ValueError("invalid edition window")
-    if version in {"section-day-v1", "section-day-v2", "section-day-v3"} and end != paris_six_am(edition_id).isoformat().replace("+00:00", "Z"):
+    if version != "section-week-v4" and end != paris_six_am(edition_id).isoformat().replace("+00:00", "Z"):
         raise ValueError("daily edition must close at 06:00 Paris")
     groups, reserves = edition["selected_by_section"], edition["reserves_by_section"]
     generated = parse_date(edition.get("generated_at"))
@@ -82,6 +83,18 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
     if (flattened != edition["selected_ids"] or reserve_ids != edition["reserve_ids"] or
             len(flattened + reserve_ids) != len(set(flattened + reserve_ids))):
         raise ValueError("flattened references or selection uniqueness failed")
+    evidence = edition.get("issue_evidence_by_item", {})
+    repeats = edition.get("adaptive_literature_repeats", {})
+    if version == VERSION:
+        undated_refs = {k for k in flattened + reserve_ids if not by_id.get(k, {}).get("published_at")}
+        periods = {k: evidence[k]["period"] for k in flattened if k in evidence and "period" in evidence[k]}
+        if not undated_refs <= set(evidence) <= set(flattened + reserve_ids) or periods != edition.get("issue_period_by_item"):
+            raise ValueError("edition issue evidence does not match undated references")
+        if not set(repeats) <= set(groups["literature"]) or any(
+            type(note.get("days_since")) is not int or not 7 <= note["days_since"] < 30 or not note.get("reason")
+            for note in repeats.values()
+        ):
+            raise ValueError("invalid adaptive literature repeat record")
     for section in SECTIONS:
         source_counts = {}
         if len(groups[section]) > 5:
@@ -91,24 +104,52 @@ def validate_snapshot(path: Path, config: dict, prior: Path | None = None) -> di
             day = parse_date(row.get("published_at"))
             issue = edition.get("issue_period_by_item", {}).get(item_id)
             current_issue = issues.get(row.get("source_id"), {})
-            if (row.get("section") != section or (day and day >= end) or
-                    (not day and not (section == "literature" and current_issue.get("period")
-                                      and (item_id not in groups[section] or issue == current_issue["period"])
-                                      and row.get("issue_url") == current_issue.get("url")))):
+            if version == VERSION:
+                seen = parse_date(row.get("first_seen_at"))
+                oldest = paris_six_am(edition_id - dt.timedelta(days=30 if section == "politics" else 180))
+                older_than_limit = day and stamp(day) < oldest
+                if row.get("section") != section or (seen and seen > generated) or (day and day >= end) or older_than_limit:
+                    raise ValueError(f"stale or future edition reference: {item_id}")
+                if item_id in evidence:
+                    proof = evidence[item_id]
+                    source = catalog[row["source_id"]]
+                    sid = source["id"]
+                    # Confirm the stamped proof against the publisher adapter's
+                    # own route/period rules. If the recorded source check has
+                    # not advanced, also require the original real TOC status.
+                    accepted = state.get("sources", {}).get(sid, {})
+                    latest_check = parse_date(accepted.get("followups_checked_at") or accepted.get("checked_at"))
+                    checked = parse_date(proof.get("verified_at"))
+                    limits = {"issue_months": LIMITS["issue_months"][1], "issue_verification_days": LIMITS["issue_verification_days"][1]}
+                    if (not seen or not checked or not latest_check or latest_check < checked or
+                        section == "politics" or row.get("issue_url") != proof.get("url")):
+                        raise ValueError(f"invalid issue proof: {item_id}")
+                    historical = {"status": "ok", "followups_checked_at": checked,
+                                  "followups": [{"url": proof["url"], "result": "ok", "detail": "issue table of contents"}]}
+                    # A later index outage can set status=error without touching
+                    # the original successful TOC checks and their timestamp.
+                    check_state = {**accepted, "status": "ok"} if latest_check == checked else historical
+                    if verified_issues([source], {"sources": {sid: check_state}}, stamp(generated), limits).get(sid) != proof:
+                        raise ValueError(f"invalid issue proof: {item_id}")
+            elif (row.get("section") != section or (day and day >= end) or
+                  (not day and not (section == "literature" and current_issue.get("period")
+                                    and (item_id not in groups[section] or issue == current_issue["period"])
+                                    and row.get("issue_url") == current_issue.get("url")))):
                 raise ValueError(f"stale or future edition reference: {item_id}")
             if item_id in groups[section]:
-                if ((version not in {"section-day-v2", "section-day-v3"} and row["source_id"] in source_counts)
+                if ((version not in {"section-day-v2", "section-day-v3", VERSION} and row["source_id"] in source_counts)
                         or source_counts.get(row["source_id"], 0) >= 2
-                        or (section != "literature" and day < start)):
+                        or (version != VERSION and section != "literature" and day < start)):
                     raise ValueError(f"selection violates diversity or recency: {item_id}")
                 source_counts[row["source_id"]] = source_counts.get(row["source_id"], 0) + 1
-        if version in {"section-day-v2", "section-day-v3"} and len(groups[section]) >= 3 and len(source_counts) < 2:
+        if version in {"section-day-v2", "section-day-v3", VERSION} and len(groups[section]) >= 3 and len(source_counts) < 2:
             raise ValueError(f"selection lacks publisher diversity: {section}")
     return {"items": len(by_id), "classified": len(visible_urls), "edition": str(edition_id),
             "selected": {section: len(groups[section]) for section in SECTIONS}}
 
 
-def stage_snapshot(seed: Path, output: Path, config: dict, now: dt.datetime, *, offline: bool, scheduled: bool) -> dict:
+def stage_snapshot(seed: Path, output: Path, config: dict, now: dt.datetime, *, offline: bool, scheduled: bool,
+                   editorial_policy: dict | None = None) -> dict:
     seed, output = seed.resolve(), output.resolve()
     if output.exists() or output.is_relative_to(seed) or not (seed / "items.json").is_file():
         raise ValueError("output must be new and outside an existing seed snapshot")
@@ -116,7 +157,7 @@ def stage_snapshot(seed: Path, output: Path, config: dict, now: dt.datetime, *, 
     with tempfile.TemporaryDirectory(prefix="publication-candidate-", dir=output.parent) as temp:
         stage = Path(temp) / "data"
         shutil.copytree(seed, stage)
-        built = refresh(config, stage, now, offline=offline, scheduled=scheduled)
+        built = refresh(config, stage, now, offline=offline, scheduled=scheduled, editorial_policy=editorial_policy)
         # Emit source errors before the candidate validation so failed builds
         # still have meaningful diagnostics in Actions logs.
         sources = built["ingest"].get("sources", {})
@@ -141,11 +182,14 @@ def main() -> None:
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--offline", action="store_true", help="exercise staging without making any network requests")
     modes.add_argument("--scheduled", action="store_true", help="honor polling cadence and daily 06:00 Paris gate")
+    parser.add_argument("--editorial-candidate", action="store_true", help="opt into the review-only homepage editorial policy")
     args = parser.parse_args()
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
     try:
         config = read_json(ROOT / "sources.json")
-        output = stage_snapshot(args.seed, args.output, config, now, offline=args.offline, scheduled=args.scheduled)
+        policy = read_json(ROOT / "editorial-policy.json") if args.editorial_candidate else None
+        output = stage_snapshot(args.seed, args.output, config, now, offline=args.offline, scheduled=args.scheduled,
+                                editorial_policy=policy)
     except (ValueError, OSError, KeyError, TypeError) as exc:
         parser.exit(1, f"Candidate rejected; prior data untouched: {exc}\n")
     print(json.dumps(output))

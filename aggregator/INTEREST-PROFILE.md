@@ -1,5 +1,31 @@
 # Editing homepage interests
 
+## Review-only editorial policy (v4)
+
+The development candidate is **opt-in**. The production commands and existing workflow still use v3. Generate the pinned comparison and an optional sanitized review build with `python ops/editorial_replay.py --output docs/editorial-calibration.md --site <new-directory>`. For another already validated snapshot, use `python -m aggregator.snapshot --from <durable-data-copy> --output <new-candidate> --offline --editorial-candidate`, then `python -m ops.build_publication_site --from <new-candidate> --output <new-site>`. Before 06:00 Paris the latter deliberately preserves the previous edition; the pinned replay explicitly targets the next cutoff. No production dispatch is needed.
+
+Edit [`editorial-policy.json`](editorial-policy.json) for the controls below. Invalid keys, values and publisher IDs fail closed. The fingerprint includes both policy and interest vocabulary; ordinary new records or later TOC checks do not reshuffle an existing v4 day. Source/section changes and genuinely invalid references still trigger replacement. A numbered issue provides a checked latest TOC, not a calendar date. A dated issue is screened against its own publisher month, and no article date is synthesized from either kind of issue proof.
+
+| Option | Default | Meaning |
+|---|---:|---|
+| `culture_days` | 90 | Paris cutoff window for dated Culture; range 30–120. |
+| `culture_fallback_days` | 180 | Outer Culture window, range 90–180 and no shorter than primary. Older eligible articles also carry a modest ranking discount. |
+| `culture_fallback_merit` | 5.5 | Minimum thematic + specificity + form minus promotion/survey merit for older Culture, before publication/recency preferences; range 3–12. |
+| `literature_days` | 150 | Dated Literature window, range 30–180. |
+| `politics_news_days` | 10 | Recent political-news window, range 3–14. |
+| `politics_analysis_days` | 30 | Outer Politics window, range 14–30. Older items need affirmative analysis, merit or collective-action signals. |
+| `issue_months` | 4 | Number of publisher calendar months, including the edition month, for a dated latest TOC; range 1–6. |
+| `issue_verification_days` | 45 | Maximum age of an already-successful TOC check, range 7–45; numbered issues have no inferred date. |
+| `avoid_repeat_days` | 21 | A selected ID is normally unavailable for the next 20 full edition-day gaps and can re-enter at gap 21 with a rank deduction. Range 7–30. |
+| `literature_min_repeat_days` | 10 | Shortest explicitly recorded literary repeat, only after unused/standard-cooldown options cannot fill another slot within publisher caps; range 7–21, no larger than standard cooldown. |
+| `publication_preferences` | 0.8 each for seven configured IDs | Additive, in [0,1] per registered source ID; no exclusivity. Unlisted publications get zero. |
+
+V4 compresses thematic hits, sharply caps tag-only support, and uses small, general evidence axes for meaningful intersections, not a bigger personal dictionary or feedback-title boosts. Form cues are modest priors: a survey with specific supporting evidence can outrank other pieces, and a publisher label or a “how” headline is not proof of quality. Sparse literature gets at most one thematic point and competes mainly by access, genre and publisher/issue variety; ambiguous genre stays unlabelled. All edits rank only the homepage. Free/unknown/restricted ordering is a bounded preference, not an access inference. Per-edition complementary families are rewarded through overlap deductions; previous publication and ID exposure matter separately. The stable discovery draw is keyed to the Paris edition, not clicks. Each section tries distinct sources before permitting two pieces from one publisher. Slots stay empty if the bounded pool is exhausted; an adaptive repeat is named in the edition record and replay rather than silently padded.
+
+See the [seven-day calibration, fixture dispositions, and proposed twelve](../docs/editorial-calibration.md). A normal launch still requires explicit approval and the controlled deployment process. No change to production v3 was made for this review.
+
+## Production v3 (unchanged)
+
 Edit [`interest-profile.json`](interest-profile.json) and commit your changes. The bilingual family lists are the only personalisation inputs: `phrases_en/fr` (precise related concepts), `terms_en/fr` (weaker standalone words), and `tags_en/fr` (only publisher category labels). Add themes, synonyms or French spellings there; there is no click tracking, remote model, individual dossier, or search-history signal. Run `python -m unittest discover -s aggregator -q` and a preview before releasing a change. The profile's content hash is stored in each edition; a deliberate change can rebuild today's edition, whereas ordinary new ingestion leaves today's selection untouched.
 
 Each record is matched only against publisher-provided **title, short description, category tags, genre/kind and verified issue period**. Historic records without descriptions incur no penalty. New RSS descriptions longer than 500 cleaned characters are rejected rather than storing article bodies; descriptions stay in the durable selection snapshot and are removed from the public Pages JSON. No summaries/excerpts appear in the interface. English and French accents and case are normalised, but words must match at boundaries; a word embedded in an unrelated word does not match. Each keyword contributes at most once across the profile; scores are capped per family, broad isolated words have weak weights, and a literary title alone is limited to 3 points. The scored interests affect **only the 3-section homepage edition**, never the complete reader or article retention.

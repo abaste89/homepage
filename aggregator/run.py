@@ -7,7 +7,8 @@ import hashlib
 import json
 from pathlib import Path
 
-from aggregator.core import _atomic_json, apply_publication_policy, current_literary_issues, edition_day, ingest, paris_local, parse_date, select_edition, source_scope_signature
+from aggregator.core import _atomic_json, apply_publication_policy, current_literary_issues, edition_day, ingest, paris_local, paris_six_am, parse_date, select_edition, source_scope_signature
+from aggregator.editorial import VERSION, compose, iso, validate_policy, verified_issues
 
 ROOT = Path(__file__).parent
 
@@ -29,14 +30,24 @@ def references_current(edition: dict, by_id: dict, issues: dict | None = None) -
                 day = parse_date(item.get("published_at"))
                 if item.get("section") != section or (day and day >= end):
                     return False
-                if not day and (section != "literature" or item.get("issue_url") != issues.get(item.get("source_id"), {}).get("url")):
+                if edition.get("selection_version") == VERSION:
+                    proof = edition.get("issue_evidence_by_item", {}).get(item_id)
+                    if proof and item.get("issue_url") != proof.get("url"):
+                        return False
+                    if not day and (section not in ("culture", "literature") or not proof or not proof.get("url")):
+                        return False
+                    if day:
+                        oldest = dt.date.fromisoformat(edition["edition_id"]) - dt.timedelta(days=30 if section == "politics" else 180)
+                        if day < iso(paris_six_am(oldest)):
+                            return False
+                elif not day and (section != "literature" or item.get("issue_url") != issues.get(item.get("source_id"), {}).get("url")):
                     return False
     return True
 
 
-def rotation_before(history: dict, data: Path, by_id: dict, edition_id: str) -> dict:
+def rotation_before(history: dict, data: Path, by_id: dict, edition_id: str, *, days: int = 21) -> dict:
     # Historic weekly archives and daily archives share one exposure history.
-    cutoff = (dt.date.fromisoformat(edition_id) - dt.timedelta(days=21)).isoformat()
+    cutoff = (dt.date.fromisoformat(edition_id) - dt.timedelta(days=days)).isoformat()
     previous = {
         "last_featured": {section: {source: seen_day for source, seen_day in featured.items() if seen_day < edition_id}
                           for section, featured in history.get("last_featured", {}).items()},
@@ -57,7 +68,10 @@ def rotation_before(history: dict, data: Path, by_id: dict, edition_id: str) -> 
 
 
 def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False,
-            only_sources: set[str] | None = None, scheduled: bool = False) -> dict:
+            only_sources: set[str] | None = None, scheduled: bool = False,
+            editorial_policy: dict | None = None) -> dict:
+    if editorial_policy is not None:
+        validate_policy(editorial_policy, {source["id"] for source in config["sources"]})
     items_path = data / "items.json"
     if offline:
         items_doc = json.loads(items_path.read_text(encoding="utf-8"))
@@ -80,7 +94,8 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
     # regenerates it, so cached/retained items don't keep obsolete sections.
     scope_signature = source_scope_signature(config["sources"])
     interest_profile = json.loads((ROOT / "interest-profile.json").read_text(encoding="utf-8"))
-    profile_signature = hashlib.sha256(json.dumps(interest_profile, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:20]
+    signature_input = [interest_profile, editorial_policy] if editorial_policy is not None else interest_profile
+    profile_signature = hashlib.sha256(json.dumps(signature_input, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:20]
     by_id = {item["id"]: item for item in items_doc["items"]}
     state_path = data / "ingestion-state.json"
     state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
@@ -93,12 +108,13 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
             issue_enriched = True
     if issue_enriched:
         _atomic_json(items_path, items_doc)
-    if (not edition or edition.get("selection_version") != "section-day-v3"
+    version = VERSION if editorial_policy is not None else "section-day-v3"
+    if (not edition or edition.get("selection_version") != version
             or edition.get("source_scope_signature") != scope_signature
             or edition.get("interest_profile_signature") != profile_signature
             or not references_current(edition, by_id, issues)):
         # The edition being replaced is not prior exposure for its own rotation.
-        previous = rotation_before(history, data, by_id, day)
+        previous = rotation_before(history, data, by_id, day, days=180 if editorial_policy is not None else 21)
         if edition and edition.get("selection_version") == "section-week-v4":
             # Migration can occur on Monday itself: keep the original archive
             # and count its already-visible works as exposure on this day.
@@ -109,12 +125,16 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
                 item = by_id.get(item_id, {})
                 if item.get("source_id") and item.get("section"):
                     previous["last_featured"].setdefault(item["section"], {})[item["source_id"]] = day
-        edition = select_edition(by_id.values(), previous, now, current_issues=issues, interest_profile=interest_profile)
-        edition["issue_period_by_item"] = {
-            item_id: issues[by_id[item_id]["source_id"]]["period"] for item_id in edition["selected_ids"]
-            if by_id[item_id].get("issue_url") == issues.get(by_id[item_id]["source_id"], {}).get("url")
-            and not by_id[item_id].get("published_at")
-        }
+        if editorial_policy is not None:
+            evidence = verified_issues(config["sources"], state, now, editorial_policy)
+            edition, _, _, _ = compose(by_id.values(), previous, now, interest_profile, editorial_policy, evidence)
+        else:
+            edition = select_edition(by_id.values(), previous, now, current_issues=issues, interest_profile=interest_profile)
+            edition["issue_period_by_item"] = {
+                item_id: issues[by_id[item_id]["source_id"]]["period"] for item_id in edition["selected_ids"]
+                if by_id[item_id].get("issue_url") == issues.get(by_id[item_id]["source_id"], {}).get("url")
+                and not by_id[item_id].get("published_at")
+            }
         edition["source_scope_signature"] = scope_signature
         edition["interest_profile_signature"] = profile_signature
         edition_path.parent.mkdir(parents=True, exist_ok=True)

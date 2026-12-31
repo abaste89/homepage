@@ -775,7 +775,8 @@ def current_literary_issues(sources: Iterable[dict[str, Any]], state: dict[str, 
 
 def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now: dt.datetime, slots: int = 4,
                    *, current_issues: dict[str, dict[str, str]] | None = None,
-                   interest_profile: dict[str, Any] | None = None) -> dict[str, Any]:
+                   interest_profile: dict[str, Any] | None = None,
+                   replay_windows: dict[str, int] | None = None) -> dict[str, Any]:
     """Choose four distinct-publication articles for a fixed Paris 06:00 day."""
     if not 3 <= slots <= 5:
         raise ValueError("slots must be between 3 and 5")
@@ -808,8 +809,10 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
     sections = ("politics", "culture", "literature")
 
     def recent_key(item: dict[str, Any]) -> tuple[int, int, float, str]:
-        published = _date_dt(item["published_at"])
         access = {"free": 0, "restricted": 2}.get(item.get("access"), 1)
+        if not item.get("published_at"):
+            return (0, access, 0, item["id"])
+        published = _date_dt(item["published_at"])
         return (-paris_local(published).date().toordinal(), access, -published.timestamp(), item["id"])
 
     def rotation_key(section: str, item: dict[str, Any]) -> tuple[str, int, int, float, str]:
@@ -826,7 +829,9 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
         dated = [item for item in by_id.values()
                  if item.get("section") == section and parse_date(item.get("published_at"))
                  and _date_dt(item["published_at"]) < window_end and item["id"] not in featured_items]
-        primary = [item for item in dated if _date_dt(item["published_at"]) >= primary_start]
+        section_start = (paris_six_am(day - dt.timedelta(days=replay_windows[section]))
+                         if replay_windows else primary_start)
+        primary = [item for item in dated if _date_dt(item["published_at"]) >= section_start]
         primary.sort(key=recent_key)
         selected: list[dict[str, Any]] = []
         chosen_sources: set[str] = set()
@@ -895,7 +900,7 @@ def select_edition(items: Iterable[dict[str, Any]], history: dict[str, Any], now
         older_literature: list[dict[str, Any]] = []
         if section == "literature" and len(selected) < slots:
             older_literature = [item for item in dated
-                                if literature_start <= _date_dt(item["published_at"]) < primary_start
+                                if literature_start <= _date_dt(item["published_at"]) < section_start
                                 and item["id"] not in featured_items]
             for item in sorted(older_literature, key=lambda row: rotation_key(section, row)):
                 source_id = item.get("source_id", "")
