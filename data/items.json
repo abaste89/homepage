@@ -1,8 +1,214 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T14:42:05Z",
+  "generated_at": "2026-12-31T08:56:37Z",
   "items": [
     {
+      "id": "8d79a0d1f73dc14df811",
+      "source_id": "mia",
+      "source": "Marseille Infos Autonomes",
+      "title": "Ephéméride des luttes : 31 décembre",
+      "url": "https://mars-infos.org/ephemeride-des-luttes-31-decembre-4641",
+      "author": null,
+      "published_at": "2026-12-31T05:30:00Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown",
+      "description": "Le 31 décembre est la dernière éphéméride des luttes de l'année, pour que tout recommence dès le lendemain, forte des expériences acquises dans toutes les luttes qu'elle a traversé."
+    },
+    {
+      "id": "b237e7fe5fb302b9bea7",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "Le capitalisme beaucoup trop tardif. Ernest Mandel à l’ère Trump",
+      "url": "https://www.contretemps.eu/le-capitalisme-beaucoup-trop-tardif-ernest-mandel-a-lere-trump/",
+      "author": "Cédric Durand",
+      "published_at": "2026-12-31T05:00:00Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Théorie",
+        "Une principale",
+        "capitalisme",
+        "Chine",
+        "crise",
+        "économie",
+        "intelligence artificielle",
+        "marxisme",
+        "mondialisation",
+        "technoféodalisme",
+        "trumpisme"
+      ],
+      "access": "unknown",
+      "description": "Dans cet article publié d'abord dans la revue Socialist Register , Cédric Durand prend comme point de départ la théorie d’Ernest Mandel sur le capitalisme tardif, pour analyser la trajectoire contemporaine du capitalisme et les contradictions de l’administration Trump, face à la montée en puissance de la Chine. L’article Le capitalisme beaucoup trop tardif. Ernest Mandel à l’ère Trump est apparu en premier sur Contretemps ."
+    },
+    {
+      "id": "e4033b5fd02c3788f589",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "South Korea’s National Museum of Modern and Contemporary Art Breaks Attendance Record",
+      "url": "https://www.artforum.com/news/south-koreas-mmca-breaks-attendance-record-1234767121/",
+      "author": "News Desk",
+      "published_at": "2026-12-30T21:07:35Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "News",
+        "South Korea",
+        "South Korea Museum of Modern and Contemporary Art"
+      ],
+      "access": "unknown",
+      "description": "The National Museum of Modern and Contemporary Art, Korea (MMCA) saw its highest-ever annual attendance in 2026, surpassing 4 million visitors and soaring above last year’s total by roughly 16%. In a press release, the MMCA reported its most popular exhibition of the year to be “Damien Hirst: Nothing Is True But Everything Is Possible,” […]"
+    },
+    {
+      "id": "2d8b02dd0745a6ad121c",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "International African American Museum Returns Jugs to Descendants of Enslaved Artist David Drake",
+      "url": "https://www.artforum.com/news/iaam-returns-jugs-to-descendents-of-artist-david-drake-1234767100/",
+      "author": "News Desk",
+      "published_at": "2026-12-30T18:54:30Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "News",
+        "David Drake",
+        "IAAM"
+      ],
+      "access": "unknown",
+      "description": "The International African American Museum (IAAM) in Charleston, South Carolina has returned ownership of four large stoneware jugs to the descendants of their maker, enslaved potter David Drake. The four jugs were produced by Drake, also known as Dave the Potter, between 1835 and 1863 while enslaved in South Carolina’s Old Edgefield District. Despite the […]"
+    },
+    {
+      "id": "d799d802c876dda3f5d2",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Alma Allen Sculptures Marooned at U.S. Pavilion Following Close of Venice Biennale",
+      "url": "https://www.artforum.com/news/alma-allen-sculptures-marooned-in-venice-biennale-1234767057/",
+      "author": "News Desk",
+      "published_at": "2026-12-30T17:32:25Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "News",
+        "alma allen",
+        "POLITICS",
+        "VENICE BIENNALE"
+      ],
+      "access": "unknown",
+      "description": "More than two dozen sculptures by Alma Allen—the artist who represented the United States at the 2026 Venice Biennale—remain stranded at the U.S. Pavilion months after the exhibition’s end. The New York Times reports that organizers of the pavilion missed a December deadline to remove the works, whose continued presence at the site threaten the […]"
+    },
+    {
+      "id": "73b03298b926c3ba2d97",
+      "source_id": "novara",
+      "source": "Novara Media",
+      "title": "Luxury Shoppers ‘Must Have Some Kind of Illness’, Says Gucci Owner’s CEO",
+      "url": "https://novaramedia.com/2026/12/30/luxury-shoppers-must-have-some-kind-of-illness-says-gucci-owners-ceo/",
+      "author": "Clare Hymer",
+      "published_at": "2026-12-30T17:30:27Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Articles",
+        "News"
+      ],
+      "access": "unknown",
+      "description": "The CEO of Gucci’s parent company said customers who spend huge amounts of money on high-end goods “must have some kind of illness”, leaked footage has revealed. Luxury group Kering’s chief Luca de Meo, who was speaking at a Gucci staff meeting in Florence, Italy, in early December, described “VICs” (very important clients) as “crazy […]"
+    },
+    {
+      "id": "398e8b3db67f96f67074",
+      "source_id": "novara",
+      "source": "Novara Media",
+      "title": "Cuba’s President Will Not ‘Kneel Before the Empire’ After Illegal US Attack",
+      "url": "https://novaramedia.com/2026/12/30/cubas-president-will-not-kneel-before-the-empire-after-illegal-us-attack/",
+      "author": "Clare Hymer",
+      "published_at": "2026-12-30T16:47:14Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Articles",
+        "News",
+        "cuba",
+        "donald trump",
+        "international law",
+        "United States"
+      ],
+      "access": "unknown",
+      "description": "Cuba’s president said the country would not “kneel before the empire” following the illegal US strikes on a naval shipyard in Havana. Miguel Díaz-Canel, speaking on Cuban radio station Radio Rebelde on Wednesday, said if Cuba were to surrender to the US pressure campaign aimed at destabilising its government, it would be “betraying all the […]"
+    },
+    {
+      "id": "18207a5a74e34fe3e6c9",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Sotheby’s Borrows $90 Million Against Breuer Building",
+      "url": "https://www.artforum.com/news/sothebys-borrows-90-mil-against-breuer-building-1234767051/",
+      "author": "News Desk",
+      "published_at": "2026-12-30T16:37:38Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "News",
+        "market",
+        "Real Estate",
+        "Sotheby’s"
+      ],
+      "access": "unknown",
+      "description": "Sotheby’s on December 21 completed a $90 million refinancing of the Breuer Building, which serves as its New York headquarters, the Commercial Observer reports. The auction house purchased the iconic Brutalist structure in 2023 and moved in last year, following a redesign by Pritzker Prize–winning Swiss architecture firm Herzog & de Meuron with assistance from […]"
+    },
+    {
+      "id": "a5b2b4668a9c6817fe2e",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Cuba Needs Our Solidarity",
+      "url": "https://tribunemag.co.uk/2026/12/cuba-needs-our-solidarity-regan",
+      "author": "Bernard Regan",
+      "published_at": "2026-12-30T15:37:31Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown",
+      "description": "Tribune speaks to Bernard Regan, secretary of the Cuba Solidarity Campaign, about why we must urgently come to Cuba’s defence."
+    },
+    {
+      "id": "004999d86ae08bed1715",
+      "source_id": "larb",
+      "source": "Los Angeles Review of Books",
+      "title": "Burn It All Down",
+      "url": "https://lareviewofbooks.org/article/daisies-vera-chytilova-czechoslovak-cinema-milan-kundera-joke/",
+      "author": null,
+      "published_at": "2026-12-30T13:30:00Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "id": "8561320944ff640d84d0",
+      "source_id": "damage",
+      "source": "Damage",
+      "title": "Damage Has The Receipts",
+      "url": "https://www.damagemag.com/p/damage-has-the-receipts",
+      "author": "Damage Magazine",
+      "published_at": "2026-12-30T13:02:02Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown",
+      "description": "Woke 1 has been declared dead, but since Wokes 2, 3, and counting may be just around the corner, we are closing out the year by recirculating of some of our previous contributions to the debate."
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-30T12:34:32Z",
       "id": "d47151ea8c1c2b670cd7",
       "source_id": "novara",
       "source": "Novara Media",
@@ -10,9 +216,7 @@
       "url": "https://novaramedia.com/2026/12/30/metas-ai-chief-said-humans-are-rrds-and-tech-will-replace-us/",
       "author": "Clare Hymer",
       "published_at": "2026-12-30T11:39:22Z",
-      "first_seen_at": "2026-12-30T12:34:32Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Articles",
         "News",
@@ -25,6 +229,8 @@
       "description": "Meta’s chief AI officer said that humans are “r***rds” and that AI will replace human workers and potentially damage society, according to a leaked recording obtained by the New York Times. Alexandr Wang, who was addressing start-up founders at a private retreat in the summer, said: “We’re such r***rds. Humans are so stupid. AI is […]"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-30T12:34:32Z",
       "id": "418d890b99c9a779c2e2",
       "source_id": "tribune",
       "source": "Tribune",
@@ -32,14 +238,14 @@
       "url": "https://tribunemag.co.uk/2026/12/the-tanned-ghouls-of-miami",
       "author": "Vijay Prashad",
       "published_at": "2026-12-30T09:41:53Z",
-      "first_seen_at": "2026-12-30T12:34:32Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [],
       "access": "unknown",
       "description": "Trump wants to turn Cuba into a real estate opportunity. The Revolution is ready to fight back."
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-30T12:34:32Z",
       "id": "59ef23c4b8c04570b136",
       "source_id": "tribune",
       "source": "Tribune",
@@ -47,29 +253,49 @@
       "url": "https://tribunemag.co.uk/2026/12/burnhams-not-so-grand-plan",
       "author": "Paul Holden",
       "published_at": "2026-12-30T09:35:12Z",
-      "first_seen_at": "2026-12-30T12:34:32Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [],
       "access": "unknown",
       "description": "The Prime Minister’s vision for the next decade was billed as radical. In fact, its conservatism will push Britain into an even deeper crisis."
     },
     {
+      "id": "5699e4404e190973d028",
+      "source_id": "freedom",
+      "source": "Freedom News",
+      "title": "“Solidarity is an act of imagining”",
+      "url": "https://freedompress.org.uk/2026/12/30/solidarity-is-an-act-of-imagining/",
+      "author": "JosieOS",
+      "published_at": "2026-12-30T08:30:11Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Features",
+        "Eastern Europe",
+        "Palestine",
+        "War & Peace"
+      ],
+      "access": "unknown",
+      "description": "Ukrainian activists for Palestine see their resistance as a political statement against settler colonialism everywhere The post “Solidarity is an act of imagining” appeared first on Freedom Press ."
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-30T12:34:32Z",
       "id": "542643dade2616e30397",
       "source_id": "mia",
       "source": "Marseille Infos Autonomes",
       "title": "Ephéméride des luttes : 30 décembre",
       "url": "https://mars-infos.org/ephemeride-des-luttes-30-decembre-4640",
-      "author": null,
       "published_at": "2026-12-30T05:30:00Z",
-      "first_seen_at": "2026-12-30T12:34:32Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [],
       "access": "unknown",
       "description": "L'éphéméride des luttes du 30 décembre ne \"sort pas de prison à genoux, mais en volant\". Aujourd'hui, un hélicoptère sert à retrouver la liberté, un autre brûle contre l'exploitation des terres."
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-30T12:34:32Z",
       "id": "761dafa0ca371c5b4d04",
       "source_id": "contretemps",
       "source": "Contretemps",
@@ -77,12 +303,10 @@
       "url": "https://www.contretemps.eu/liban-hezbollah-etat-compradore/",
       "author": "Sara Laskaa",
       "published_at": "2026-12-30T05:00:00Z",
-      "first_seen_at": "2026-12-30T12:34:32Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Conjoncture",
-        "Une principale",
+        "Une secondaire gauche",
         "anticolonialisme",
         "bourgeoisie",
         "colonialisme",
@@ -95,6 +319,148 @@
       "access": "unknown"
     },
     {
+      "id": "d0727315c32a1a80b402",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "U.N. Warns Cross-Border Fighting Between Sudan and Ethiopia Could Spill into Regional War",
+      "url": "https://www.democracynow.org/2026/12/30/headlines/un_warns_cross_border_fighting_between_sudan_and_ethiopia_could_spill_into_regional_war",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "id": "a5388acbc0f83d031899",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Polymarket Traders Accused of Insider Trading over Bets That U.S. Would Attack Cuba",
+      "url": "https://www.democracynow.org/2026/12/30/headlines/polymarket_traders_accused_of_insider_trading_over_bets_that_us_would_attack_cuba",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "id": "8571a59bbaafe7d770dd",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Top Tech CEOs Will Testify to Congress in February on Threats Posed by Advanced AI",
+      "url": "https://www.democracynow.org/2026/12/30/headlines/top_tech_ceos_will_testify_to_congress_in_february_on_threats_posed_by_advanced_ai",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "id": "855133d127f31540f34c",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Trump Hosts Far-Right Latin American Leaders One Day After Bombing Cuba",
+      "url": "https://www.democracynow.org/2026/12/30/headlines/trump_hosts_far_right_latin_american_leaders_one_day_after_bombing_cuba",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "id": "6db79015d1734a2a82c0",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Rep. Ro Khanna Calls on Congress to Impeach Trump over “Illegal & Immoral” Military Strikes",
+      "url": "https://www.democracynow.org/2026/12/30/headlines/rep_ro_khanna_calls_on_congress_to_impeach_trump_over_illegal_immoral_military_strikes",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "id": "67014dba0828f9430e87",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "U.S. Is Largely Isolated as U.N. Members Condemn Trump’s Strikes on Cuba",
+      "url": "https://www.democracynow.org/2026/12/30/headlines/us_is_largely_isolated_as_un_members_condemn_trumps_strikes_on_cuba",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "id": "57b35f0e473e297d521c",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Wyoming Declares State of Emergency After AI-Assisted Hackers Steal Personal Data",
+      "url": "https://www.democracynow.org/2026/12/30/headlines/wyoming_declares_state_of_emergency_after_ai_assisted_hackers_steal_personal_data",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "id": "546afb214c25cad33257",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Trump Says He Won’t Sign Bill Limiting Exports of Advanced AI Chips",
+      "url": "https://www.democracynow.org/2026/12/30/headlines/trump_says_he_wont_sign_bill_limiting_exports_of_advanced_ai_chips",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "id": "51e9dacc725aa33fb18b",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Civilians Die as Russia and Ukraine Trade Attacks Ahead of New Year’s Truce",
+      "url": "https://www.democracynow.org/2026/12/30/headlines/civilians_die_as_russia_and_ukraine_trade_attacks_ahead_of_new_years_truce",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "id": "3a6e8e305f038f121725",
+      "source_id": "democracy-now",
+      "source": "Democracy Now!",
+      "title": "Meta’s AI Chief Apologizes After Saying Machines Will Replace Human Workers",
+      "url": "https://www.democracynow.org/2026/12/30/headlines/metas_ai_chief_apologizes_after_saying_machines_will_replace_human_workers",
+      "author": "Democracy Now!",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "politics",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-30T06:16:42Z",
       "id": "ad970e3ba58acdb3fb8b",
       "source_id": "artforum",
       "source": "Artforum",
@@ -102,17 +468,18 @@
       "url": "https://www.artforum.com/news/institute-for-studies-on-latin-american-art-2026-winners-1234766923/",
       "author": "News Desk",
       "published_at": "2026-12-29T20:52:50Z",
-      "first_seen_at": "2026-12-30T06:16:42Z",
       "section": "culture",
-      "kind": null,
       "publisher_categories": [
         "News",
         "grants",
         "Institute for Studies on Latin American Art"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The Institute for Studies on Latin American Art (ISLAA) in New York City announced the six recipients of its 2026 Publication Grant. Created to support original scholarship on modern and contemporary art from Latin America and its diasporas, the grant offers $25,000 per project, with $150,000 in total funding. Selected from 142 applications, the 2026 […]"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-30T06:16:42Z",
       "id": "dfa591f1dced36d1818d",
       "source_id": "artforum",
       "source": "Artforum",
@@ -120,9 +487,7 @@
       "url": "https://www.artforum.com/news/nazi-looted-masterpiece-seized-from-museum-goes-to-auction-1234766925/",
       "author": "News Desk",
       "published_at": "2026-12-29T20:14:17Z",
-      "first_seen_at": "2026-12-30T06:16:42Z",
       "section": "culture",
-      "kind": null,
       "publisher_categories": [
         "News",
         "auctions",
@@ -130,9 +495,12 @@
         "Girolamo Romanino",
         "provenance"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "A Renaissance painting that hung in a Florida museum before being confiscated by federal officials on the grounds that it had been illegally taken from its rightful owner will hit the auction block this February carrying an estimate of up to $3.5 million, ARTnews reports. Titled Christ Carrying the Cross, the work was painted around […]"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-30T06:16:42Z",
       "id": "b8b836ee7a8c4130cac8",
       "source_id": "artforum",
       "source": "Artforum",
@@ -140,15 +508,14 @@
       "url": "https://www.artforum.com/news/giant-mosaic-discovered-at-ancient-greek-university-1234766885/",
       "author": "News Desk",
       "published_at": "2026-12-29T16:59:17Z",
-      "first_seen_at": "2026-12-30T06:16:42Z",
       "section": "culture",
-      "kind": null,
       "publisher_categories": [
         "News",
         "Ancient Greece",
         "Archaeology"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Archaeologists excavating the Royal Gymnasium of Mieza in northern Greece have unearthed a giant mosaic dating to the 4th century BC. The work covers the floor of a banquet hall in the ancient complex, depicting a geometric array of flowers and nymphs within an interlocking “double meander” pattern circular border design. It is constructed of […]"
     },
     {
       "kind": null,
@@ -173,6 +540,8 @@
       "description": "An Israeli reserve military officer has been captured on video urging students to shoot children as young as four years old and view them as “human monsters”. Secret recorded footage captured by Kan 11, an Israeli public broadcaster, and aired on 23 December, shows reserve Lieutenant Colonel Udi Ben Hamo addressing a group of attendees. […]"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-30T06:16:42Z",
       "id": "8e9d478aad5deae2b77c",
       "source_id": "artforum",
       "source": "Artforum",
@@ -180,9 +549,7 @@
       "url": "https://www.artforum.com/news/chulayarnnon-siriphol-hans-nefken-foundations-commission-1234766875/",
       "author": "News Desk",
       "published_at": "2026-12-29T16:04:40Z",
-      "first_seen_at": "2026-12-30T06:16:42Z",
       "section": "culture",
-      "kind": null,
       "publisher_categories": [
         "News",
         "Chulayarnnon Siriphol",
@@ -191,19 +558,20 @@
         "Mori Art Museum",
         "Singapore Art Museum"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The Han Nefkens Foundation, Hong Kong’s M+ contemporary art museum, Tokyo’s Mori Art Museum, and the Singapore Art Museum have named Chulayarnnon Siriphol as the winner of the 2026 Moving Image Commission. He will receive a grant of $100,000. Siriphol is the first Thai artist to be awarded the commission, which was inaugurated in 2021 […]"
     },
     {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-30T06:16:42Z",
       "id": "cd360f30833d29c9844a",
       "source_id": "larb",
       "source": "Los Angeles Review of Books",
       "title": "Blood, Mud, and Microchip",
       "url": "https://lareviewofbooks.org/article/carolina-ebeid-hide-poetry-edward-salem-ana-mendieta/",
-      "author": null,
       "published_at": "2026-12-29T16:00:00Z",
-      "first_seen_at": "2026-12-30T06:16:42Z",
       "section": "culture",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-30T06:16:42Z"
     },
@@ -229,16 +597,16 @@
       "description": "American officials held secret talks with Cuban counterparts to push Cuba to surrender control of state-owned industries in return for relief on US-led sanctions. According to a USA Today investigation published on 14 December – two weeks before illegal US strikes on Cuba – earlier this year US and Cuban officials had been in talks […]"
     },
     {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-30T06:16:42Z",
       "id": "0eaaf510e2d5927bb295",
       "source_id": "larb",
       "source": "Los Angeles Review of Books",
       "title": "Prisons of Emancipation",
       "url": "https://lareviewofbooks.org/article/public-access-afterworld-jane-schoenbrun-camp-miasma/",
-      "author": null,
       "published_at": "2026-12-29T13:30:00Z",
-      "first_seen_at": "2026-12-30T06:16:42Z",
       "section": "culture",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-30T06:16:42Z"
     },
@@ -541,6 +909,8 @@
       "metadata_checked": "2026-12-29T19:55:47Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-30T06:16:42Z",
       "id": "97fe7e33b6b5918f362f",
       "source_id": "artforum",
       "source": "Artforum",
@@ -548,17 +918,18 @@
       "url": "https://www.artforum.com/news/gianfranco-benedetti-champion-of-arte-povera-dies-at-77-1234766750/",
       "author": "News Desk",
       "published_at": "2026-12-28T22:07:03Z",
-      "first_seen_at": "2026-12-30T06:16:42Z",
       "section": "culture",
-      "kind": null,
       "publisher_categories": [
         "News",
         "Gianfranco Benedetti",
         "OBITUARIES"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Gallerist Gianfranco Benedetti, who played a crucial role in introducing US and European audiences to Italian postwar art, particularly Arte Povera, died on Christmas Eve. He was seventy-seven. His death was announced by Nancy Olnick and George Spanu, founders of the Cold Spring, New York, museum Magazzino Italian Art. Benedetti was the owner and director […]"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-30T06:16:42Z",
       "id": "ec22a94c11d52d3e21cf",
       "source_id": "artforum",
       "source": "Artforum",
@@ -566,16 +937,15 @@
       "url": "https://www.artforum.com/news/russian-drones-ukraines-dnipro-center-for-culture-1234766851/",
       "author": "News Desk",
       "published_at": "2026-12-28T21:23:08Z",
-      "first_seen_at": "2026-12-30T06:16:42Z",
       "section": "culture",
-      "kind": null,
       "publisher_categories": [
         "News",
         "Dnipro Center for Contemporary Culture",
         "Russia",
         "Ukraine"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The Dnipro Center for Contemporary Culture (DCCC) in Dnipro, Ukraine, was hit by a Russian drone strike on December 18. Located in a historic nineteenth-century government building near the center of the eastern Ukrainian city, the DCCC sustained damage including broken windowpanes and shattered glass. No staff members were injured. The center is closed for […]"
     },
     {
       "kind": null,
@@ -592,7 +962,8 @@
         "News",
         "Gilcrease Museum"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "A painting of a crucifix was found affixed to a 19th-century portrait of conquistador Hernán Cortés held in the collection of Oklahoma’s Gilcrease Museum. The hidden painting was revealed by Dallas-based conservator Cristiana Acerbi Ginatta, working in collaboration with the Gilcrease’s conservation team as they prepared objects for the museum’s upcoming March 2027 reopening. Depicting […]"
     },
     {
       "kind": null,
@@ -661,7 +1032,8 @@
         "Capital Projects",
         "Miami Museum of Contemporary Art of the African Diaspora"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The Miami Museum of Contemporary Art of the African Diaspora (Miami MoCAAD) is set to open in a onetime women’s detention center in the Florida metropolis, Hyperallergic reports. The museum was deeded the property earlier this month by Miami-Dade County and has already retained Perkins&Will architect Zena Howard, a codesigner of the Smithsonian’s National Museum […]"
     },
     {
       "kind": null,
@@ -1196,7 +1568,7 @@
       "section": "politics",
       "publisher_categories": [
         "Conjoncture",
-        "Une secondaire gauche",
+        "Sous-unes",
         "anti-impérialisme",
         "Cuba",
         "Etats-unis",
@@ -2296,7 +2668,8 @@
         "Essays",
         "Reviews"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "SPAM Deep Cuts returns for 2026, our tenth year as a press!"
     },
     {
       "kind": null,
@@ -4185,7 +4558,8 @@
       "published_at": "2026-12-15T20:38:02Z",
       "section": "culture",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "On PennSound pedagogy A conversation Al Filreis Michael Nardone erica kaufman Michael Hennessey Chris Mustazza Chris Funkhouser mahoke@upenn.edu Tue, 12/15/2026 - 15:38 I convened five colleagues to talk about the PennSound archive and the pedagogy that has emerged from it. How did PennSound help us learn how to teach through sound? The conversation first took place on May 8, 2026."
     },
     {
       "kind": null,
@@ -5398,7 +5772,8 @@
       "published_at": "2026-12-07T00:00:00Z",
       "section": "music",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The American minimalist composer has died aged 91. In 1998, across 12 pages of its December issue 178, The Wire published extracts from Mark Webber's extensive conversations with Young and his partner Marian Zazeela. The article also included a guide to Young's music on record by Edwin Pouncey. We have now made the feature free to read in our online library. Dream Encounters: La Monte Young & Marian Zazeela, The Wire 178, December 1998"
     },
     {
       "kind": null,
@@ -6774,7 +7149,8 @@
       "published_at": "2026-11-09T20:41:29Z",
       "section": "culture",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Remembering Rachel Patrick Pritchett Photo by Robert S. DuPlessis. mahoke@upenn.edu Mon, 11/09/2026 - 15:41 I first met Rachel Blau DuPlessis in the Summer of 1998 at Naropa. She was part of The Objectivists week which also included Carl Rakosi (a spritely 94), Mike Heller, and Jenny Penberthy. Friendships ensued with Rachel, Mike, and Jenny, leading to essays on Mike’s work and Niedecker, whose collected works Jenny was editing."
     },
     {
       "kind": null,
@@ -7099,7 +7475,8 @@
       "published_at": "2026-11-02T00:00:00Z",
       "section": "music",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The Detroit techno producer has died aged 64. In July 1997 Mike Shallcross interviewed Atkins for the cover story of The Wire 161. We have now made that article free to read in the magazine’s online library. From Detroit to Deep Space: Juan Atkins interviewed by Mike Shallcross, The Wire 161, July 1997"
     },
     {
       "author": null,
@@ -7355,7 +7732,8 @@
       "published_at": "2026-10-26T19:19:21Z",
       "section": "culture",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Lines for Beverly Dahlen’s ‘Lines’ Susan Gevirtz mahoke@upenn.edu Mon, 10/26/2026 - 15:19 A feeling between the lines. An invocation and description of the horizon line as it recedes and of a line of poetry as a drawing that disappears like the horizon line, “a gray pencil mark unshaded” and of a sentence as a content-filled line that attempts to represent but whose content itself reveals that it cannot, so it disappears too."
     },
     {
       "kind": null,
@@ -7505,7 +7883,8 @@
       "author": "SPAM",
       "published_at": "2026-10-22T10:46:50Z",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Announcing Sam Rodilosso's new poetry book FUSE BOX plus three tour dates across the UK."
     },
     {
       "kind": null,
@@ -7655,7 +8034,8 @@
       "published_at": "2026-10-19T14:44:19Z",
       "section": "culture",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The epistemic edge of poetic language On Adeena Karasick’s ‘Sonic Warfare’ Johanna Drucker From left: from the cover of Karasick’s “Sonic Warfare”; Adeena Karasick. mahoke@upenn.edu Mon, 10/19/2026 - 10:44 [F]raming the discussion of Adeena Karasick’s work in terms of epistemology, poetry as knowledge about language, provides a useful way to pinpoint its specific qualities. The poetry of ideas enacts thought and pushes our understanding of how we can know our contemporary conditions."
     },
     {
       "author": null,
@@ -8568,6 +8948,20 @@
     },
     {
       "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "7a0c8fc82aa4ca66458d",
+      "source_id": "triple-ampersand",
+      "source": "&&&",
+      "title": "You Died, Subscriptions kept Renewing; You’re an Influencer Now!",
+      "url": "https://tripleampersand.org/abolition-drift/",
+      "author": "admin",
+      "published_at": "2026-08-15T13:17:33Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "kind": null,
       "first_seen_at": "2026-12-28T11:57:46Z",
       "id": "edc7497d3a61b8dbc2a3",
       "source_id": "damage",
@@ -8593,6 +8987,20 @@
       "author": "Catherine Hearn",
       "published_at": "2026-08-07T09:51:15Z",
       "access": "unknown"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "910a80d180ad052d7e5c",
+      "source_id": "triple-ampersand",
+      "source": "&&&",
+      "title": "Sirat, Exocapital & Europe’s Beautiful Souls",
+      "url": "https://tripleampersand.org/sirat-exocapital-europes-beautiful-souls/",
+      "author": "admin",
+      "published_at": "2026-08-06T10:29:43Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
     },
     {
       "kind": null,
@@ -8639,6 +9047,62 @@
       "description": "What New York can and can't teach us about the future of democratic socialism"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "fc7cc4f58b0c6b4034d0",
+      "source_id": "triple-ampersand",
+      "source": "&&&",
+      "title": "NO SHIT: Notes from Venice Biennale 2026",
+      "url": "https://tripleampersand.org/no-shit-notes-from-venice-biennale-2026/",
+      "author": "admin",
+      "published_at": "2026-07-29T08:01:03Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "a471b6330db3e2a82ef8",
+      "source_id": "triple-ampersand",
+      "source": "&&&",
+      "title": "On Trump Defeating Communism, Again!",
+      "url": "https://tripleampersand.org/on-trump-defeating-communism-again/",
+      "author": "admin",
+      "published_at": "2026-07-23T11:03:29Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "947a09f2e0b4648df590",
+      "source_id": "triple-ampersand",
+      "source": "&&&",
+      "title": "Anti-Social Socialists",
+      "url": "https://tripleampersand.org/anti-social-socialists/",
+      "author": "admin",
+      "published_at": "2026-07-17T11:50:04Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "bda0c744046c6e74add4",
+      "source_id": "triple-ampersand",
+      "source": "&&&",
+      "title": "Death in Venice",
+      "url": "https://tripleampersand.org/death-in-venice/",
+      "published_at": "2026-07-08T19:44:13Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
       "section": null,
       "kind": null,
       "first_seen_at": "2026-12-28T18:57:11Z",
@@ -8650,7 +9114,8 @@
       "author": "SPAM",
       "published_at": "2026-07-03T14:44:39Z",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "SPAM TURNS 10!!! There's still time to grab your early bird tickets HERE or £10 on the door! 7PM- late! We are celebrating our birthday with a cyber rave theme at our original venue where it all began at The Poetry Club, Glasgow! Harkening back to the earlier formats of SPAM zine events, we have poets, bands, DJs, an audiovisual work and other special features (hey poetry raffle!) It's the biggest line up we've had to date with so many beloved poets and friends involved with doors at 7pm and..."
     },
     {
       "author": null,
@@ -8678,7 +9143,8 @@
       "published_at": "2026-06-16T00:00:00Z",
       "section": "music",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The South African pianist and composer has died aged 91. By way of tribute we have made two articles free to read in our online library: Graham Lock’s 1984 interview, and Ibrahim’s own Epiphanies column from 2021 In Struggle, In Grace: Abdullah Ibrahim: Music, Revolution & Prayer. Interview by Graham Lock, The Wire 8, October 1984 Abdullah Ibrahim’s Epiphanies. The Wire 454, December 2021"
     },
     {
       "author": null,
@@ -8692,7 +9158,8 @@
       "published_at": "2026-06-09T00:00:00Z",
       "section": "music",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The US jazz, blues, rock and funk guitarist has died aged 86. As a tribute we have made Steve Holtje’s May 1998 interview and profile from The Wire 171 free to read in our online archive. Odd Man Out: James Blood Ulmer interviewed by Steve Holtje, The Wire 171, May 1998"
     },
     {
       "author": null,
@@ -8974,7 +9441,8 @@
       "author": "SPAM",
       "published_at": "2026-04-16T17:49:27Z",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Today marks our official tenth birthday :')"
     },
     {
       "first_seen_at": "2026-12-28T12:13:51Z",
@@ -9163,7 +9631,8 @@
         "Essays",
         "Digital Dreamland"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "In ‘The Death of the Dreamer(s)’, eveline examines the quiet violence of digital erasure, mourning a love subcontracted to the cloud."
     },
     {
       "section": null,
@@ -9180,7 +9649,8 @@
         "SPAM Cuts",
         "Interviews & Features"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "SPAM Deep Cuts returns for 2025 with roundup of poetry we loved this year, with contributions from SPAM poets, editors and friends :)"
     },
     {
       "first_seen_at": "2026-12-28T18:57:11Z",
@@ -9197,7 +9667,8 @@
         "Digital Dreamland",
         "Essays"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "In one of our final pieces for Digital Dreamland, Magdalen Simões-Brown considers the Lovecraftian sprawl of the internet via Mark Fisher’s The Weird and Eerie (2016). From dead internet theory to AI influencers, this essay offers an experiential mapping of our digital terrain. The terms weird and eerie are defined by Mark Fisher in his book The Weird and the Eerie (2016) as follows: ‘...the weird is constituted by a presence … of that which does not belong … [and] a teeming which exceeds..."
     },
     {
       "section": null,
@@ -9213,7 +9684,8 @@
       "publisher_categories": [
         "Digital Dreamland"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "These visual works by Gustavo Gómez-Mejía contribute to our Digital Dreamland series, and can be read via link or embed below."
     },
     {
       "first_seen_at": "2026-12-28T18:57:11Z",
@@ -9230,7 +9702,8 @@
         "Essays",
         "Digital Dreamland"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "In this essay of anecdote and fragment, from childhood to Dead Internet Theory, Hannah Ledlie explores an uneasy relationship with artificial intelligence."
     },
     {
       "first_seen_at": "2026-12-28T12:13:51Z",
@@ -9667,19 +10140,6 @@
       "published_at": null,
       "kind": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "fc7cc4f58b0c6b4034d0",
-      "source_id": "triple-ampersand",
-      "source": "&&&",
-      "title": "NO SHIT: Notes from Venice Biennale 2026",
-      "url": "https://tripleampersand.org/no-shit-notes-from-venice-biennale-2026/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
       "id": "fc331344b4f8ba552463",
       "source_id": "texte-zur-kunst",
       "source": "Texte zur Kunst",
@@ -9797,7 +10257,8 @@
       "author": "Obongodu Paul Unanam",
       "section": "culture",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "At a ceremony in Abuja earlier this year, a lawyer called Anthony Bamidele Ojo presented an award for public service to Abdulrasheed Maina, a..."
     },
     {
       "author": null,
@@ -10220,19 +10681,6 @@
       "author": null,
       "published_at": null,
       "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "bda0c744046c6e74add4",
-      "source_id": "triple-ampersand",
-      "source": "&&&",
-      "title": "Death in Venice",
-      "url": "https://tripleampersand.org/death-in-venice/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
       "first_seen_at": "2026-12-28T12:13:51Z",
       "id": "bc5b595c07738ee722fa",
       "source_id": "bomb",
@@ -10360,19 +10808,6 @@
       "published_at": null,
       "kind": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "a471b6330db3e2a82ef8",
-      "source_id": "triple-ampersand",
-      "source": "&&&",
-      "title": "On Trump Defeating Communism, Again!",
-      "url": "https://tripleampersand.org/on-trump-defeating-communism-again/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
       "id": "a3cadf9dd64dc9bd13e4",
       "source_id": "grey-room",
       "source": "Grey Room",
@@ -10394,7 +10829,8 @@
       "author": "Hassan Ayman Herzallah",
       "section": "culture",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "It was a Friday, the day I usually go with my father to buy a few things from the market. We picked up some fruit and vegetables at the greengrocer..."
     },
     {
       "author": null,
@@ -10469,32 +10905,6 @@
       "published_at": null,
       "kind": null,
       "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "947a09f2e0b4648df590",
-      "source_id": "triple-ampersand",
-      "source": "&&&",
-      "title": "Anti-Social Socialists",
-      "url": "https://tripleampersand.org/anti-social-socialists/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "910a80d180ad052d7e5c",
-      "source_id": "triple-ampersand",
-      "source": "&&&",
-      "title": "Sirat, Exocapital & Europe’s Beautiful Souls",
-      "url": "https://tripleampersand.org/sirat-exocapital-europes-beautiful-souls/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
       "id": "8d5742b1fed157820a9a",
       "source_id": "grey-room",
       "source": "Grey Room",
@@ -10557,6 +10967,20 @@
       "access": "unknown"
     },
     {
+      "id": "8377d39d0f7fb68ff80a",
+      "source_id": "texte-zur-kunst",
+      "source": "Texte zur Kunst",
+      "title": "SUPERTRAMPS’ GRAND FINALE",
+      "url": "https://www.textezurkunst.de/en/articles/supertramps-grand-finale-bruce-hainley-anna-sinofzik-annette-weisser/",
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
+      "section": "culture",
+      "kind": null,
+      "access": "unknown",
+      "metadata_checked": "2026-12-31T08:56:37Z"
+    },
+    {
       "author": null,
       "published_at": null,
       "kind": null,
@@ -10581,7 +11005,8 @@
       "author": "Harriet Rix",
       "section": "culture",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "When leaves turn red in autumn, it is not merely the lingering of pigments that were already there, becoming visible as the green chlorophyll..."
     },
     {
       "author": null,
@@ -10624,19 +11049,6 @@
       "source": "Tank",
       "title": "Thai dye",
       "url": "https://tank.tv/magazine/issue-109/features/rosalind-jana-and-alice-zoo-in-thailand",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "7a0c8fc82aa4ca66458d",
-      "source_id": "triple-ampersand",
-      "source": "&&&",
-      "title": "You Died, Subscriptions kept Renewing; You’re an Influencer Now!",
-      "url": "https://tripleampersand.org/abolition-drift/",
       "section": "culture",
       "access": "unknown"
     },
@@ -10859,7 +11271,8 @@
       "author": "Eliane Glaser",
       "section": "culture",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "It’s that time of year again. You’re standing in a crowded room, a drink in your hand. An acquaintance approaches. ‘Hello,’ they say, and out..."
     },
     {
       "author": null,
@@ -11065,7 +11478,8 @@
       "author": "Jeremy Harding",
       "section": "culture",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "From the late 1980s, after years of thoughtful experiment, Riley’s poems address the reader with a directness that persists through a series of long..."
     },
     {
       "author": null,
