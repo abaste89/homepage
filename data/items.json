@@ -1,23 +1,195 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T13:15:06Z",
+  "generated_at": "2027-01-01T13:46:07Z",
   "items": [
     {
+      "id": "139cf9c882bf32bff773",
+      "source_id": "quietus",
+      "source": "The Quietus",
+      "title": "Vous et Nous by Brigitte Fontaine & Areski Belkacem at 50",
+      "url": "https://thequietus.com/opinion-and-essays/anniversary/brigitte-fontaine-areski-vous-et-nous-review/",
+      "author": "John Doran",
+      "published_at": "2027-01-01T09:00:00Z",
+      "first_seen_at": "2027-01-01T13:46:07Z",
+      "section": "music",
+      "kind": null,
+      "publisher_categories": [
+        "Anniversary"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "d621734be2a7e3b062b4",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "The Dream of the Red Marble",
+      "url": "https://www.artforum.com/columns/josef-strau-red-marble-1234767116/",
+      "author": "Josef Strau",
+      "published_at": "2027-01-01T05:00:00Z",
+      "first_seen_at": "2027-01-01T13:46:07Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "Columns",
+        "Dream Diary"
+      ],
+      "access": "unknown",
+      "description": "Josef Strau recalls a nightmare about art critique set in Ancient Egypt"
+    },
+    {
+      "id": "91978b4bec2c100bba4b",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "January 2027 Table of Contents",
+      "url": "https://www.artforum.com/columns/january-2027-toc-1234766649/",
+      "author": "The Editors",
+      "published_at": "2027-01-01T05:00:00Z",
+      "first_seen_at": "2027-01-01T13:46:07Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "Columns",
+        "Table of Contents"
+      ],
+      "access": "unknown",
+      "description": "Columns PREVIEWSArtforum’s editors highlight shows opening around the world from January to April HOW TO LOOKHal Foster reads between the lines of Brice Marden’s 4 (Bone) BOOKSHarmon Siegel on Marc Gotlieb’s Imitation Is Suicide TOP TENValentina Magaletti on Derek Jarman, DJ Sprinkles, and her coleus plant FIGURE STUDYKeegan Brady on dealer-provocateur Alex Berns DREAM DIARYJosef […]"
+    },
+    {
+      "id": "8d18cb6d6227f0bfb9a3",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Internet Cinema’s Infinite Scroll",
+      "url": "https://www.artforum.com/features/dana-dawud-internet-cinema-1234767134/",
+      "author": "Dana Dawud",
+      "published_at": "2027-01-01T05:00:00Z",
+      "first_seen_at": "2027-01-01T13:46:07Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "Features",
+        "angelicism01",
+        "FILM"
+      ],
+      "access": "unknown",
+      "description": "How a new underground film movement feeds itself with image glut"
+    },
+    {
+      "id": "5a946ece9c32c4bd7380",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "The Price of Vision: Hito Steyerl on How Markets See",
+      "url": "https://www.artforum.com/features/hito-steyerl-vector-perspective-1234767104/",
+      "author": "Hito Steyerl",
+      "published_at": "2027-01-01T05:00:00Z",
+      "first_seen_at": "2027-01-01T13:46:07Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "Features",
+        "AI",
+        "Hito Steyerl"
+      ],
+      "access": "unknown",
+      "description": "A new paradigm of perspective for the age of machine learning"
+    },
+    {
+      "id": "24bbaec358e7c674ba45",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "L’autonomie est-elle la clé de l’émancipation des travailleuses et des travailleurs ?",
+      "url": "https://www.contretemps.eu/lautonomie-est-elle-la-cle-de-lemancipation-des-travailleuses-et-des-travailleurs/",
+      "author": "Maxime Quijoux",
+      "published_at": "2027-01-01T05:00:00Z",
+      "first_seen_at": "2027-01-01T13:46:07Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Stratégie",
+        "Une principale",
+        "autonomie",
+        "confoir du travail",
+        "émancipation",
+        "mobilisation collective",
+        "salariat",
+        "syndicalisme",
+        "travail",
+        "travailleur.ses"
+      ],
+      "access": "unknown",
+      "description": "Dans leur ouvrage, intitulé \"Gilets bleus. Les faux-semblants de l’autonomie au travail chez Decathlon\" (Raisons d’Agir, 2025), Maxime Quijoux et Karel Yon prolongent une enquête collective sur les travailleur·ses de Décathlon, et interrogent la notion d’autonomie, une pièce centrale dans l'idéologie du management néolibéral en tant que promesse d'émancipation. L’article L’autonomie est-elle la clé de l’émancipation des travailleuses et des travailleurs ? est apparu en premier sur Contretemps ."
+    },
+    {
+      "id": "0c52333df7943b8bf060",
+      "source_id": "artforum",
+      "source": "Artforum",
+      "title": "Myth and Microdrama",
+      "url": "https://www.artforum.com/features/julian-castronovo-verticals-1234767138/",
+      "author": "Julian Castronovo",
+      "published_at": "2027-01-01T05:00:00Z",
+      "first_seen_at": "2027-01-01T13:46:07Z",
+      "section": "culture",
+      "kind": null,
+      "publisher_categories": [
+        "Features",
+        "FILM"
+      ],
+      "access": "unknown",
+      "description": "Julian Castronovo on Chinese verticals and our cultural unconsciousness"
+    },
+    {
+      "id": "1624d8dab6947cccf515",
+      "source_id": "tribune",
+      "source": "Tribune",
+      "title": "Tribune’s Year in Review",
+      "url": "https://tribunemag.co.uk/2026/12/tribunes-year-in-review",
+      "author": "Oliver Eagleton",
+      "published_at": "2026-12-31T15:46:30Z",
+      "first_seen_at": "2027-01-01T13:46:07Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown",
+      "description": "Reflections from the editor on the magazine’s trajectory in 2026."
+    },
+    {
+      "id": "cde542f9f22540fc1fac",
+      "source_id": "freedom",
+      "source": "Freedom News",
+      "title": "The indigenous republic of Cambressive",
+      "url": "https://freedompress.org.uk/2026/12/31/the-indigenous-republic-of-cambressive/",
+      "author": "Freedom Editor",
+      "published_at": "2026-12-31T09:53:24Z",
+      "first_seen_at": "2027-01-01T13:46:07Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Features",
+        "History",
+        "colonialism",
+        "insurrection",
+        "Latin America"
+      ],
+      "access": "unknown",
+      "description": "Between 1590-1660, the region of Serra de Ibiapaba in northeastern Brazil resisted the violence of European colonisation The post The indigenous republic of Cambressive appeared first on Freedom Press ."
+    },
+    {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "8d79a0d1f73dc14df811",
       "source_id": "mia",
       "source": "Marseille Infos Autonomes",
       "title": "Ephéméride des luttes : 31 décembre",
       "url": "https://mars-infos.org/ephemeride-des-luttes-31-decembre-4641",
-      "author": null,
       "published_at": "2026-12-31T05:30:00Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [],
       "access": "unknown",
       "description": "Le 31 décembre est la dernière éphéméride des luttes de l'année, pour que tout recommence dès le lendemain, forte des expériences acquises dans toutes les luttes qu'elle a traversé."
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "b237e7fe5fb302b9bea7",
       "source_id": "contretemps",
       "source": "Contretemps",
@@ -25,12 +197,9 @@
       "url": "https://www.contretemps.eu/le-capitalisme-beaucoup-trop-tardif-ernest-mandel-a-lere-trump/",
       "author": "Cédric Durand",
       "published_at": "2026-12-31T05:00:00Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Théorie",
-        "Une principale",
         "capitalisme",
         "Chine",
         "crise",
@@ -45,6 +214,8 @@
       "description": "Dans cet article publié d'abord dans la revue Socialist Register , Cédric Durand prend comme point de départ la théorie d’Ernest Mandel sur le capitalisme tardif, pour analyser la trajectoire contemporaine du capitalisme et les contradictions de l’administration Trump, face à la montée en puissance de la Chine. L’article Le capitalisme beaucoup trop tardif. Ernest Mandel à l’ère Trump est apparu en premier sur Contretemps ."
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "e4033b5fd02c3788f589",
       "source_id": "artforum",
       "source": "Artforum",
@@ -52,9 +223,7 @@
       "url": "https://www.artforum.com/news/south-koreas-mmca-breaks-attendance-record-1234767121/",
       "author": "News Desk",
       "published_at": "2026-12-30T21:07:35Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "culture",
-      "kind": null,
       "publisher_categories": [
         "News",
         "South Korea",
@@ -64,6 +233,8 @@
       "description": "The National Museum of Modern and Contemporary Art, Korea (MMCA) saw its highest-ever annual attendance in 2026, surpassing 4 million visitors and soaring above last year’s total by roughly 16%. In a press release, the MMCA reported its most popular exhibition of the year to be “Damien Hirst: Nothing Is True But Everything Is Possible,” […]"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "2d8b02dd0745a6ad121c",
       "source_id": "artforum",
       "source": "Artforum",
@@ -71,9 +242,7 @@
       "url": "https://www.artforum.com/news/iaam-returns-jugs-to-descendents-of-artist-david-drake-1234767100/",
       "author": "News Desk",
       "published_at": "2026-12-30T18:54:30Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "culture",
-      "kind": null,
       "publisher_categories": [
         "News",
         "David Drake",
@@ -83,6 +252,8 @@
       "description": "The International African American Museum (IAAM) in Charleston, South Carolina has returned ownership of four large stoneware jugs to the descendants of their maker, enslaved potter David Drake. The four jugs were produced by Drake, also known as Dave the Potter, between 1835 and 1863 while enslaved in South Carolina’s Old Edgefield District. Despite the […]"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "d799d802c876dda3f5d2",
       "source_id": "artforum",
       "source": "Artforum",
@@ -90,9 +261,7 @@
       "url": "https://www.artforum.com/news/alma-allen-sculptures-marooned-in-venice-biennale-1234767057/",
       "author": "News Desk",
       "published_at": "2026-12-30T17:32:25Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "culture",
-      "kind": null,
       "publisher_categories": [
         "News",
         "alma allen",
@@ -103,6 +272,8 @@
       "description": "More than two dozen sculptures by Alma Allen—the artist who represented the United States at the 2026 Venice Biennale—remain stranded at the U.S. Pavilion months after the exhibition’s end. The New York Times reports that organizers of the pavilion missed a December deadline to remove the works, whose continued presence at the site threaten the […]"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "73b03298b926c3ba2d97",
       "source_id": "novara",
       "source": "Novara Media",
@@ -110,9 +281,7 @@
       "url": "https://novaramedia.com/2026/12/30/luxury-shoppers-must-have-some-kind-of-illness-says-gucci-owners-ceo/",
       "author": "Clare Hymer",
       "published_at": "2026-12-30T17:30:27Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Articles",
         "News"
@@ -121,6 +290,8 @@
       "description": "The CEO of Gucci’s parent company said customers who spend huge amounts of money on high-end goods “must have some kind of illness”, leaked footage has revealed. Luxury group Kering’s chief Luca de Meo, who was speaking at a Gucci staff meeting in Florence, Italy, in early December, described “VICs” (very important clients) as “crazy […]"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "398e8b3db67f96f67074",
       "source_id": "novara",
       "source": "Novara Media",
@@ -128,9 +299,7 @@
       "url": "https://novaramedia.com/2026/12/30/cubas-president-will-not-kneel-before-the-empire-after-illegal-us-attack/",
       "author": "Clare Hymer",
       "published_at": "2026-12-30T16:47:14Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Articles",
         "News",
@@ -143,6 +312,8 @@
       "description": "Cuba’s president said the country would not “kneel before the empire” following the illegal US strikes on a naval shipyard in Havana. Miguel Díaz-Canel, speaking on Cuban radio station Radio Rebelde on Wednesday, said if Cuba were to surrender to the US pressure campaign aimed at destabilising its government, it would be “betraying all the […]"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "18207a5a74e34fe3e6c9",
       "source_id": "artforum",
       "source": "Artforum",
@@ -150,9 +321,7 @@
       "url": "https://www.artforum.com/news/sothebys-borrows-90-mil-against-breuer-building-1234767051/",
       "author": "News Desk",
       "published_at": "2026-12-30T16:37:38Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "culture",
-      "kind": null,
       "publisher_categories": [
         "News",
         "market",
@@ -163,6 +332,8 @@
       "description": "Sotheby’s on December 21 completed a $90 million refinancing of the Breuer Building, which serves as its New York headquarters, the Commercial Observer reports. The auction house purchased the iconic Brutalist structure in 2023 and moved in last year, following a redesign by Pritzker Prize–winning Swiss architecture firm Herzog & de Meuron with assistance from […]"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "a5b2b4668a9c6817fe2e",
       "source_id": "tribune",
       "source": "Tribune",
@@ -170,28 +341,28 @@
       "url": "https://tribunemag.co.uk/2026/12/cuba-needs-our-solidarity-regan",
       "author": "Bernard Regan",
       "published_at": "2026-12-30T15:37:31Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [],
       "access": "unknown",
       "description": "Tribune speaks to Bernard Regan, secretary of the Cuba Solidarity Campaign, about why we must urgently come to Cuba’s defence."
     },
     {
+      "author": null,
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "004999d86ae08bed1715",
       "source_id": "larb",
       "source": "Los Angeles Review of Books",
       "title": "Burn It All Down",
       "url": "https://lareviewofbooks.org/article/daisies-vera-chytilova-czechoslovak-cinema-milan-kundera-joke/",
-      "author": null,
       "published_at": "2026-12-30T13:30:00Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "culture",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-31T08:56:37Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "8561320944ff640d84d0",
       "source_id": "damage",
       "source": "Damage",
@@ -199,9 +370,7 @@
       "url": "https://www.damagemag.com/p/damage-has-the-receipts",
       "author": "Damage Magazine",
       "published_at": "2026-12-30T13:02:02Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [],
       "access": "unknown",
       "description": "Woke 1 has been declared dead, but since Wokes 2, 3, and counting may be just around the corner, we are closing out the year by recirculating of some of our previous contributions to the debate."
@@ -259,6 +428,8 @@
       "description": "The Prime Minister’s vision for the next decade was billed as radical. In fact, its conservatism will push Britain into an even deeper crisis."
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "5699e4404e190973d028",
       "source_id": "freedom",
       "source": "Freedom News",
@@ -266,9 +437,7 @@
       "url": "https://freedompress.org.uk/2026/12/30/solidarity-is-an-act-of-imagining/",
       "author": "JosieOS",
       "published_at": "2026-12-30T08:30:11Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Features",
         "Eastern Europe",
@@ -306,12 +475,11 @@
       "section": "politics",
       "publisher_categories": [
         "Conjoncture",
-        "Une secondaire gauche",
         "anticolonialisme",
         "bourgeoisie",
         "colonialisme",
         "Hezbollah",
-        "Israël",
+        "Israêl",
         "Liban",
         "monde arabe",
         "résistance libanaise"
@@ -319,6 +487,8 @@
       "access": "unknown"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "d0727315c32a1a80b402",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -326,13 +496,13 @@
       "url": "https://www.democracynow.org/2026/12/30/headlines/un_warns_cross_border_fighting_between_sudan_and_ethiopia_could_spill_into_regional_war",
       "author": "Democracy Now!",
       "published_at": "2026-12-30T00:00:00Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-31T08:56:37Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "a5388acbc0f83d031899",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -340,13 +510,13 @@
       "url": "https://www.democracynow.org/2026/12/30/headlines/polymarket_traders_accused_of_insider_trading_over_bets_that_us_would_attack_cuba",
       "author": "Democracy Now!",
       "published_at": "2026-12-30T00:00:00Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-31T08:56:37Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "8571a59bbaafe7d770dd",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -354,13 +524,13 @@
       "url": "https://www.democracynow.org/2026/12/30/headlines/top_tech_ceos_will_testify_to_congress_in_february_on_threats_posed_by_advanced_ai",
       "author": "Democracy Now!",
       "published_at": "2026-12-30T00:00:00Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-31T08:56:37Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "855133d127f31540f34c",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -368,13 +538,13 @@
       "url": "https://www.democracynow.org/2026/12/30/headlines/trump_hosts_far_right_latin_american_leaders_one_day_after_bombing_cuba",
       "author": "Democracy Now!",
       "published_at": "2026-12-30T00:00:00Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-31T08:56:37Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "6db79015d1734a2a82c0",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -382,13 +552,13 @@
       "url": "https://www.democracynow.org/2026/12/30/headlines/rep_ro_khanna_calls_on_congress_to_impeach_trump_over_illegal_immoral_military_strikes",
       "author": "Democracy Now!",
       "published_at": "2026-12-30T00:00:00Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-31T08:56:37Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "67014dba0828f9430e87",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -396,13 +566,13 @@
       "url": "https://www.democracynow.org/2026/12/30/headlines/us_is_largely_isolated_as_un_members_condemn_trumps_strikes_on_cuba",
       "author": "Democracy Now!",
       "published_at": "2026-12-30T00:00:00Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-31T08:56:37Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "57b35f0e473e297d521c",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -410,13 +580,13 @@
       "url": "https://www.democracynow.org/2026/12/30/headlines/wyoming_declares_state_of_emergency_after_ai_assisted_hackers_steal_personal_data",
       "author": "Democracy Now!",
       "published_at": "2026-12-30T00:00:00Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-31T08:56:37Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "546afb214c25cad33257",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -424,13 +594,13 @@
       "url": "https://www.democracynow.org/2026/12/30/headlines/trump_says_he_wont_sign_bill_limiting_exports_of_advanced_ai_chips",
       "author": "Democracy Now!",
       "published_at": "2026-12-30T00:00:00Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-31T08:56:37Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "51e9dacc725aa33fb18b",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -438,13 +608,13 @@
       "url": "https://www.democracynow.org/2026/12/30/headlines/civilians_die_as_russia_and_ukraine_trade_attacks_ahead_of_new_years_truce",
       "author": "Democracy Now!",
       "published_at": "2026-12-30T00:00:00Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-31T08:56:37Z"
     },
     {
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "3a6e8e305f038f121725",
       "source_id": "democracy-now",
       "source": "Democracy Now!",
@@ -452,9 +622,7 @@
       "url": "https://www.democracynow.org/2026/12/30/headlines/metas_ai_chief_apologizes_after_saying_machines_will_replace_human_workers",
       "author": "Democracy Now!",
       "published_at": "2026-12-30T00:00:00Z",
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "politics",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-31T08:56:37Z"
     },
@@ -576,6 +744,20 @@
       "metadata_checked": "2026-12-30T06:16:42Z"
     },
     {
+      "id": "f4facb5c414b9629921a",
+      "source_id": "monde-diplo",
+      "source": "Le Monde diplomatique",
+      "title": "US strikes on Cuba: Europe's muted response",
+      "url": "https://mondediplo.com/2026/12/14cuba",
+      "author": null,
+      "published_at": "2026-12-29T15:15:31Z",
+      "first_seen_at": "2027-01-01T13:46:07Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown"
+    },
+    {
       "kind": null,
       "first_seen_at": "2026-12-29T19:55:47Z",
       "id": "356cd02d0b977103deb7",
@@ -632,6 +814,21 @@
         "trump"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "31862985f311b04f3adb",
+      "source_id": "monde-diplo",
+      "source": "Le Monde diplomatique",
+      "title": "Pakistan's escalating press crackdown",
+      "url": "https://mondediplo.com/outsidein/pakistan-media-crackdown",
+      "author": "Victoria Jones",
+      "published_at": "2026-12-29T12:45:02Z",
+      "first_seen_at": "2027-01-01T13:46:07Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [],
+      "access": "unknown",
+      "description": "Censorship is nothing new in Pakistan, but now the practice is becoming more formalised, specific and embedded in law. The government's continuous introduction of technological advances into infrastructure reinforces this surveillance apparatus. - Outside in / article"
     },
     {
       "kind": null,
@@ -757,7 +954,6 @@
       "publisher_categories": [
         "Stratégie",
         "Théorie",
-        "Une secondaire gauche",
         "antiracisme",
         "capitalisme",
         "capitalisme racial",
@@ -1127,6 +1323,7 @@
       "publisher_categories": [
         "Analysis",
         "Comment",
+        "News",
         "World",
         "Latin America",
         "North America",
@@ -1568,7 +1765,7 @@
       "section": "politics",
       "publisher_categories": [
         "Conjoncture",
-        "Sous-unes",
+        "Une secondaire gauche",
         "anti-impérialisme",
         "Cuba",
         "Etats-unis",
@@ -3568,7 +3765,8 @@
         "Jaume Asens",
         "Mélissa Camara"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "MEPs Estrella Galán, Jaume Asens and Mélissa Camara track the impact of Europe’s xenophobic migration policies in Ceuta, the Spanish enclave in North Africa The post Ceuta: the sharp edge of Fortress Europe appeared first on Red Pepper ."
     },
     {
       "author": null,
@@ -4512,7 +4710,8 @@
         "Cairsti Russell",
         "Catherine Happer"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Under fire from all sides, the BBC’s capitulation to pressure on Gaza, Trump and other issues is nothing new, write Catherine Happer and Cairsti Russell The post Bias and the Beeb appeared first on Red Pepper ."
     },
     {
       "kind": null,
@@ -4664,7 +4863,8 @@
       "published_at": "2026-12-15T11:19:04Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The month's archives. - 2026/12 / perspective"
     },
     {
       "author": null,
@@ -4776,7 +4976,6 @@
     {
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
-      "section": "politics",
       "id": "dcc91962b627b8f51cb5",
       "source_id": "red-pepper",
       "source": "Red Pepper",
@@ -4784,10 +4983,12 @@
       "url": "https://www.redpepper.org.uk/culture-media/media/red-pepper-media-is-recruiting/",
       "author": "Rhian Jones",
       "published_at": "2026-12-14T17:57:40Z",
+      "section": "politics",
       "publisher_categories": [
         "Media"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "RPM is recruiting volunteer Board Members to help shape and secure our future. Apply by Monday 15 February! The post Join the RPM Board! appeared first on Red Pepper ."
     },
     {
       "section": null,
@@ -5497,7 +5698,6 @@
     {
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
-      "section": "politics",
       "id": "ccb43c354882009d944b",
       "source_id": "red-pepper",
       "source": "Red Pepper",
@@ -5505,12 +5705,14 @@
       "url": "https://www.redpepper.org.uk/culture-media/books/anti-fascist-economics-review/",
       "author": "Siobhan McGuirk",
       "published_at": "2026-12-09T08:00:00Z",
+      "section": "politics",
       "publisher_categories": [
         "Alternative economies",
         "Books",
         "Ryan Breeden"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Isabella Weber presents a compelling analysis of neoliberal economics as fuelling the far right, writes Ryan Breeden, but ambiguities remain in the solutions proposed The post Anti-fascist Economics – review appeared first on Red Pepper ."
     },
     {
       "author": null,
@@ -5898,7 +6100,8 @@
         "Debora Del Pistoia",
         "Marco Perolini"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Solidarity with Palestine is unifying workers, civil rights movements and marginalised communities. Marco Perolini and Debora Del Pistoia report from Genoa The post Striking new alliances in Italy appeared first on Red Pepper ."
     },
     {
       "kind": null,
@@ -6089,7 +6292,8 @@
       "published_at": "2026-12-02T09:29:58Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Luiz Inácio Lula da Silva will be sworn in as Brazil's president. Despite coming second to the far-right Flávio Bolsonaro in the first round, he defied the odds to win the runoff. - 2026/12 / article"
     },
     {
       "kind": null,
@@ -6103,7 +6307,8 @@
       "published_at": "2026-12-02T09:29:57Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "This month Guatemala marks the 30th anniversary of the end of its bloody civil war. Thousands of children were abducted during the conflict. Now adults, some are seeking justice. - 2026/12 / article"
     },
     {
       "kind": null,
@@ -6117,7 +6322,8 @@
       "published_at": "2026-12-02T09:29:46Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The Valdai Discussion Club met near Moscow this autumn, giving observers an insight into Russian views on the Ukraine war and its resolution, ahead of US-backed talks resuming in Abu Dhabi. - 2026/12 / article"
     },
     {
       "kind": null,
@@ -6131,7 +6337,8 @@
       "published_at": "2026-12-02T09:29:44Z",
       "section": "politics",
       "publisher_categories": [],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "In a country badly affected by depopulation and the exodus of its young people, a student movement that began as an anti-corruption drive has triumphed at the polls, reviving hopes of change. - 2026/12 / article"
     },
     {
       "kind": null,
@@ -6261,7 +6468,6 @@
     {
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
-      "section": "politics",
       "id": "5a75a8ff3d4b4252a210",
       "source_id": "red-pepper",
       "source": "Red Pepper",
@@ -6269,13 +6475,15 @@
       "url": "https://www.redpepper.org.uk/culture-media/books/end-times-fascism-review/",
       "author": "Rhian Jones",
       "published_at": "2026-12-01T08:00:00Z",
+      "section": "politics",
       "publisher_categories": [
         "Books",
         "Democracy",
         "Technology",
         "Darcy White"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "To fight fascism, we must understand where it comes from and how it spreads. Naomi Klein and Astra Taylor's book serves that need, says Darcy White The post End Times Fascism – review appeared first on Red Pepper ."
     },
     {
       "section": null,
@@ -6443,12 +6651,12 @@
         "War",
         "Corporate Watch"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Corporate Watch explains the dangers and drivers of ‘dual use’ technology – and names the corporations profiting from the militarisation of everyday life The post New markets for creeping militarism appeared first on Red Pepper ."
     },
     {
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
-      "section": "politics",
       "id": "c8cc82b1185b7a55613b",
       "source_id": "red-pepper",
       "source": "Red Pepper",
@@ -6456,12 +6664,14 @@
       "url": "https://www.redpepper.org.uk/culture-media/stage-screen/naza-review/",
       "author": "Siobhan McGuirk",
       "published_at": "2026-11-27T08:00:00Z",
+      "section": "politics",
       "publisher_categories": [
         "Middle East",
         "Stage and screen",
         "Graham MacPhee"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "Focused on one Israeli military protocol, Yuval Abraham and Rachel Szor’s documentary examines a far wider gateway to genocide, writes Graham MacPhee The post NAZA – review appeared first on Red Pepper ."
     },
     {
       "kind": null,
@@ -6700,7 +6910,6 @@
     {
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
-      "section": "politics",
       "id": "f95572f888ab7ba2560c",
       "source_id": "red-pepper",
       "source": "Red Pepper",
@@ -6708,12 +6917,14 @@
       "url": "https://www.redpepper.org.uk/culture-media/books/i-wont-pretend-these-missiles-are-stars-review/",
       "author": "Siobhan McGuirk",
       "published_at": "2026-11-20T08:00:00Z",
+      "section": "politics",
       "publisher_categories": [
         "Books",
         "War",
         "Hank Kennedy"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "The Cartoonist Collective’s anthology on the 2025 aerial bombardment of Iran is painfully timely, writes Hank Kennedy The post I Won’t Pretend These Missiles Are Stars – review appeared first on Red Pepper ."
     },
     {
       "section": "politics",
@@ -6812,7 +7023,6 @@
     {
       "kind": null,
       "first_seen_at": "2026-12-28T10:38:28Z",
-      "section": "politics",
       "id": "4e0bfb5aef12efa66086",
       "source_id": "red-pepper",
       "source": "Red Pepper",
@@ -6820,13 +7030,15 @@
       "url": "https://www.redpepper.org.uk/culture-media/art-and-museums/the-history-britains-new-law-still-ignores/",
       "author": "Gerry Hart",
       "published_at": "2026-11-18T08:00:00Z",
+      "section": "politics",
       "publisher_categories": [
         "Africa",
         "Art",
         "Imperialism",
         "Obongodu Paul Unanam"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "description": "New rules for museum repatriations will not help Oron's lost ancestors return home, explains Obongodu Paul Unanam The post Britain’s repatriation laws still ignore history appeared first on Red Pepper ."
     },
     {
       "kind": null,
@@ -8040,6 +8252,20 @@
     {
       "author": null,
       "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "ca8dab7627659cba339d",
+      "source_id": "larb",
+      "source": "Los Angeles Review of Books",
+      "title": "Strangers into Collaborators",
+      "url": "https://lareviewofbooks.org/article/samuel-chu-hong-kong-dissidents-umbrella-movement-yellowbird/",
+      "published_at": "2026-10-17T12:30:00Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2027-01-01T13:46:07Z"
+    },
+    {
+      "author": null,
+      "kind": null,
       "first_seen_at": "2026-12-28T01:16:37Z",
       "id": "cc7169e6421bd8f01272",
       "source_id": "nlr-sidecar",
@@ -9116,6 +9342,20 @@
       "publisher_categories": [],
       "access": "unknown",
       "description": "SPAM TURNS 10!!! There's still time to grab your early bird tickets HERE or £10 on the door! 7PM- late! We are celebrating our birthday with a cyber rave theme at our original venue where it all began at The Poetry Club, Glasgow! Harkening back to the earlier formats of SPAM zine events, we have poets, bands, DJs, an audiovisual work and other special features (hey poetry raffle!) It's the biggest line up we've had to date with so many beloved poets and friends involved with doors at 7pm and..."
+    },
+    {
+      "kind": null,
+      "first_seen_at": "2026-12-28T12:08:14Z",
+      "id": "d09c2e47791747b39523",
+      "source_id": "triple-ampersand",
+      "source": "&&&",
+      "title": "Who Is Western Marxism Really For?",
+      "url": "https://tripleampersand.org/who-is-western-marxism-really-for/",
+      "author": "admin",
+      "published_at": "2026-07-03T14:25:36Z",
+      "section": "culture",
+      "access": "unknown",
+      "metadata_checked": "2027-01-01T13:46:07Z"
     },
     {
       "author": null,
@@ -10517,19 +10757,6 @@
     {
       "author": null,
       "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "d09c2e47791747b39523",
-      "source_id": "triple-ampersand",
-      "source": "&&&",
-      "title": "Who Is Western Marxism Really For?",
-      "url": "https://tripleampersand.org/who-is-western-marxism-really-for/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
       "issue_period": "2026-12",
       "first_seen_at": "2026-12-28T12:08:14Z",
       "id": "cfb55dee25ee821cce36",
@@ -10552,19 +10779,6 @@
       "source": "The Brooklyn Rail",
       "title": "Lorna Simpson: Previous & Ongoing",
       "url": "https://brooklynrail.org/2026/12/artseen/lorna-simpson-previous-and-ongoing/",
-      "section": "culture",
-      "access": "unknown"
-    },
-    {
-      "author": null,
-      "published_at": null,
-      "kind": null,
-      "first_seen_at": "2026-12-28T12:08:14Z",
-      "id": "ca8dab7627659cba339d",
-      "source_id": "larb",
-      "source": "Los Angeles Review of Books",
-      "title": "Strangers into Collaborators",
-      "url": "https://lareviewofbooks.org/article/samuel-chu-hong-kong-dissidents-umbrella-movement-yellowbird/",
       "section": "culture",
       "access": "unknown"
     },
@@ -10967,16 +11181,16 @@
       "access": "unknown"
     },
     {
+      "author": null,
+      "published_at": null,
+      "kind": null,
+      "first_seen_at": "2026-12-31T08:56:37Z",
       "id": "8377d39d0f7fb68ff80a",
       "source_id": "texte-zur-kunst",
       "source": "Texte zur Kunst",
       "title": "SUPERTRAMPS’ GRAND FINALE",
       "url": "https://www.textezurkunst.de/en/articles/supertramps-grand-finale-bruce-hainley-anna-sinofzik-annette-weisser/",
-      "author": null,
-      "published_at": null,
-      "first_seen_at": "2026-12-31T08:56:37Z",
       "section": "culture",
-      "kind": null,
       "access": "unknown",
       "metadata_checked": "2026-12-31T08:56:37Z"
     },

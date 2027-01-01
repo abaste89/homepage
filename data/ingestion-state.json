@@ -5,12 +5,12 @@
         "https://newleftreview.org/sidecar/feed": {
           "etag": "W/\"9f441c35875f7c6a48f5f38836898386\"",
           "last_modified": null,
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://newleftreview.org/sidecar/feed"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 30,
       "verified_url": "https://newleftreview.org/sidecar/feed"
@@ -18,19 +18,19 @@
     "novara": {
       "cache": {
         "https://novaramedia.com/category/articles/feed/": {
-          "etag": "\"18d73eca7e5f19fb58ebc5d76097e3fa\"",
-          "last_modified": "Wed, 30 Dec 2026 17:30:27 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "etag": "W/\"25df2d7e5bfc9736cba6448295bb73fa\"",
+          "last_modified": "Thu, 31 Dec 2026 12:02:28 GMT",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://novaramedia.com/category/articles/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 10,
       "verified_url": "https://novaramedia.com/category/articles/feed/",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "diagram": {
       "cache": {
@@ -50,31 +50,31 @@
     "quietus": {
       "cache": {
         "https://thequietus.com/feed/": {
-          "etag": "W/\"17e18c84636da4d09d9fd4fc6d529a58\"",
-          "last_modified": "Wed, 30 Dec 2026 16:29:44 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "etag": "W/\"40c9157ae51b47f438c76699a32a5c05\"",
+          "last_modified": "Fri, 01 Jan 2027 09:00:00 GMT",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://thequietus.com/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 32,
       "verified_url": "https://thequietus.com/feed/",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "tolka": {
       "cache": {
         "https://tolkajournal.org/category/read-online/feed/": {
           "etag": "W/\"4dad304ea723393efdbf4b69a6a051fa\"",
           "last_modified": "Wed, 23 Dec 2026 13:08:02 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://tolkajournal.org/category/read-online/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 10,
       "verified_url": "https://tolkajournal.org/category/read-online/feed/"
@@ -84,12 +84,12 @@
         "https://thebaffler.com/feed": {
           "etag": "W/\"7ff96a69e7d227faa16d5ddc791dd3d3\"",
           "last_modified": "Tue, 29 Dec 2026 15:31:34 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://thebaffler.com/feed"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 19,
       "verified_url": "https://thebaffler.com/feed",
@@ -99,114 +99,116 @@
     "red-pepper": {
       "cache": {
         "https://www.redpepper.org.uk/feed/": {
-          "etag": "\"f24c0d83411cafa72909c9cc005d0c90\"",
-          "last_modified": "Mon, 21 Dec 2026 18:34:09 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "etag": "\"3425de90210e7e3499b3e17f8aed8b7d\"",
+          "last_modified": "Thu, 31 Dec 2026 14:11:54 GMT",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://www.redpepper.org.uk/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 10,
-      "verified_url": "https://www.redpepper.org.uk/feed/"
+      "verified_url": "https://www.redpepper.org.uk/feed/",
+      "followups": [],
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "contretemps": {
       "cache": {
         "https://www.contretemps.eu/feed/": {
           "etag": null,
-          "last_modified": "Thu, 31 Dec 2026 08:54:03 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "last_modified": "Fri, 01 Jan 2027 11:46:14 GMT",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://www.contretemps.eu/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 10,
       "verified_url": "https://www.contretemps.eu/feed/",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "frustration": {
       "cache": {
         "https://frustrationmagazine.fr/feed.xml": {
           "etag": null,
           "last_modified": null,
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://frustrationmagazine.fr/feed.xml"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 19,
       "verified_url": "https://frustrationmagazine.fr/feed.xml",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "aiac": {
       "cache": {
         "https://africasacountry.com/feed/": {
           "etag": null,
           "last_modified": null,
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://africasacountry.com/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 20,
       "verified_url": "https://africasacountry.com/feed/",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "labor-notes": {
       "cache": {
         "https://labornotes.org/feed": {
-          "etag": "\"1798704021-0\"",
-          "last_modified": "Thu, 31 Dec 2026 08:00:21 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "etag": "\"1798808429-0\"",
+          "last_modified": "Fri, 01 Jan 2027 13:00:29 GMT",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://labornotes.org/feed"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 10,
       "verified_url": "https://labornotes.org/feed",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "tribune": {
       "cache": {
         "https://tribunemag.co.uk/feed/": {
           "etag": null,
           "last_modified": null,
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://tribunemag.co.uk/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 20,
       "verified_url": "https://tribunemag.co.uk/feed/",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "declassified": {
       "cache": {
         "https://www.declassifieduk.org/feed/": {
           "etag": "\"cfcfc34ba12c52865ec4657651a6a15f\"",
           "last_modified": "Mon, 28 Dec 2026 09:00:00 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://www.declassifieduk.org/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 10,
       "verified_url": "https://www.declassifieduk.org/feed/"
@@ -214,19 +216,19 @@
     "artforum": {
       "cache": {
         "https://www.artforum.com/feed/": {
-          "etag": "\"e6cdec79c4ab0a27dfe99aadab3e811a\"",
-          "last_modified": "Wed, 30 Dec 2026 21:18:43 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "etag": "\"4eb485bdabf537f6f4369fea2d75aa9f\"",
+          "last_modified": "Fri, 01 Jan 2027 05:12:30 GMT",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://www.artforum.com/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 12,
       "verified_url": "https://www.artforum.com/feed/",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "granta": {
       "cache": {
@@ -238,7 +240,7 @@
         }
       },
       "status": "error",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": "HTTP 403",
       "items": 10,
       "verified_url": "https://granta.com/feed/"
@@ -248,12 +250,12 @@
         "https://artreview.com/rss.xml": {
           "etag": "\"c355be0120314c026639e7334e62925a-ssl\"",
           "last_modified": null,
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://artreview.com/rss.xml"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 20,
       "verified_url": "https://artreview.com/rss.xml"
@@ -261,31 +263,31 @@
     "damage": {
       "cache": {
         "https://www.damagemag.com/feed": {
-          "etag": "W/\"55bee-HqX9RA/00DJO3Vg36k4jPjHCC8Y\"",
+          "etag": "W/\"55bee-onJmALaujA3qEgw1roZKNCczf7Y\"",
           "last_modified": null,
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://www.damagemag.com/feed"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 20,
       "verified_url": "https://www.damagemag.com/feed",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "dissent": {
       "cache": {
         "https://dissentmagazine.org/feed/": {
           "etag": "W/\"70ebcb20f6012fc2b04d8ac50056a5de\"",
           "last_modified": "Wed, 23 Dec 2026 19:28:42 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://dissentmagazine.org/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 35,
       "verified_url": "https://dissentmagazine.org/feed/"
@@ -294,103 +296,103 @@
       "cache": {
         "https://freedompress.org.uk/feed/": {
           "etag": null,
-          "last_modified": "Thu, 31 Dec 2026 01:05:07 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "last_modified": "Fri, 01 Jan 2027 13:21:02 GMT",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://freedompress.org.uk/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 10,
       "verified_url": "https://freedompress.org.uk/feed/",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "lundimatin": {
       "cache": {
         "https://lundi.am/spip.php?page=backend": {
           "etag": null,
-          "last_modified": "Thu, 31 Dec 2026 08:55:58 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "last_modified": "Fri, 01 Jan 2027 13:45:24 GMT",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://lundi.am/spip.php?page=backend"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 10,
       "verified_url": "https://lundi.am/spip.php?page=backend",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "mia": {
       "cache": {
         "https://mars-infos.org/spip.php?page=backend": {
           "etag": null,
-          "last_modified": "Thu, 31 Dec 2026 08:56:51 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "last_modified": null,
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://mars-infos.org/spip.php?page=backend"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 10,
       "verified_url": "https://mars-infos.org/spip.php?page=backend",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "monde-diplo": {
       "cache": {
         "https://mondediplo.com/rss/": {
           "etag": null,
-          "last_modified": null,
-          "checked_at": "2026-12-28T20:42:12Z",
+          "last_modified": "Fri, 01 Jan 2027 13:45:05 GMT",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://mondediplo.com/rss/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 10,
       "verified_url": "https://mondediplo.com/rss/",
       "followups": [],
-      "followups_checked_at": "2026-12-28T20:42:12Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "lrb-blog": {
       "cache": {
         "https://www.lrb.co.uk/blog/feed": {
           "etag": null,
           "last_modified": null,
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://www.lrb.co.uk/blog/feed"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 5,
       "verified_url": "https://www.lrb.co.uk/blog/feed",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "jacket2": {
       "cache": {
         "https://jacket2.org/rss.xml": {
-          "etag": "\"1798706150\"",
-          "last_modified": "Thu, 31 Dec 2026 08:35:50 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "etag": "\"1798803371\"",
+          "last_modified": "Fri, 01 Jan 2027 11:36:11 GMT",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://jacket2.org/rss.xml"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 9,
       "verified_url": "https://jacket2.org/rss.xml",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "datableed": {
       "cache": {
@@ -412,51 +414,51 @@
         "https://www.thewire.co.uk/home/rss": {
           "etag": null,
           "last_modified": null,
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://www.thewire.co.uk/home/rss"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 26,
       "verified_url": "https://www.thewire.co.uk/home/rss",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "e-flux": {
       "cache": {
         "https://www.e-flux.com/journal": {
-          "etag": "\"1ao5bjpz5g7sqq\"",
+          "etag": "\"anjhcbj0ya7sqq\"",
           "last_modified": null,
-          "checked_at": "2026-12-28T20:42:12Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://www.e-flux.com/journal"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 9,
       "verified_url": "https://www.e-flux.com/journal",
       "followups": [],
-      "followups_checked_at": "2026-12-28T20:42:12Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "tank": {
       "cache": {
         "https://tank.tv/magazine": {
           "etag": null,
           "last_modified": null,
-          "checked_at": "2026-12-28T20:42:12Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://tank.tv/magazine"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 32,
       "verified_url": "https://tank.tv/magazine",
       "followups": [],
-      "followups_checked_at": "2026-12-28T20:42:12Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "grey-room": {
       "cache": {
@@ -486,94 +488,63 @@
         "https://www.textezurkunst.de/en/": {
           "etag": null,
           "last_modified": null,
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://www.textezurkunst.de/en/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 8,
       "verified_url": "https://www.textezurkunst.de/en/",
-      "followups": [
-        {
-          "url": "https://www.textezurkunst.de/en/articles/supertramps-grand-finale-bruce-hainley-anna-sinofzik-annette-weisser/",
-          "result": "ok",
-          "detail": "article metadata"
-        }
-      ],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups": [],
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "triple-ampersand": {
       "cache": {
         "https://tripleampersand.org/": {
           "etag": null,
           "last_modified": null,
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://tripleampersand.org/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 25,
       "verified_url": "https://tripleampersand.org/",
       "followups": [
         {
-          "url": "https://tripleampersand.org/abolition-drift/",
-          "result": "ok",
-          "detail": "article metadata"
-        },
-        {
-          "url": "https://tripleampersand.org/sirat-exocapital-europes-beautiful-souls/",
-          "result": "ok",
-          "detail": "article metadata"
-        },
-        {
-          "url": "https://tripleampersand.org/no-shit-notes-from-venice-biennale-2026/",
-          "result": "ok",
-          "detail": "article metadata"
-        },
-        {
-          "url": "https://tripleampersand.org/on-trump-defeating-communism-again/",
-          "result": "ok",
-          "detail": "article metadata"
-        },
-        {
-          "url": "https://tripleampersand.org/anti-social-socialists/",
-          "result": "ok",
-          "detail": "article metadata"
-        },
-        {
-          "url": "https://tripleampersand.org/death-in-venice/",
+          "url": "https://tripleampersand.org/who-is-western-marxism-really-for/",
           "result": "ok",
           "detail": "article metadata"
         }
       ],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "larb": {
       "cache": {
         "https://lareviewofbooks.org/": {
           "etag": null,
           "last_modified": null,
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://lareviewofbooks.org/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 25,
       "verified_url": "https://lareviewofbooks.org/",
       "followups": [
         {
-          "url": "https://lareviewofbooks.org/article/daisies-vera-chytilova-czechoslovak-cinema-milan-kundera-joke/",
+          "url": "https://lareviewofbooks.org/article/samuel-chu-hong-kong-dissidents-umbrella-movement-yellowbird/",
           "result": "ok",
           "detail": "article metadata"
         }
       ],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "poetry-foundation": {
       "cache": {
@@ -662,18 +633,18 @@
       "cache": {
         "https://emergencemagazine.org/": {
           "etag": null,
-          "last_modified": "Thu, 31 Dec 2026 08:39:12 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "last_modified": "Fri, 01 Jan 2027 13:31:31 GMT",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://emergencemagazine.org/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 3,
       "verified_url": "https://emergencemagazine.org/",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "new-socialist": {
       "cache": {
@@ -695,99 +666,48 @@
     "democracy-now": {
       "cache": {
         "https://www.democracynow.org/headlines": {
-          "etag": "W/\"b2907a5cb1160310c772ff2f450c08e6\"",
+          "etag": "W/\"253d476b3e29051d0e5af22aa99c0e1a\"",
           "last_modified": null,
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://www.democracynow.org/headlines"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 10,
       "verified_url": "https://www.democracynow.org/headlines",
-      "followups": [
-        {
-          "url": "https://www.democracynow.org/2026/12/30/headlines/us_is_largely_isolated_as_un_members_condemn_trumps_strikes_on_cuba",
-          "result": "ok",
-          "detail": "article metadata"
-        },
-        {
-          "url": "https://www.democracynow.org/2026/12/30/headlines/trump_hosts_far_right_latin_american_leaders_one_day_after_bombing_cuba",
-          "result": "ok",
-          "detail": "article metadata"
-        },
-        {
-          "url": "https://www.democracynow.org/2026/12/30/headlines/rep_ro_khanna_calls_on_congress_to_impeach_trump_over_illegal_immoral_military_strikes",
-          "result": "ok",
-          "detail": "article metadata"
-        },
-        {
-          "url": "https://www.democracynow.org/2026/12/30/headlines/un_warns_cross_border_fighting_between_sudan_and_ethiopia_could_spill_into_regional_war",
-          "result": "ok",
-          "detail": "article metadata"
-        },
-        {
-          "url": "https://www.democracynow.org/2026/12/30/headlines/civilians_die_as_russia_and_ukraine_trade_attacks_ahead_of_new_years_truce",
-          "result": "ok",
-          "detail": "article metadata"
-        },
-        {
-          "url": "https://www.democracynow.org/2026/12/30/headlines/trump_says_he_wont_sign_bill_limiting_exports_of_advanced_ai_chips",
-          "result": "ok",
-          "detail": "article metadata"
-        },
-        {
-          "url": "https://www.democracynow.org/2026/12/30/headlines/wyoming_declares_state_of_emergency_after_ai_assisted_hackers_steal_personal_data",
-          "result": "ok",
-          "detail": "article metadata"
-        },
-        {
-          "url": "https://www.democracynow.org/2026/12/30/headlines/top_tech_ceos_will_testify_to_congress_in_february_on_threats_posed_by_advanced_ai",
-          "result": "ok",
-          "detail": "article metadata"
-        },
-        {
-          "url": "https://www.democracynow.org/2026/12/30/headlines/metas_ai_chief_apologizes_after_saying_machines_will_replace_human_workers",
-          "result": "ok",
-          "detail": "article metadata"
-        },
-        {
-          "url": "https://www.democracynow.org/2026/12/30/headlines/polymarket_traders_accused_of_insider_trading_over_bets_that_us_would_attack_cuba",
-          "result": "ok",
-          "detail": "article metadata"
-        }
-      ],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups": [],
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "brooklyn-rail": {
       "cache": {
         "https://brooklynrail.org/": {
           "etag": null,
           "last_modified": null,
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://brooklynrail.org/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 40,
       "verified_url": "https://brooklynrail.org/",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     },
     "bomb": {
       "cache": {
         "https://bombmagazine.org/discipline/painting/": {
           "etag": null,
           "last_modified": "Tue, 15 Dec 2026 23:01:25 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://bombmagazine.org/discipline/painting/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 12,
       "verified_url": "https://bombmagazine.org/discipline/painting/",
@@ -824,12 +744,12 @@
         "https://www.nplusonemag.com/feed/": {
           "etag": "\"8f4884ddb225a80b88458765640724f8\"",
           "last_modified": "Thu, 17 Dec 2026 04:52:10 GMT",
-          "checked_at": "2026-12-28T20:42:12Z",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://www.nplusonemag.com/feed/"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-28T20:42:12Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 49,
       "verified_url": "https://www.nplusonemag.com/feed/",
@@ -839,18 +759,18 @@
       "cache": {
         "https://www.spamzine.co.uk/blog-feed.xml": {
           "etag": null,
-          "last_modified": "Thu, 31 Dec 2026 08:57:08 GMT",
-          "checked_at": "2026-12-31T08:56:37Z",
+          "last_modified": "Fri, 01 Jan 2027 13:46:32 GMT",
+          "checked_at": "2027-01-01T13:46:07Z",
           "final_url": "https://www.spamzine.co.uk/blog-feed.xml"
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-31T08:56:37Z",
+      "checked_at": "2027-01-01T13:46:07Z",
       "error": null,
       "items": 9,
       "verified_url": "https://www.spamzine.co.uk/blog-feed.xml",
       "followups": [],
-      "followups_checked_at": "2026-12-31T08:56:37Z"
+      "followups_checked_at": "2027-01-01T13:46:07Z"
     }
   }
 }
