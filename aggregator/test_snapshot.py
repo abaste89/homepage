@@ -42,6 +42,16 @@ class SnapshotTests(unittest.TestCase):
         self.assertEqual(result["selected"], {"politics": 1, "culture": 0, "literature": 0})
         self.assertEqual((self.seed / "items.json").read_bytes(), before)
 
+    def test_delayed_due_only_run_reuses_snapshot_without_any_writes_or_poll(self):
+        before = {p.relative_to(self.seed): p.read_bytes() for p in self.seed.rglob('*.json')}
+        with patch('aggregator.run.ingest') as ingest:
+            with patch('aggregator.run.select_edition') as selector:
+                result = refresh(self.config, self.seed, NOW + dt.timedelta(hours=6), scheduled=True)
+        ingest.assert_not_called()
+        selector.assert_not_called()
+        self.assertTrue(result['ingest']['reused_daily_snapshot'])
+        self.assertEqual(before, {p.relative_to(self.seed): p.read_bytes() for p in self.seed.rglob('*.json')})
+
     def test_new_article_does_not_reshuffle_saved_week(self):
         before = (self.seed / "latest-edition.json").read_bytes()
         path = self.seed / "items.json"
@@ -135,7 +145,7 @@ class SnapshotTests(unittest.TestCase):
         before = (self.seed / "items.json").read_bytes()
         with patch("aggregator.core.fetch", return_value=fail):
             with self.assertRaisesRegex(ValueError, "every attempted source failed"):
-                stage_snapshot(self.seed, self.root / "candidate", self.config, NOW, offline=False, scheduled=True)
+                stage_snapshot(self.seed, self.root / "candidate", self.config, NOW + dt.timedelta(days=1), offline=False, scheduled=True)
         self.assertFalse((self.root / "candidate").exists())
         self.assertEqual((self.seed / "items.json").read_bytes(), before)
 

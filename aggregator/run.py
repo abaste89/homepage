@@ -73,6 +73,15 @@ def refresh(config: dict, data: Path, now: dt.datetime, *, offline: bool = False
     if editorial_policy is not None:
         validate_policy(editorial_policy, {source["id"] for source in config["sources"]})
     items_path = data / "items.json"
+    # Due-only catch-up runs must not poll publishers or rewrite an edition
+    # already validated/persisted for this day, even after a failed Pages deploy.
+    # An explicit non-scheduled release retains the existing migration path.
+    latest_path = data / "latest-edition.json"
+    if scheduled and only_sources is None and latest_path.exists():
+        saved = json.loads(latest_path.read_text(encoding="utf-8"))
+        expected = VERSION if editorial_policy is not None else "section-day-v3"
+        if saved.get("edition_id") == edition_day(now).isoformat() and saved.get("selection_version") == expected:
+            return {"ingest": {"attempted": [], "reused_daily_snapshot": True}, "edition": saved}
     if offline:
         items_doc = json.loads(items_path.read_text(encoding="utf-8"))
         items_doc["items"] = apply_publication_policy(items_doc["items"], config["sources"])

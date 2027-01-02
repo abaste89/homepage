@@ -4,7 +4,17 @@ on:
   workflow_dispatch:
     inputs:
       due_only:
-        description: Honor scheduled source polling intervals in this manual verification
+        description: Compatibility option; all non-force catch-ups honor source polling intervals
+        required: false
+        type: boolean
+        default: false
+      watchdog:
+        description: Independent catch-up (honors production schedule gate)
+        required: false
+        type: boolean
+        default: false
+      force_publish:
+        description: Explicit code/profile release even if today's edition is live (not for watchdog)
         required: false
         type: boolean
         default: false
@@ -22,34 +32,52 @@ concurrency:
 jobs:
   prepare:
     name: Validate, persist, and package publication metadata
-    if: github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || vars.PUBLICATION_SCHEDULE_ENABLED == 'true')
+    if: github.ref == 'refs/heads/main' && ((github.event_name != 'schedule' && inputs.watchdog != true) || vars.PUBLICATION_SCHEDULE_ENABLED == 'true')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     permissions:
       contents: write # push only the isolated publication-data branch; never commit main
+    outputs:
+      publish: ${{ steps.gate.outputs.publish }}
     steps:
       - name: Check out reviewed main branch
         uses: actions/checkout@v4
         with:
           persist-credentials: true
 
+      - name: Skip already published daily edition
+        id: gate
+        env:
+          FORCE_PUBLISH: ${{ inputs.force_publish }}
+        run: |
+          if [ "$FORCE_PUBLISH" = 'true' ]; then
+            python -m ops.publication_gate --force
+          else
+            python -m ops.publication_gate
+          fi
+
       - name: Set up Python
+        if: steps.gate.outputs.publish == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
       - name: Set up Node.js
+        if: steps.gate.outputs.publish == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '24'
 
       - name: Test aggregator and site behavior
+        if: steps.gate.outputs.publish == 'true'
         run: |
+          python -m unittest discover -s ops -p 'test_*.py' -q
           python -m unittest discover -s aggregator -q
           node publication-state.test.js
           node publication-order.test.js
 
       - name: Fetch durable last-good snapshot (missing branch is an error)
+        if: steps.gate.outputs.publish == 'true'
         run: |
           git fetch --no-tags origin refs/heads/publication-data:refs/remotes/origin/publication-data
           git worktree add --detach publication-last origin/publication-data
@@ -61,8 +89,11 @@ jobs:
           PY
 
       - name: Stage and validate current publisher data
+        if: steps.gate.outputs.publish == 'true'
+        env:
+          FORCE_PUBLISH: ${{ inputs.force_publish }}
         run: |
-          if [ "${{ github.event_name }}" = 'schedule' ] || [ "${{ inputs.due_only }}" = 'true' ]; then
+          if [ "$FORCE_PUBLISH" != 'true' ]; then
             python -m aggregator.snapshot --from publication-last/data --output publication-next --scheduled --editorial-candidate
           else
             python -m aggregator.snapshot --from publication-last/data --output publication-next --editorial-candidate
@@ -70,6 +101,7 @@ jobs:
           python -m ops.build_publication_site --from publication-next --output publication-site
 
       - name: Persist verified full state before publishing
+        if: steps.gate.outputs.publish == 'true'
         run: |
           python -m ops.persist_publication_state --from publication-next --worktree publication-last
           git -C publication-last config user.name 'github-actions[bot]'
@@ -83,6 +115,7 @@ jobs:
           fi
 
       - name: Package reviewed public files only
+        if: steps.gate.outputs.publish == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: publication-site
@@ -90,7 +123,7 @@ jobs:
   deploy:
     name: Deploy static Pages artifact from main
     needs: prepare
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && needs.prepare.outputs.publish == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     environment:
