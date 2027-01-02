@@ -1,7 +1,58 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T13:46:07Z",
+  "generated_at": "2027-01-02T12:20:08Z",
   "items": [
+    {
+      "id": "92dc36869e4c08b55061",
+      "source_id": "freedom",
+      "source": "Freedom News",
+      "title": "The “international law” masquerade is over",
+      "url": "https://freedompress.org.uk/2027/01/02/the-international-law-masquerade-is-over/",
+      "author": "Freedom Editor",
+      "published_at": "2027-01-02T12:11:43Z",
+      "first_seen_at": "2027-01-02T12:20:08Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Analysis",
+        "Comment",
+        "World",
+        "Middle East",
+        "North America",
+        "War & Peace"
+      ],
+      "access": "unknown",
+      "description": "Powerful countries have always used treaties to safeguard imperial power. Now, open violation has become the norm. The post The “international law” masquerade is over appeared first on Freedom Press ."
+    },
+    {
+      "id": "14832d1807c424b15128",
+      "source_id": "contretemps",
+      "source": "Contretemps",
+      "title": "Nouvel épisode du podcast « Internationalistes », avec Janette Habel et François Sabado",
+      "url": "https://www.contretemps.eu/podcast-internationalistes-janette-habel-francois-sabado/",
+      "author": "Janette Habel",
+      "published_at": "2027-01-02T11:33:35Z",
+      "first_seen_at": "2027-01-02T12:20:08Z",
+      "section": "politics",
+      "kind": null,
+      "publisher_categories": [
+        "Histoire",
+        "Récits",
+        "Une principale",
+        "Cuba",
+        "espagne",
+        "extrême gauche",
+        "internationalisme",
+        "LCR",
+        "militantisme",
+        "NPA",
+        "Quatrième internationale",
+        "révolution",
+        "trotskisme"
+      ],
+      "access": "unknown",
+      "description": "Dans ce quatrième épisode du podcast \"Internationalistes\", qui porte sur la circulation internationale des espérances révolutionnaires et ce que l’internationalisme fait aux militant·es, on écoute Janette Habel et François Sabado, dans une table-ronde animée par Flavia Quintiliano Verri. L’article Nouvel épisode du podcast « Internationalistes », avec Janette Habel et François Sabado est apparu en premier sur Contretemps ."
+    },
     {
       "id": "139cf9c882bf32bff773",
       "source_id": "quietus",
@@ -93,6 +144,8 @@
       "description": "A new paradigm of perspective for the age of machine learning"
     },
     {
+      "kind": null,
+      "first_seen_at": "2027-01-01T13:46:07Z",
       "id": "24bbaec358e7c674ba45",
       "source_id": "contretemps",
       "source": "Contretemps",
@@ -100,12 +153,9 @@
       "url": "https://www.contretemps.eu/lautonomie-est-elle-la-cle-de-lemancipation-des-travailleuses-et-des-travailleurs/",
       "author": "Maxime Quijoux",
       "published_at": "2027-01-01T05:00:00Z",
-      "first_seen_at": "2027-01-01T13:46:07Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Stratégie",
-        "Une principale",
         "autonomie",
         "confoir du travail",
         "émancipation",
@@ -137,6 +187,8 @@
       "description": "Julian Castronovo on Chinese verticals and our cultural unconsciousness"
     },
     {
+      "kind": null,
+      "first_seen_at": "2027-01-01T13:46:07Z",
       "id": "1624d8dab6947cccf515",
       "source_id": "tribune",
       "source": "Tribune",
@@ -144,14 +196,14 @@
       "url": "https://tribunemag.co.uk/2026/12/tribunes-year-in-review",
       "author": "Oliver Eagleton",
       "published_at": "2026-12-31T15:46:30Z",
-      "first_seen_at": "2027-01-01T13:46:07Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [],
       "access": "unknown",
       "description": "Reflections from the editor on the magazine’s trajectory in 2026."
     },
     {
+      "kind": null,
+      "first_seen_at": "2027-01-01T13:46:07Z",
       "id": "cde542f9f22540fc1fac",
       "source_id": "freedom",
       "source": "Freedom News",
@@ -159,9 +211,7 @@
       "url": "https://freedompress.org.uk/2026/12/31/the-indigenous-republic-of-cambressive/",
       "author": "Freedom Editor",
       "published_at": "2026-12-31T09:53:24Z",
-      "first_seen_at": "2027-01-01T13:46:07Z",
       "section": "politics",
-      "kind": null,
       "publisher_categories": [
         "Features",
         "History",
@@ -1765,6 +1815,7 @@
       "section": "politics",
       "publisher_categories": [
         "Conjoncture",
+        "De la révolution aux dangers de la \"transition\", où va Cuba ?",
         "Une secondaire gauche",
         "anti-impérialisme",
         "Cuba",
