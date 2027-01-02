@@ -4,7 +4,7 @@
 
 A standard-library Python oneshot on the existing Contabo VPS independently checks Pages. GitHub still performs all aggregation/selection and protected deployment; no new subscriptions, containers, packages, listening ports or persistent application processes. LifePlan, Caddy, SSH/firewall settings and VPS timezone are not changed.
 
-The `homepage-watchdog.timer` is enabled and persistent. **Dispatch requires a new repository-scoped GitHub credential; the desktop credential is deliberately not copied.** Without that credential a fresh public edition can be confirmed, but a stale edition cannot be repaired automatically. Do not describe the safeguard as fully armed until secure provisioning below is complete.
+The `homepage-watchdog.timer` is enabled and persistent. The owner provisioned the dedicated credential on January 2; permissions 0600 and successful systemd credential loading were verified. The helper tested authenticated read access; an actual dispatch with the new token was not triggered solely for testing. Actions write must be granted in GitHub token settings. The desktop credential was deliberately not copied. Use the secure instructions below for renewal/replacement.
 
 ## Schedule and restart behaviour
 
